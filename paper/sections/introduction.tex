@@ -1,0 +1,40 @@
+\section{Introduction}
+\label{sec:introduction}
+
+Maintenance work is recorded twice. Technicians write what they did in a few words, often on a phone, at the end of a job: \emph{c/o brg on P-101 + greased}. Planning, reliability analysis and invoicing need the same work as entries of a controlled catalogue: \emph{Rolling bearing replacement}, \emph{Lubrication of rolling bearing}. Bridging the two is tedious, and the free-text side is notoriously hard for standard language tools. It is full of abbreviations, misspellings, site jargon, elliptic clauses and descriptions of several tasks at once~\citep{brundage2021tlp,hodkiewicz2016cleaning,bikaun2024maintnorm}.
+
+This report studies a narrow version of the problem: given one short description, \emph{suggest} the catalogue entries it refers to. A person then confirms, changes or rejects the suggestion. Three requirements come from practice and shape everything that follows:
+
+\begin{enumerate}
+ \item \textbf{The first suggestion matters most.} People who fill forms under time pressure tend to accept what is shown first~\citep{parasuraman2010complacency}. A list that contains the right entry in third position is worth much less than one where it comes first.
+ \item \textbf{Nothing is preselected.} A suggestion is never recorded as performed work by itself. The interface shows a short list, or nothing, and the person decides~\citep{amershi2019guidelines}.
+ \item \textbf{Silence and questions are legitimate answers.} Many descriptions are not tasks at all: an observation (\emph{pump noisy}), a meeting, work that is still to be done. Others are incomplete: \emph{bearing on line 3} does not say what was done to the bearing. A system that always fills three slots will be wrong on all of these.
+\end{enumerate}
+
+We therefore treat the problem as \emph{ranked retrieval with a reject option and an optional clarification question}, and measure, first of all, how often the first suggestion is correct.
+
+\paragraph{Research questions.} The study is organised around six questions:
+
+\begin{description}[leftmargin=2.6em,labelindent=0em,labelwidth=2.2em,font=\normalfont\bfseries]
+ \item[RQ1] What does each knowledge source add to a lexical retriever: a technical vocabulary, curated catalogue aliases, historical descriptions?
+ \item[RQ2] Does structured activity--object matching add anything beyond lexical retrieval?
+ \item[RQ3] Do dense encoders or cross-encoders improve over a lexical control?
+ \item[RQ4] Can a reranker that only permutes the short list improve the first position?
+ \item[RQ5] How short can the list be, and when should the system abstain?
+ \item[RQ6] What do clarification questions cost, and what can they buy?
+\end{description}
+
+RQ3 is not answered by the public experiments, which use no neural model. It is left to future work.
+
+\paragraph{Contributions.} The report makes four contributions.
+
+\begin{itemize}
+ \item A transparent hybrid retriever for short maintenance descriptions: lexical channels over catalogue texts, a structured matcher over activity--object frames, rank fusion, and decision policies that truncate, abstain or ask (Section~\ref{sec:method}).
+ \item A protocol for this task that freezes all configurations on a development collection, splits by groups to prevent leakage through historical memory, counts questions as unanswered, and reports paired cluster-bootstrap intervals for every pre-specified comparison (Section~\ref{sec:protocol}).
+ \item A synthetic maintenance collection with controlled phenomena, whose generator uses a worker vocabulary kept apart from the retrieval vocabulary, and an activity identification task derived from the public MaintIE corpus (Section~\ref{sec:data}).
+ \item An open, dependency-free implementation that regenerates every number and figure of this report from a single command.
+\end{itemize}
+
+\paragraph{What this report does not claim.} The study is exploratory. The synthetic collection reflects its author's assumptions about how technicians write. MaintIE activity classes are a proxy for a task catalogue. No technician used the suggestions, and no question was ever answered. The method grew out of an industrial project, but no industrial data, names, texts or quantitative results appear here. The retriever does not use a knowledge graph, a large language model or an agent, and we do not describe it as such.
+
+\paragraph{Outline.} Section~\ref{sec:related} reviews related work. Section~\ref{sec:task} defines the task and its evaluation. Section~\ref{sec:method} describes the method, Section~\ref{sec:data} the data and Section~\ref{sec:protocol} the protocol. Section~\ref{sec:results} answers the research questions. Section~\ref{sec:discussion} discusses implications and threats to validity, and Section~\ref{sec:conclusion} concludes.

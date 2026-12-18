@@ -1,0 +1,16 @@
+\begin{tabular}{@{}lrrrrrrrr@{}}
+\toprule
+System & first & 95\% CI & hit@3 & MRR@3 & compl.@3 & empty & length & no-answer empty \\
+\midrule
+\texttt{bm25-T} & 45.6 & [44.1, 47.0] & 58.8 & 0.517 & 58.8 & 444 & 2.31 & 184/1000 \\
+\texttt{bm25-H} & 84.6 & [83.5, 85.6] & 95.0 & 0.893 & 95.0 & 5 & 2.98 & 5/1000 \\
+\addlinespace
+\texttt{tfidf-T} & 44.9 & [43.4, 46.3] & 59.3 & 0.516 & 59.3 & 444 & 2.31 & 184/1000 \\
+\texttt{tfidf-H} & 84.0 & [82.9, 85.1] & 94.7 & 0.890 & 94.7 & 5 & 2.98 & 5/1000 \\
+\addlinespace
+\texttt{ngram-T} & 50.1 & [48.7, 51.6] & 65.3 & 0.571 & 65.3 & 9 & 2.99 & 1/1000 \\
+\texttt{ngram-H} & 81.1 & [79.9, 82.2] & 94.1 & 0.871 & 94.1 & 0 & 3.00 & 0/1000 \\
+\addlinespace
+\texttt{L-H} & 85.0 & [83.9, 86.0] & 95.1 & 0.897 & 95.1 & 0 & 3.00 & 0/1000 \\
+\bottomrule
+\end{tabular}

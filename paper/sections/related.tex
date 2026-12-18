@@ -1,0 +1,34 @@
+\section{Background and related work}
+\label{sec:related}
+
+\subsection{Technical language in maintenance records}
+
+Maintenance work orders combine structured fields with short free text written by technicians. \citet{hodkiewicz2016cleaning} show that historical work-order data often carry missing or wrong failure modes, actions or locations, and that the free text, together with knowledge of maintenance practice, can repair many of them. \citet{brundage2021tlp} argue that general-purpose NLP pipelines need to be re-thought for such text and call the resulting discipline \emph{technical language processing}: goal-driven representations, flexible entity definitions and domain dictionaries, and better access to data. Our technical vocabulary is a small instance of that recommendation.
+
+Public resources for this domain are recent. MaintIE~\citep{bikaun2024maintie} provides a fine-grained annotation scheme for maintenance short texts, with five top-level classes including \emph{Activity}, and a corpus of 1\,076 expert-annotated texts. MaintNorm~\citep{bikaun2024maintnorm} provides a corpus for lexical normalisation and masking of such texts. MWO2KG and Echidna~\citep{stewart2024mwo2kg} build and explore knowledge graphs from work orders. These works extract structure \emph{from} text. Our task is different: we map text \emph{to} a fixed catalogue chosen by the organisation, and we must decide what to show to a person.
+
+\subsection{Lexical retrieval and rank fusion}
+
+BM25~\citep{robertson2009bm25} and TF-IDF weighting~\citep{sparckjones1972,salton1988,manning2008ir} remain strong baselines for short queries over short documents. Character $n$-gram tokenisation~\citep{mcnamee2004ngram} gives a language-independent form of morphological normalisation and tolerates misspellings, which matter in technicians' text. Reciprocal Rank Fusion~\citep{cormack2009rrf} combines rankings from heterogeneous systems by rank only, without calibrating their scores, and is a robust default when channels produce scores on different scales. All three components appear in our system.
+
+\subsection{Entity linking and dense retrieval}
+
+Mapping a description to a catalogue entry resembles entity linking, where a mention is linked to an entry of a knowledge base~\citep{sevgili2022el}. Neural entity linkers and dense retrievers encode mentions and entries with pretrained bi-encoders~\citep{reimers2019sbert,karpukhin2020dpr}, increasingly multilingual ones~\citep{wang2024me5,chen2024m3}, and often rerank candidates with a cross-encoder~\citep{nogueira2019rerank}. These models need either in-domain training data or careful zero-shot use; maintenance abbreviations and catalogue titles in an office register are far from their training distributions. The public part of this study deliberately uses no neural model, so that every component can be inspected and the whole system reproduced without specialised hardware.
+
+\subsection{Retrieval-augmented generation and knowledge graphs}
+
+Retrieval-augmented generation conditions a language model on retrieved passages~\citep{lewis2020rag}. Graph-based variants build an entity graph to answer corpus-level questions~\citep{edge2024graphrag}, and adaptive variants choose a retrieval strategy by estimated query complexity~\citep{jeong2024adaptiverag}. Knowledge graphs in general~\citep{hogan2021kg} are a natural way to represent equipment, components and actions. Our task needs none of the generation step: the output is a choice among existing catalogue entries. Our structured channel borrows only the simplest part of a knowledge representation, typed terms with families, and we examine whether even that adds anything beyond lexical matching (RQ2).
+
+\subsection{Abstention, list truncation and clarification}
+
+Classification with a reject option goes back to \citet{chow1970}, who characterised the optimal trade-off between error and rejection. \citet{geifman2017selective} revisited it for deep networks through risk--coverage curves, which we also use. Conformal prediction~\citep{angelopoulos2023conformal} offers sets of labels with coverage guarantees, an alternative to the fixed-length list. In retrieval, ranked-list truncation decides where to cut a ranking to optimise a user-facing metric~\citep{lien2019truncation,bahri2020choppy}; our score-ratio truncation is a simple, untrained instance.
+
+Asking a clarifying question is another way to resolve ambiguity. \citet{aliannejadi2019clarifying} show that one good question can substantially improve retrieval in open-domain conversational search. In our setting, a question costs the technician time and interrupts work, and its benefit depends on answers we did not collect. We therefore report its cost precisely and its benefit only as an upper bound.
+
+\subsection{Human factors}
+
+Decision aids change how people decide. Automation bias leads users to accept a wrong suggestion (commission) or to miss what the aid did not suggest (omission)~\citep{parasuraman2010complacency}. Guidelines for human--AI interaction recommend making clear what the system can do and how well, supporting efficient correction and dismissal, and scoping services when in doubt~\citep{amershi2019guidelines}. These considerations motivate our choices: no preselection, a short list, and explicit silence when confidence is low.
+
+\subsection{Evaluation pitfalls}
+
+Leakage, the use of information at training time that would not be available at prediction time, inflates results in subtle ways~\citep{kaufman2012leakage}. With historical descriptions as memory, a duplicate or near-duplicate of the query in memory is exactly such a leak; we prevent it with group-disjoint splits. Requests in the same group are also correlated, so we resample whole groups when estimating uncertainty~\citep{field2007bootstrap}. Rates are reported with Wilson intervals~\citep{wilson1927}.

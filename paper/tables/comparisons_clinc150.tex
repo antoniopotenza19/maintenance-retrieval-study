@@ -1,0 +1,14 @@
+\begin{tabular}{@{}lllrrr@{}}
+\toprule
+RQ & Reference $\rightarrow$ challenger & Metric & $\Delta$ (pp) & 95\% interval & gained / lost \\
+\midrule
+RQ1 & \texttt{bm25-T} $\rightarrow$ \texttt{bm25-H} & first & +39.0 & [+37.4, +40.7] & 1938 / 181 \\
+RQ1 & \texttt{bm25-T} $\rightarrow$ \texttt{bm25-H} & hit@3 & +36.2 & [+34.8, +37.6] & 1676 / 47 \\
+RQ1 & \texttt{tfidf-T} $\rightarrow$ \texttt{tfidf-H} & first & +39.1 & [+37.5, +40.7] & 1897 / 136 \\
+RQ1 & \texttt{tfidf-T} $\rightarrow$ \texttt{tfidf-H} & hit@3 & +35.4 & [+34.0, +36.8] & 1616 / 23 \\
+RQ1 & \texttt{ngram-T} $\rightarrow$ \texttt{ngram-H} & first & +31.0 & [+29.4, +32.5] & 1591 / 198 \\
+RQ1 & \texttt{ngram-T} $\rightarrow$ \texttt{ngram-H} & hit@3 & +28.8 & [+27.4, +30.2] & 1357 / 60 \\
+RQ2 & \texttt{bm25-H} $\rightarrow$ \texttt{L-H} & first & +0.4 & [-0.2, +0.9] & 78 / 61 \\
+RQ2 & \texttt{bm25-H} $\rightarrow$ \texttt{L-H} & hit@3 & +0.2 & [-0.2, +0.6] & 49 / 41 \\
+\bottomrule
+\end{tabular}

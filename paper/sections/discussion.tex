@@ -1,0 +1,25 @@
+\section{Discussion}
+\label{sec:discussion}
+
+\subsection{What the results suggest}
+
+\paragraph{Knowledge before models.} Across both maintenance collections, the largest and most reliable gains came from writing down domain knowledge: a vocabulary of variants and a few aliases per entry. This agrees with the technical-language-processing view that domain dictionaries and goal-driven representations are prerequisites, not refinements~\citep{brundage2021tlp}. A vocabulary of a few hundred variants is cheap to write, easy to audit and easy to correct when a technician uses a new abbreviation; none of those properties hold for a trained model.
+
+\paragraph{Fusion by rank is a good default.} Rank fusion let us combine a structured channel whose scores take four values with lexical channels on unrelated scales, with no calibration and no tuning~\citep{cormack2009rrf}. The fused system was the most accurate on the first suggestion on both maintenance collections. Its weakness is the opposite of the structured channel's: it always answers.
+
+\paragraph{Memory is double-edged.} Historical descriptions are the natural way to adapt a retriever to a site's language, and on CLINC150 they are the only knowledge available. On MaintIE they hurt the first position. The cause is not leakage, which the group splits prevent, but imbalance: a frequent class accumulates many remembered texts, and with them many incidental words that match unrelated queries. Representing memory per text rather than per entry (nearest-form matching), down-weighting frequent entries, or using memory only as a tie-breaker are natural remedies; we did not test them, to keep the configurations frozen.
+
+\paragraph{Order is rarely the problem.} When the retriever finds the expected entry, it usually puts it first. The remaining errors are entries missing from the list, or lists that should not exist at all. This is why rerankers, including far stronger neural ones than ours, have little to gain here.
+
+\paragraph{The policy is the product.} The most consequential choices are not in the ranking but in the decision: how many suggestions to show, when to stay silent, when to ask. The fused system and the reference are not better and worse versions of one thing. One maximises the chance that the first suggestion is right; the other minimises the chance of suggesting work that was not done or does not belong in the catalogue. The right balance depends on what a wrong entry costs in the organisation's reporting and on how technicians react to an empty list and to a question~\citep{amershi2019guidelines,parasuraman2010complacency}. Those are empirical questions about people, and this study does not answer them.
+
+\subsection{Threats to validity}
+\label{sec:threats}
+
+\paragraph{Construct validity.} The synthetic labels are the generator's decisions, and the generator encodes its author's idea of how technicians write. MaintIE activity classes are coarser than a plant's task catalogue, and an annotated activity is not necessarily what a planner would record; treating texts without an activity as requests that should get no answer is a simplification, since many describe faults that lead to work. Counting a question as a miss and \emph{reachable} as an upper bound brackets the value of questions without measuring it.
+
+\paragraph{Internal validity.} All configurations were frozen on one development collection before any test run, and the test collections were run once. The development collection is drawn from the same generator as the test collection, so choices tuned to the generator's quirks would not be exposed by the synthetic test; MaintIE and CLINC150 partly address this. The vocabulary and the MaintIE class-to-action table were written with knowledge of the MaintIE class list, which favours the structured channel on MaintIE. Hyper-parameters (BM25 $k_1$ and $b$, the RRF constant, the $n$-gram range, the structured scores) were fixed once and never searched; other values could reorder close configurations.
+
+\paragraph{Statistical validity.} Bootstrap intervals are percentile intervals over groups, not corrected for the number of comparisons. With up to 34 comparisons per collection, a few intervals excluding zero by a small margin are expected by chance. We base conclusions on effects that are large, consistent across channels and collections, or both.
+
+\paragraph{External validity.} All texts are in English. The synthetic catalogue has 79 entries and MaintIE 16; real catalogues can have hundreds, with many near-duplicate entries, which would make the first position harder for every method. The results say nothing about time pressure, mobile interfaces or the social context in which reports are written.

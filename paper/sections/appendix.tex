@@ -1,0 +1,78 @@
+\section{Complete result tables}
+\label{app:tables}
+
+This appendix gives the CLINC150 results and every pre-specified comparison on the test collections. $\Delta$ is challenger minus reference over in-scope requests, in percentage points; the interval is a paired cluster bootstrap over groups with 2\,000 resamples; \emph{gained} and \emph{lost} count the requests that only the challenger, or only the reference, got right.
+
+\begin{table}[H]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\caption{CLINC150 test split: 4\,500 in-scope and 1\,000 out-of-scope queries. Columns as in Table~\ref{tab:summary-synth}.}
+\label{tab:summary-clinc}
+\input{tables/summary_clinc150.tex}
+\end{table}
+
+\begin{table}[H]
+\centering
+\scriptsize
+\caption{Pre-specified comparisons on CLINC150.}
+\label{tab:comparisons-clinc}
+\input{tables/comparisons_clinc150.tex}
+\end{table}
+
+\begin{table}[p]
+\centering
+\scriptsize
+\caption{Pre-specified comparisons on the synthetic test collection.}
+\label{tab:comparisons}
+\input{tables/comparisons_synthetic-test.tex}
+\end{table}
+
+\begin{table}[p]
+\centering
+\scriptsize
+\caption{Pre-specified comparisons on the MaintIE activity task.}
+\label{tab:comparisons-maintie}
+\input{tables/comparisons_maintie.tex}
+\end{table}
+
+\clearpage
+\section{Development collection}
+\label{app:dev}
+
+The configurations were designed on this collection. Its results are reported for completeness and are not evidence.
+
+\begin{table}[H]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\caption{Synthetic development collection (seed 2026): 849 in-scope and 106 out-of-scope lines. Columns as in Table~\ref{tab:summary-synth}.}
+\label{tab:summary-dev}
+\input{tables/summary_synthetic-dev.tex}
+\end{table}
+
+\begin{table}[p]
+\centering
+\scriptsize
+\caption{Pre-specified comparisons on the development collection.}
+\label{tab:comparisons-dev}
+\input{tables/comparisons_synthetic-dev.tex}
+\end{table}
+
+\clearpage
+\section{Reproducing this report}
+\label{app:repro}
+
+From a clone of the repository, with Python 3.9 or newer and no other package:
+
+\begin{verbatim}
+python -m pytest -q
+python scripts/fetch_data.py
+python experiments/run_experiments.py --public
+python experiments/analysis/vocabulary_overlap.py
+python scripts/make_figures.py
+python scripts/make_tables.py
+cd paper && tectonic -X compile main.tex --outdir build
+\end{verbatim}
+
+The second command downloads MaintIE and CLINC150 at pinned commits and checks their SHA-256 digests. The third writes the result tables and a manifest with the digests of all inputs and of the source code. The next three regenerate the README figures, the data and tables read by this report, and the last one the report itself.

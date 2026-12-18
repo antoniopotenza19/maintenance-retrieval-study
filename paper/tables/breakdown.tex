@@ -1,0 +1,19 @@
+\begin{tabular}{@{}lrrrrrrrrr@{}}
+\toprule
+& & \multicolumn{2}{c}{\texttt{ngram-VSH}} & \multicolumn{2}{c}{\texttt{KL-VSH}} & \multicolumn{2}{c}{\texttt{R-wait}} & \multicolumn{2}{c}{\texttt{R}} \\
+\cmidrule(lr){3-4}\cmidrule(lr){5-6}\cmidrule(lr){7-8}\cmidrule(lr){9-10}
+Kind of line & $n$ & first & hit@3 & first & hit@3 & first & hit@3 & first & hit@3 \\
+\midrule
+one task & 579 & 80.0 & 97.9 & 80.8 & 95.2 & 66.8 & 75.0 & 72.9 & 81.0 \\
+two tasks & 128 & 83.6 & 98.4 & 89.1 & 98.4 & 80.5 & 88.3 & 84.4 & 92.2 \\
+with a typo & 134 & 73.1 & 94.0 & 61.2 & 83.6 & 41.8 & 48.5 & 54.5 & 61.2 \\
+implicit object & 33 & 18.2 & 42.4 & 27.3 & 45.5 & 21.2 & 21.2 & 21.2 & 21.2 \\
+vague verb & 49 & 61.2 & 87.8 & 65.3 & 83.7 & 8.2 & 8.2 & 59.2 & 59.2 \\
+\midrule
+& & \multicolumn{2}{c}{empty} & \multicolumn{2}{c}{empty} & \multicolumn{2}{c}{empty} & \multicolumn{2}{c}{empty} \\
+\midrule
+out of catalogue & 36 & \multicolumn{2}{c}{0.0} & \multicolumn{2}{c}{0.0} & \multicolumn{2}{c}{80.6} & \multicolumn{2}{c}{80.6} \\
+observation & 37 & \multicolumn{2}{c}{0.0} & \multicolumn{2}{c}{0.0} & \multicolumn{2}{c}{62.2} & \multicolumn{2}{c}{21.6} \\
+not done & 26 & \multicolumn{2}{c}{0.0} & \multicolumn{2}{c}{0.0} & \multicolumn{2}{c}{76.9} & \multicolumn{2}{c}{3.8} \\
+\bottomrule
+\end{tabular}

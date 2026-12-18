@@ -1,0 +1,44 @@
+\section{Task definition}
+\label{sec:task}
+
+\subsection{Requests, catalogue and decisions}
+
+Let $\mathcal{C} = \{c_1, \dots, c_M\}$ be a controlled catalogue. Each entry $c$ has an identifier, a title, optional aliases, and optional structured attributes: an \emph{action} (\emph{replace}, \emph{lubricate}, \dots), an \emph{object} (\emph{rolling bearing}, \emph{v-belt}, \dots) and the object's \emph{family}. Some entries are generic and have no object (\emph{Machine start-up assistance}).
+
+A request $q$ is a short text with a set of expected entries $Y(q) \subseteq \mathcal{C}$. The set may contain several entries, when one description reports several tasks, or none, when the text is an observation, a non-maintenance activity or work that has not been carried out. We call $q$ \emph{in scope} if $Y(q) \neq \emptyset$ and \emph{out of scope} otherwise.
+
+Requests come in groups $g(q)$: the lines of one job report, or identical texts. Requests of the same group must not inform each other.
+
+For each request the system returns a \emph{decision}
+\[
+  d(q) = \big(P, \; Q, \; O\big),
+\]
+where $P = (p_1, \dots, p_k)$ is an ordered list of at most $K = 3$ proposed entries, $Q$ is either empty or one clarification question (about the \textsf{state} of the work, the \textsf{action} or the \textsf{object}), and $O$ is the list of options offered with that question. $P = \varnothing$ and $Q = \varnothing$ is an abstention. No entry of $P$ or $O$ is preselected: the person chooses.
+
+\subsection{What a good decision is}
+
+The three requirements of Section~\ref{sec:introduction} translate into an ordering of outcomes for an in-scope request:
+
+\begin{enumerate}
+  \item the first proposal is expected: $p_1 \in Y(q)$;
+  \item an expected entry is proposed lower in the list;
+  \item a question is asked whose options include an expected entry;
+  \item nothing is proposed;
+  \item only unexpected entries are proposed.
+\end{enumerate}
+
+The position of outcomes 3 and 4 relative to 2 depends on the interface and on how technicians answer, which this study does not measure. For an out-of-scope request the right outcome is no proposal; a question is acceptable when it reflects the reason the request is out of scope (for example, asking whether work that is \emph{to be done} was in fact done).
+
+\subsection{Metrics}
+
+The primary metric is the rate of correct first proposals over in-scope requests,
+\[
+  \mathrm{first} = \frac{1}{|\mathcal{Q}_{\mathrm{in}}|} \sum_{q \in \mathcal{Q}_{\mathrm{in}}} \mathbb{1}\big[P(q) \neq \varnothing \wedge p_1(q) \in Y(q)\big].
+\]
+Options of a question are not proposals: a request answered only by a question counts as a miss. Secondary metrics are hit@$k$ (an expected entry among the first $k$ proposals), complete@3 (all expected entries among the first three), MRR@3, the mean list length, the number of empty lists among in-scope requests, the number of questions, and the number of out-of-scope requests left without proposals.
+
+We also report \emph{reachable}: an expected entry is among the proposals or the options of the question. It is the score that perfect answers to every question would allow, not a performance. Finally, for abstention, \emph{coverage} is the share of all requests that receive a proposal and \emph{selective risk} the share of those whose first proposal is wrong, an out-of-scope request with any proposal counting as wrong~\citep{geifman2017selective}.
+
+\subsection{Why not a classifier}
+
+The task could be framed as multi-label classification over $\mathcal{C}$. We do not, for two reasons. First, real catalogues change: entries are added, merged and renamed, and in our motivating setting labelled examples exist only for a fraction of the entries. Retrieval over entry texts handles a new entry as soon as it has a title. Second, the decision about what to show, including silence and questions, is the part of the problem we most want to study, and it is easier to isolate when the ranking itself has no trained parameters.

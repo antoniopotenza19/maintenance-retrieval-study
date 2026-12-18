@@ -1,0 +1,4 @@
+x,kind,n,ngram_empty,kl_empty,rwait_empty,r_empty
+0,out_of_catalogue,36,0.0000,0.0000,0.8056,0.8056
+1,observation,37,0.0000,0.0000,0.6216,0.2162
+2,not_done,26,0.0000,0.0000,0.7692,0.0385

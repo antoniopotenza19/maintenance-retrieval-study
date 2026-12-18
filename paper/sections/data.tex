@@ -1,0 +1,76 @@
+\section{Data}
+\label{sec:data}
+
+Table~\ref{tab:data} summarises the four collections. None contains industrial data.
+
+\begin{table}[t]
+\centering
+\small
+\caption{Collections. In scope: at least one expected entry. Groups: units of the split.}
+\label{tab:data}
+\begin{tabular}{@{}lrrrrrl@{}}
+\toprule
+Collection & requests & in scope & out of scope & groups & catalogue & role \\
+\midrule
+Synthetic dev (seed 2026) & 955 & 849 & 106 & 320 & 79 & design and freezing \\
+Synthetic test (seed 7) & 888 & 789 & 99 & 320 & 79 & test, run once \\
+MaintIE activity task & 1\,076 & 687 & 389 & 1\,057 & 16 & test, run once \\
+CLINC150 test split & 5\,500 & 4\,500 & 1\,000 & 5\,500 & 150 & test, run once \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Synthetic maintenance collection}
+
+\paragraph{Why synthetic.} The descriptions that motivated this work are confidential, and public maintenance corpora are annotated for information extraction, not for mapping to a task catalogue. A generator lets us control the phenomena that make the task hard, measure each separately, and publish everything.
+
+\paragraph{World.} The generator invents a plant with 30 object types in 8 families (rotating, fluid, transmission, drive, electrical, conveying, structure, lubricant), 12 actions and 75 allowed action--object pairs. Each pair is a catalogue entry with an office-style title and one or two curated aliases (\emph{Rolling bearing replacement}; aliases \emph{bearing change}, \emph{renewal of bearing}). Four generic entries without an object complete the catalogue of 79 entries.
+
+\paragraph{Jobs and lines.} A \emph{job} is a short report on one machine (\emph{P-101}, \emph{CV-7}, \emph{line 3}, \dots) with one to five lines. Each line is drawn independently and written with a \emph{worker vocabulary} that lives only in the generator: past tenses, abbreviations, slang (\emph{nipped up}, \emph{put in new}), and six sentence patterns (\emph{\{verb\} \{object\} on \{machine\}}, \emph{\{machine\} - \{verb\} \{object\}}, \dots). The kind of line is drawn as follows.
+
+\begin{center}
+\small
+\begin{tabular}{@{}llll@{}}
+\toprule
+Kind & Probability & Example & Expected \\
+\midrule
+out of catalogue & 0.05 & \emph{attended safety meeting} & none \\
+observation & 0.04 & \emph{pump noisy on P-101} & none \\
+not done & 0.04 & \emph{seal to be replaced next shift} & none \\
+vague verb & 0.04 & \emph{sorted pump on P-204} & one \\
+two tasks & 0.15 & \emph{chngd brg + greased} & two \\
+one task & 0.68 & \emph{vee belt retensioned on CV-7} & one \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+A one-task line leaves its object implicit (\emph{replaced it}) with probability 0.06. Every line then receives a typo in one word of five or more letters with probability 0.15. Table~\ref{tab:breakdown} gives the resulting counts on the test collection.
+
+\paragraph{Separation of vocabularies.} The retrieval vocabulary was frozen before the generator was written, and the generator never reads it; a unit test inspects the generator's syntax tree to enforce this. Of the worker variants, only \overlapActions{} action variants and \overlapObjects{} object variants are known to the vocabulary. The unknown ones (\emph{chngd}, \emph{nipped up}, \emph{put in new}, \emph{sensr}, \emph{impelller}, \dots) are realistic gaps rather than rules tuned to the benchmark.
+
+\paragraph{Validity.} The expected entries of a line are those the generator decided. A synthetic score therefore measures agreement with the generator's assumptions, which are those of the author. It is useful for comparing components under controlled phenomena, not for estimating performance on real descriptions.
+
+\paragraph{Development and test.} Seed 2026 is the development collection: it was used to design every component and is shipped with the code. Seed 7 is the test collection. Both have 320 jobs.
+
+\subsection{MaintIE activity identification}
+
+MaintIE~\citep{bikaun2024maintie} provides 1\,076 maintenance short texts annotated by experts with a fine-grained scheme. We derive an \emph{activity identification} task from it:
+
+\begin{itemize}
+  \item the catalogue is the 16 leaf classes under \emph{Activity} (\emph{Replace}, \emph{Repair}, \emph{Inspect}, \emph{Service}, \emph{Diagnose}, \dots), titled by their names, with the example terms of the scheme documentation as aliases;
+  \item the expected entries of a text are the activity classes annotated in it: 622 texts have one, 65 have two or three;
+  \item the 389 texts without an annotated activity (mostly observations such as \emph{pump leaking}) are out of scope;
+  \item texts identical after normalisation form a group (1\,057 groups).
+\end{itemize}
+
+For the structured channel, each class is mapped to vocabulary actions by a fixed table written for this study (\emph{Service} $\to$ clean, lubricate, service, refill, drain; \emph{Repair} $\to$ repair, overhaul, weld; \dots). Two classes, \emph{Admin} and \emph{Perform}, have no action. The classes carry no object, so the structured matcher can only confirm actions here, and its \emph{family} is a coarse split between maintenance and supporting activities. The mapping table and the vocabulary were written with knowledge of the MaintIE class list, but before any MaintIE text other than the two examples in its documentation was read. This favours the structured channel on MaintIE and is a limitation (Section~\ref{sec:threats}).
+
+The class distribution is skewed: \emph{Replace} accounts for 347 of 755 expected labels, \emph{Repair} for 127, and six classes have ten or fewer.
+
+\subsection{CLINC150}
+
+CLINC150~\citep{larson2019clinc} is an intent-classification benchmark with 150 intents across ten domains and a set of out-of-scope queries. It has nothing to do with maintenance. We use it to check that the lexical and abstention components behave sensibly on a standard, larger dataset with a reject class. Each intent is a catalogue entry titled by its name (\emph{transfer}, \emph{pin\_change}, \dots) with no aliases and no structured attributes. The 15\,000 in-scope training utterances form the memory. The validation split (3\,100 utterances) is used once, to choose an abstention threshold, and the test split (5\,500) once, to report it. Each utterance is its own group.
+
+\subsection{Provenance and licences}
+
+MaintIE (MIT licence) and CLINC150 (CC BY 3.0) are downloaded from their official repositories at pinned commits and verified by SHA-256 digests; they are not redistributed. The synthetic generator, its output and the vocabulary were written for this study and are released under the MIT licence.

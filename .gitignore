@@ -1,0 +1,44 @@
+# Allowlist. Only the paths listed below are versioned; anything else stays
+# local unless it is added here on purpose. See docs/data_statement.md.
+/*
+!/.gitignore
+!/LICENSE
+!/LICENSE-docs
+!/README.md
+!/REPRODUCIBILITY.md
+!/CONTRIBUTING.md
+!/CITATION.cff
+!/PUBLIC_RELEASE.json
+!/pyproject.toml
+!/src/
+!/tests/
+!/experiments/
+!/examples/
+!/scripts/
+!/docs/
+!/paper/
+
+# Never versioned, even inside allowed folders
+/data/
+/experiments/results/runs/
+/experiments/results/synthetic-only/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+.DS_Store
+*.local.*
+
+# LaTeX build products; the PDF is attached to the release instead
+/paper/build/
+/paper/*.pdf
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.xdv

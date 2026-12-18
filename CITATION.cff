@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software or the report, please cite it as below."
+title: "Hybrid retrieval for maintenance task identification: an exploratory study"
+type: software
+authors:
+  - family-names: Potenza
+    given-names: Antonio
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/antoniopotenza19/maintenance-retrieval-study"
+keywords:
+  - information retrieval
+  - maintenance work orders
+  - technical language processing
+  - BM25
+  - rank fusion
+  - selective prediction

@@ -1,0 +1,1058 @@
+[
+ {
+  "id": "T001",
+  "title": "Rolling bearing replacement",
+  "aliases": [
+   "bearing change",
+   "renewal of bearing"
+  ],
+  "attributes": {
+   "action": "replace",
+   "object": "bearing",
+   "family": "rotating"
+  },
+  "generic": false
+ },
+ {
+  "id": "T002",
+  "title": "Lubrication of rolling bearing",
+  "aliases": [
+   "greasing of bearing"
+  ],
+  "attributes": {
+   "action": "lubricate",
+   "object": "bearing",
+   "family": "rotating"
+  },
+  "generic": false
+ },
+ {
+  "id": "T003",
+  "title": "Rolling bearing inspection",
+  "aliases": [
+   "bearing check",
+   "visual check of bearing"
+  ],
+  "attributes": {
+   "action": "inspect",
+   "object": "bearing",
+   "family": "rotating"
+  },
+  "generic": false
+ },
+ {
+  "id": "T004",
+  "title": "Replacement of mechanical seal",
+  "aliases": [
+   "shaft seal change",
+   "renewal of shaft seal"
+  ],
+  "attributes": {
+   "action": "replace",
+   "object": "seal",
+   "family": "fluid"
+  },
+  "generic": false
+ },
+ {
+  "id": "T005",
+  "title": "Mechanical seal inspection",
+  "aliases": [
+   "shaft seal check",
+   "visual check of shaft seal"
+  ],
+  "attributes": {
+   "action": "inspect",
+   "object": "seal",
+   "family": "fluid"
+  },
+  "generic": false
+ },
+ {
+  "id": "T006",
+  "title": "Replacement of flange gasket",
+  "aliases": [
+   "gasket change",
+   "renewal of gasket"
+  ],
+  "attributes": {
+   "action": "replace",
+   "object": "gasket",
+   "family": "fluid"
+  },
+  "generic": false
+ },
+ {
+  "id": "T007",
+  "title": "V-belt replacement",
+  "aliases": [
+   "drive belt change",
+   "renewal of drive belt"
+  ],
+  "attributes": {
+   "action": "replace",
+   "object": "belt",
+   "family": "transmission"
+  },
+  "generic": false
+ },
+ {
+  "id": "T008",
+  "title": "Adjustment of V-belt",
+  "aliases": [
+   "drive belt setting"
+  ],
+  "attributes": {
+   "action": "adjust",
+   "object": "belt",
+   "family": "transmission"
+  },
+  "generic": false
+ },
+ {
+  "id": "T009",
+  "title": "V-belt inspection",
+  "aliases": [
+   "drive belt check",
+   "visual check of drive belt"
+  ],
+  "attributes": {
+   "action": "inspect",
+   "object": "belt",
+   "family": "transmission"
+  },
+  "generic": false
+ },
+ {
+  "id": "T010",
+  "title": "Alignment of V-belt",
+  "aliases": [
+   "drive belt alignment check"
+  ],
+  "attributes": {
+   "action": "align",
+   "object": "belt",
+   "family": "transmission"
+  },
+  "generic": false
+ },
+ {
+  "id": "T011",
+  "title": "Drive chain replacement",
+  "aliases": [
+   "roller chain change",
+   "renewal of roller chain"
+  ],
+  "attributes": {
+   "action": "replace",
+   "object": "chain",
+   "family": "transmission"
+  },
+  "generic": false
+ },
+ {
+  "id": "T012",
+  "title": "Adjustment of drive chain",
+  "aliases": [
+   "roller chain setting"
+  ],
+  "attributes": {
+   "action": "adjust",
+   "object": "chain",
+   "family": "transmission"
+  },
+  "generic": false
+ },
+ {
+  "id": "T013",
+  "title": "Drive chain lubrication",
+  "aliases": [
+   "greasing of roller chain"
+  ],
+  "attributes": {
+   "action": "lubricate",
+   "object": "chain",
+   "family": "transmission"
+  },
+  "generic": false
+ },
+ {
+  "id": "T014",
+  "title": "Replacement of chain sprocket",
+  "aliases": [
+   "sprocket change",
+   "renewal of sprocket"
+  ],
+  "attributes": {
+   "action": "replace",
+   "object": "sprocket",
+   "family": "transmission"
+  },
+  "generic": false
+ },
+ {
+  "id": "T015",
+  "title": "Belt pulley replacement",
+  "aliases": [
+   "sheave change",
+   "renewal of sheave"
+  ],
+  "attributes": {
+   "action": "replace",
+   "object": "pulley",
+   "family": "transmission"
+  },
+  "generic": false
+ },
+ {
+  "id": "T016",
+  "title": "Alignment of belt pulley",
+  "aliases": [
+   "sheave alignment check"
+  ],
+  "attributes": {
+   "action": "align",
+   "object": "pulley",
+   "family": "transmission"
+  },
+  "generic": false
+ },
+ {
+  "id": "T017",
+  "title": "Shaft coupling replacement",
+  "aliases": [
+   "flexible coupling change",
+   "renewal of flexible coupling"
+  ],
+  "attributes": {
+   "action": "replace",
+   "object": "coupling",
+   "family": "rotating"
+  },
+  "generic": false
+ },
+ {
+  "id": "T018",
+  "title": "Alignment of shaft coupling",
+  "aliases": [
+   "flexible coupling alignment check"
+  ],
+  "attributes": {
+   "action": "align",
+   "object": "coupling",
+   "family": "rotating"
+  },
+  "generic": false
+ },
+ {
+  "id": "T019",
+  "title": "Shaft coupling inspection",
+  "aliases": [
+   "flexible coupling check",
+   "visual check of flexible coupling"
+  ],
+  "attributes": {
+   "action": "inspect",
+   "object": "coupling",
+   "family": "rotating"
+  },
+  "generic": false
+ },
+ {
+  "id": "T020",
+  "title": "Replacement of electric motor",
+  "aliases": [
+   "drive motor change",
+   "renewal of drive motor"
+  ],
+  "attributes": {
+   "action": "replace",
+   "object": "motor",
+   "family": "drive"
+  },
+  "generic": false
+ },
+ {
+  "id": "T021",
+  "title": "Electric motor overhaul",
+  "aliases": [
+   "drive motor rebuild"
+  ],
+  "attributes": {
+   "action": "overhaul",
+   "object": "motor",
+   "family": "drive"
+  },
+  "generic": false
+ },
+ {
+  "id": "T022",
+  "title": "Inspection of electric motor",
+  "aliases": [
+   "drive motor check",
+   "visual check of drive motor"
+  ],
+  "attributes": {
+   "action": "inspect",
+   "object": "motor",
+   "family": "drive"
+  },
+  "generic": false
+ },
+ {
+  "id": "T023",
+  "title": "Electric motor functional test",
+  "aliases": [
+   "drive motor test run"
+  ],
+  "attributes": {
+   "action": "test",
+   "object": "motor",
+   "family": "drive"
+  },
+  "generic": false
+ },
+ {
+  "id": "T024",
+  "title": "Replacement of gear reducer",
+  "aliases": [
+   "gearbox change",
+   "renewal of gearbox"
+  ],
+  "attributes": {
+   "action": "replace",
+   "object": "gearbox",
+   "family": "drive"
+  },
+  "generic": false
+ },
+ {
+  "id": "T025",
+  "title": "Gear reducer overhaul",
+  "aliases": [
+   "gearbox rebuild"
+  ],
+  "attributes": {
+   "action": "overhaul",
+   "object": "gearbox",
+   "family": "drive"
+  },
+  "generic": false
+ },
+ {
+  "id": "T026",
+  "title": "Inspection of gear reducer",
+  "aliases": [
+   "gearbox check",
+   "visual check of gearbox"
+  ],
+  "attributes": {
+   "action": "inspect",
+   "object": "gearbox",
+   "family": "drive"
+  },
+  "generic": false
+ },
+ {
+  "id": "T027",
+  "title": "Centrifugal pump replacement",
+  "aliases": [
+   "pump unit change",
+   "renewal of pump unit"
+  ],
+  "attributes": {
+   "action": "replace",
+   "object": "pump",
+   "family": "fluid"
+  },
+  "generic": false
+ },
+ {
+  "id": "T028",
+  "title": "Overhaul of centrifugal pump",
+  "aliases": [
+   "pump unit rebuild"
+  ],
+  "attributes": {
+   "action": "overhaul",
+   "object": "pump",
+   "family": "fluid"
+  },
+  "generic": false
+ },
+ {
+  "id": "T029",
+  "title": "Centrifugal pump repair",
+  "aliases": [
+   "pump unit fix"
+  ],
+  "attributes": {
+   "action": "repair",
+   "object": "pump",
+   "family": "fluid"
+  },
+  "generic": false
+ },
+ {
+  "id": "T030",
+  "title": "Functional test of centrifugal pump",
+  "aliases": [
+   "pump unit test run"
+  ],
+  "attributes": {
+   "action": "test",
+   "object": "pump",
+   "family": "fluid"
+  },
+  "generic": false
+ },
+ {
+  "id": "T031",
+  "title": "Pump impeller replacement",
+  "aliases": [
+   "impeller change",
+   "renewal of impeller"
+  ],
+  "attributes": {
+   "action": "replace",
+   "object": "impeller",
+   "family": "fluid"
+  },
+  "generic": false
+ },
+ {
+  "id": "T032",
+  "title": "Cleaning of pump impeller",
+  "aliases": [
+   "impeller wash"
+  ],
+  "attributes": {
+   "action": "clean",
+   "object": "impeller",
+   "family": "fluid"
+  },
+  "generic": false
+ },
+ {
+  "id": "T033",
+  "title": "Control valve replacement",
+  "aliases": [
+   "valve change",
+   "renewal of valve"
+  ],
+  "attributes": {
+   "action": "replace",
+   "object": "valve",
+   "family": "fluid"
+  },
+  "generic": false
+ },
+ {
+  "id": "T034",
+  "title": "Repair of control valve",
+  "aliases": [
+   "valve fix"
+  ],
+  "attributes": {
+   "action": "repair",
+   "object": "valve",
+   "family": "fluid"
+  },
+  "generic": false
+ },
+ {
+  "id": "T035",
+  "title": "Control valve calibration",
+  "aliases": [
+   "valve calibration check"
+  ],
+  "attributes": {
+   "action": "calibrate",
+   "object": "valve",
+   "family": "fluid"
+  },
+  "generic": false
+ },
+ {
+  "id": "T036",
+  "title": "Functional test of control valve",
+  "aliases": [
+   "valve test run"
+  ],
+  "attributes": {
+   "action": "test",
+   "object": "valve",
+   "family": "fluid"
+  },
+  "generic": false
+ },
+ {
+  "id": "T037",
+  "title": "Solenoid valve coil replacement",
+  "aliases": [
+   "solenoid change",
+   "renewal of solenoid"
+  ],
+  "attributes": {
+   "action": "replace",
+   "object": "solenoid",
+   "family": "fluid"
+  },
+  "generic": false
+ },
+ {
+  "id": "T038",
+  "title": "Functional test of solenoid valve coil",
+  "aliases": [
+   "solenoid test run"
+  ],
+  "attributes": {
+   "action": "test",
+   "object": "solenoid",
+   "family": "fluid"
+  },
+  "generic": false
+ },
+ {
+  "id": "T039",
+  "title": "Hydraulic hose replacement",
+  "aliases": [
+   "flexible hose change",
+   "renewal of flexible hose"
+  ],
+  "attributes": {
+   "action": "replace",
+   "object": "hose",
+   "family": "fluid"
+  },
+  "generic": false
+ },
+ {
+  "id": "T040",
+  "title": "Repair of hydraulic hose",
+  "aliases": [
+   "flexible hose fix"
+  ],
+  "attributes": {
+   "action": "repair",
+   "object": "hose",
+   "family": "fluid"
+  },
+  "generic": false
+ },
+ {
+  "id": "T041",
+  "title": "Filter cartridge replacement",
+  "aliases": [
+   "filter element change",
+   "renewal of filter element"
+  ],
+  "attributes": {
+   "action": "replace",
+   "object": "filter",
+   "family": "fluid"
+  },
+  "generic": false
+ },
+ {
+  "id": "T042",
+  "title": "Cleaning of filter cartridge",
+  "aliases": [
+   "filter element wash"
+  ],
+  "attributes": {
+   "action": "clean",
+   "object": "filter",
+   "family": "fluid"
+  },
+  "generic": false
+ },
+ {
+  "id": "T043",
+  "title": "Spray nozzle replacement",
+  "aliases": [
+   "nozzle change",
+   "renewal of nozzle"
+  ],
+  "attributes": {
+   "action": "replace",
+   "object": "nozzle",
+   "family": "fluid"
+  },
+  "generic": false
+ },
+ {
+  "id": "T044",
+  "title": "Cleaning of spray nozzle",
+  "aliases": [
+   "nozzle wash"
+  ],
+  "attributes": {
+   "action": "clean",
+   "object": "nozzle",
+   "family": "fluid"
+  },
+  "generic": false
+ },
+ {
+  "id": "T045",
+  "title": "Spray nozzle adjustment",
+  "aliases": [
+   "nozzle setting"
+  ],
+  "attributes": {
+   "action": "adjust",
+   "object": "nozzle",
+   "family": "fluid"
+  },
+  "generic": false
+ },
+ {
+  "id": "T046",
+  "title": "Replacement of pneumatic cylinder",
+  "aliases": [
+   "actuator change",
+   "renewal of actuator"
+  ],
+  "attributes": {
+   "action": "replace",
+   "object": "cylinder",
+   "family": "fluid"
+  },
+  "generic": false
+ },
+ {
+  "id": "T047",
+  "title": "Pneumatic cylinder repair",
+  "aliases": [
+   "actuator fix"
+  ],
+  "attributes": {
+   "action": "repair",
+   "object": "cylinder",
+   "family": "fluid"
+  },
+  "generic": false
+ },
+ {
+  "id": "T048",
+  "title": "Adjustment of pneumatic cylinder",
+  "aliases": [
+   "actuator setting"
+  ],
+  "attributes": {
+   "action": "adjust",
+   "object": "cylinder",
+   "family": "fluid"
+  },
+  "generic": false
+ },
+ {
+  "id": "T049",
+  "title": "Proximity sensor replacement",
+  "aliases": [
+   "inductive sensor change",
+   "renewal of inductive sensor"
+  ],
+  "attributes": {
+   "action": "replace",
+   "object": "sensor",
+   "family": "electrical"
+  },
+  "generic": false
+ },
+ {
+  "id": "T050",
+  "title": "Adjustment of proximity sensor",
+  "aliases": [
+   "inductive sensor setting"
+  ],
+  "attributes": {
+   "action": "adjust",
+   "object": "sensor",
+   "family": "electrical"
+  },
+  "generic": false
+ },
+ {
+  "id": "T051",
+  "title": "Proximity sensor calibration",
+  "aliases": [
+   "inductive sensor calibration check"
+  ],
+  "attributes": {
+   "action": "calibrate",
+   "object": "sensor",
+   "family": "electrical"
+  },
+  "generic": false
+ },
+ {
+  "id": "T052",
+  "title": "Functional test of proximity sensor",
+  "aliases": [
+   "inductive sensor test run"
+  ],
+  "attributes": {
+   "action": "test",
+   "object": "sensor",
+   "family": "electrical"
+  },
+  "generic": false
+ },
+ {
+  "id": "T053",
+  "title": "Rotary encoder replacement",
+  "aliases": [
+   "encoder change",
+   "renewal of encoder"
+  ],
+  "attributes": {
+   "action": "replace",
+   "object": "encoder",
+   "family": "electrical"
+  },
+  "generic": false
+ },
+ {
+  "id": "T054",
+  "title": "Calibration of rotary encoder",
+  "aliases": [
+   "encoder calibration check"
+  ],
+  "attributes": {
+   "action": "calibrate",
+   "object": "encoder",
+   "family": "electrical"
+  },
+  "generic": false
+ },
+ {
+  "id": "T055",
+  "title": "Temperature probe replacement",
+  "aliases": [
+   "thermocouple change",
+   "renewal of thermocouple"
+  ],
+  "attributes": {
+   "action": "replace",
+   "object": "thermocouple",
+   "family": "electrical"
+  },
+  "generic": false
+ },
+ {
+  "id": "T056",
+  "title": "Calibration of temperature probe",
+  "aliases": [
+   "thermocouple calibration check"
+  ],
+  "attributes": {
+   "action": "calibrate",
+   "object": "thermocouple",
+   "family": "electrical"
+  },
+  "generic": false
+ },
+ {
+  "id": "T057",
+  "title": "Motor contactor replacement",
+  "aliases": [
+   "contactor change",
+   "renewal of contactor"
+  ],
+  "attributes": {
+   "action": "replace",
+   "object": "contactor",
+   "family": "electrical"
+  },
+  "generic": false
+ },
+ {
+  "id": "T058",
+  "title": "Functional test of motor contactor",
+  "aliases": [
+   "contactor test run"
+  ],
+  "attributes": {
+   "action": "test",
+   "object": "contactor",
+   "family": "electrical"
+  },
+  "generic": false
+ },
+ {
+  "id": "T059",
+  "title": "Power cable replacement",
+  "aliases": [
+   "cable change",
+   "renewal of cable"
+  ],
+  "attributes": {
+   "action": "replace",
+   "object": "cable",
+   "family": "electrical"
+  },
+  "generic": false
+ },
+ {
+  "id": "T060",
+  "title": "Repair of power cable",
+  "aliases": [
+   "cable fix"
+  ],
+  "attributes": {
+   "action": "repair",
+   "object": "cable",
+   "family": "electrical"
+  },
+  "generic": false
+ },
+ {
+  "id": "T061",
+  "title": "Power cable inspection",
+  "aliases": [
+   "cable check",
+   "visual check of cable"
+  ],
+  "attributes": {
+   "action": "inspect",
+   "object": "cable",
+   "family": "electrical"
+  },
+  "generic": false
+ },
+ {
+  "id": "T062",
+  "title": "Replacement of signal lamp",
+  "aliases": [
+   "indicator lamp change",
+   "renewal of indicator lamp"
+  ],
+  "attributes": {
+   "action": "replace",
+   "object": "light",
+   "family": "electrical"
+  },
+  "generic": false
+ },
+ {
+  "id": "T063",
+  "title": "Conveyor roller replacement",
+  "aliases": [
+   "idler roller change",
+   "renewal of idler roller"
+  ],
+  "attributes": {
+   "action": "replace",
+   "object": "roller",
+   "family": "conveying"
+  },
+  "generic": false
+ },
+ {
+  "id": "T064",
+  "title": "Lubrication of conveyor roller",
+  "aliases": [
+   "greasing of idler roller"
+  ],
+  "attributes": {
+   "action": "lubricate",
+   "object": "roller",
+   "family": "conveying"
+  },
+  "generic": false
+ },
+ {
+  "id": "T065",
+  "title": "Belt conveyor inspection",
+  "aliases": [
+   "conveyor check",
+   "visual check of conveyor"
+  ],
+  "attributes": {
+   "action": "inspect",
+   "object": "conveyor",
+   "family": "conveying"
+  },
+  "generic": false
+ },
+ {
+  "id": "T066",
+  "title": "Cleaning of belt conveyor",
+  "aliases": [
+   "conveyor wash"
+  ],
+  "attributes": {
+   "action": "clean",
+   "object": "conveyor",
+   "family": "conveying"
+  },
+  "generic": false
+ },
+ {
+  "id": "T067",
+  "title": "Belt conveyor adjustment",
+  "aliases": [
+   "conveyor setting"
+  ],
+  "attributes": {
+   "action": "adjust",
+   "object": "conveyor",
+   "family": "conveying"
+  },
+  "generic": false
+ },
+ {
+  "id": "T068",
+  "title": "Repair of belt conveyor",
+  "aliases": [
+   "conveyor fix"
+  ],
+  "attributes": {
+   "action": "repair",
+   "object": "conveyor",
+   "family": "conveying"
+  },
+  "generic": false
+ },
+ {
+  "id": "T069",
+  "title": "Safety guard repair",
+  "aliases": [
+   "machine guard fix"
+  ],
+  "attributes": {
+   "action": "repair",
+   "object": "guard",
+   "family": "structure"
+  },
+  "generic": false
+ },
+ {
+  "id": "T070",
+  "title": "Retightening of safety guard",
+  "aliases": [
+   "machine guard torque check"
+  ],
+  "attributes": {
+   "action": "tighten",
+   "object": "guard",
+   "family": "structure"
+  },
+  "generic": false
+ },
+ {
+  "id": "T071",
+  "title": "Plain bushing replacement",
+  "aliases": [
+   "bush change",
+   "renewal of bush"
+  ],
+  "attributes": {
+   "action": "replace",
+   "object": "bushing",
+   "family": "rotating"
+  },
+  "generic": false
+ },
+ {
+  "id": "T072",
+  "title": "Lubrication of plain bushing",
+  "aliases": [
+   "greasing of bush"
+  ],
+  "attributes": {
+   "action": "lubricate",
+   "object": "bushing",
+   "family": "rotating"
+  },
+  "generic": false
+ },
+ {
+  "id": "T073",
+  "title": "Gear oil replacement",
+  "aliases": [
+   "lubricating oil change",
+   "renewal of lubricating oil"
+  ],
+  "attributes": {
+   "action": "replace",
+   "object": "oil|gearbox",
+   "family": "lubricant"
+  },
+  "generic": false
+ },
+ {
+  "id": "T074",
+  "title": "Top-up of gear oil",
+  "aliases": [
+   "lubricating oil topping up"
+  ],
+  "attributes": {
+   "action": "refill",
+   "object": "oil|gearbox",
+   "family": "lubricant"
+  },
+  "generic": false
+ },
+ {
+  "id": "T075",
+  "title": "Bearing grease top-up",
+  "aliases": [
+   "grease charge topping up"
+  ],
+  "attributes": {
+   "action": "refill",
+   "object": "grease|bearing",
+   "family": "lubricant"
+  },
+  "generic": false
+ },
+ {
+  "id": "TG01",
+  "title": "Preventive maintenance round",
+  "aliases": [
+   "scheduled maintenance round"
+  ],
+  "attributes": {
+   "action": "service"
+  },
+  "generic": true
+ },
+ {
+  "id": "TG02",
+  "title": "Electrical fault finding",
+  "aliases": [
+   "electrical troubleshooting"
+  ],
+  "attributes": {
+   "action": "diagnose",
+   "family": "electrical"
+  },
+  "generic": true
+ },
+ {
+  "id": "TG03",
+  "title": "Mechanical fault finding",
+  "aliases": [
+   "mechanical troubleshooting"
+  ],
+  "attributes": {
+   "action": "diagnose",
+   "family": "rotating|transmission|drive"
+  },
+  "generic": true
+ },
+ {
+  "id": "TG04",
+  "title": "Machine start-up assistance",
+  "aliases": [
+   "support to production at start-up"
+  ],
+  "attributes": {
+   "action": "assist|operate"
+  },
+  "generic": true
+ }
+]

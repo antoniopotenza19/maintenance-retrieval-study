@@ -1,0 +1,56 @@
+{
+ "actions": {
+  "variants": 59,
+  "covered": 44,
+  "share": 0.7458,
+  "not_covered": [
+   "added",
+   "cal'd",
+   "changed",
+   "chngd",
+   "degreased",
+   "fitted new",
+   "lined up",
+   "nipped up",
+   "oiled",
+   "put in new",
+   "ran up",
+   "set up",
+   "spanned",
+   "tweaked",
+   "zeroed"
+  ]
+ },
+ "objects": {
+  "variants": 102,
+  "covered": 77,
+  "share": 0.7549,
+  "not_covered": [
+   "beacon",
+   "belt line",
+   "box",
+   "brg grease",
+   "brng",
+   "bush",
+   "bushes",
+   "chn",
+   "cog",
+   "coil",
+   "cv",
+   "enc",
+   "flange joint",
+   "gland",
+   "grease",
+   "hydraulic line",
+   "impelller",
+   "pully",
+   "sensr",
+   "sol coil",
+   "spider",
+   "starter",
+   "strainer",
+   "tc",
+   "temp probe"
+  ]
+ }
+}

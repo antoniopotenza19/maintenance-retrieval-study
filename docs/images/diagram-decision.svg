@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="400" viewBox="0 0 1000 400" role="img" aria-label="Decision policy: ask when the work is not declared done or the action is missing; abstain on low confidence">
+<title>Decision policy: ask when the work is not declared done or the action is missing; abstain on low confidence</title>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#12293A"/><stop offset="1" stop-color="#1C3542"/></linearGradient>
+<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1" fill="#FFFFFF" fill-opacity="0.045"/></pattern>
+<marker id="a-79AFC4" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#79AFC4"/></marker><marker id="a-E2B076" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#E2B076"/></marker><marker id="a-87A2AF" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#87A2AF"/></marker><marker id="a-D98A74" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#D98A74"/></marker><marker id="a-8DBE9B" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#8DBE9B"/></marker>
+</defs>
+<rect width="1000" height="400" rx="18" fill="url(#bg)"/>
+<rect width="1000" height="400" rx="18" fill="url(#dots)"/>
+<rect x="32" y="30" width="22" height="3" rx="1.5" fill="#E2B076"/>
+<text x="64.0" y="36.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#E2B076" text-anchor="start" letter-spacing="1.6">DECISION POLICY</text>
+<text x="32.0" y="66.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#FFFFFF" text-anchor="start">When to propose, when to ask, when to stay silent</text>
+<rect x="40.0" y="100.0" width="470.0" height="62.0" rx="14" fill="#FFFFFF" fill-opacity="0.025" stroke="#2B4A59" stroke-width="1.2"/>
+<text x="60.0" y="127.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#FFFFFF" text-anchor="start">Work declared as not done?</text>
+<line x1="512.0" y1="131.0" x2="600.0" y2="131.0" stroke="#E2B076" stroke-width="1.6" marker-end="url(#a-E2B076)"/>
+<text x="556.0" y="124.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#E2B076" text-anchor="middle">yes</text>
+<rect x="606.0" y="108.0" width="300.0" height="46.0" rx="14" fill="#FFFFFF" fill-opacity="0.05" stroke="#E2B076" stroke-width="1.2"/>
+<text x="624.0" y="137.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#E2B076" text-anchor="start">ask: was it carried out?</text>
+<line x1="275.0" y1="163.0" x2="275.0" y2="180.0" stroke="#87A2AF" stroke-width="1.6" marker-end="url(#a-87A2AF)"/>
+<text x="287.0" y="176.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#87A2AF" text-anchor="start">no</text>
+<rect x="40.0" y="182.0" width="470.0" height="62.0" rx="14" fill="#FFFFFF" fill-opacity="0.025" stroke="#2B4A59" stroke-width="1.2"/>
+<text x="60.0" y="209.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#FFFFFF" text-anchor="start">Object without action, several entries,</text>
+<text x="60.0" y="227.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#FFFFFF" text-anchor="start">confidence below 0.5?</text>
+<line x1="512.0" y1="213.0" x2="600.0" y2="213.0" stroke="#E2B076" stroke-width="1.6" marker-end="url(#a-E2B076)"/>
+<text x="556.0" y="206.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#E2B076" text-anchor="middle">yes</text>
+<rect x="606.0" y="190.0" width="300.0" height="46.0" rx="14" fill="#FFFFFF" fill-opacity="0.05" stroke="#E2B076" stroke-width="1.2"/>
+<text x="624.0" y="219.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#E2B076" text-anchor="start">ask: which action?</text>
+<line x1="275.0" y1="245.0" x2="275.0" y2="262.0" stroke="#87A2AF" stroke-width="1.6" marker-end="url(#a-87A2AF)"/>
+<text x="287.0" y="258.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#87A2AF" text-anchor="start">no</text>
+<rect x="40.0" y="264.0" width="470.0" height="62.0" rx="14" fill="#FFFFFF" fill-opacity="0.025" stroke="#2B4A59" stroke-width="1.2"/>
+<text x="60.0" y="291.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#FFFFFF" text-anchor="start">Confidence below the threshold?</text>
+<line x1="512.0" y1="295.0" x2="600.0" y2="295.0" stroke="#D98A74" stroke-width="1.6" marker-end="url(#a-D98A74)"/>
+<text x="556.0" y="288.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#D98A74" text-anchor="middle">yes</text>
+<rect x="606.0" y="272.0" width="300.0" height="46.0" rx="14" fill="#FFFFFF" fill-opacity="0.05" stroke="#D98A74" stroke-width="1.2"/>
+<text x="624.0" y="301.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#D98A74" text-anchor="start">no suggestion</text>
+<line x1="275.0" y1="328.0" x2="275.0" y2="346.0" stroke="#87A2AF" stroke-width="1.6" marker-end="url(#a-87A2AF)"/>
+<rect x="40.0" y="348.0" width="470.0" height="36.0" rx="14" fill="#FFFFFF" fill-opacity="0.05" stroke="#8DBE9B" stroke-width="1.2"/>
+<text x="60.0" y="371.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#8DBE9B" text-anchor="start">show up to three suggestions, none preselected</text>
+</svg>

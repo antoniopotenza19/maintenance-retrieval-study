@@ -1,0 +1,69 @@
+\section{Experimental protocol}
+\label{sec:protocol}
+
+\subsection{Order of work}
+
+The study followed a fixed order, designed so that no test result could influence a design choice.
+
+\begin{enumerate}
+  \item The technical vocabulary was written and frozen.
+  \item The synthetic generator was written, with its own worker vocabulary.
+  \item All components were developed on the synthetic development collection. Two changes came out of this phase: the 0.5 confidence limit for clarification questions, after the first version asked too often; and the restriction of the worker phrases \emph{fitted new} and \emph{put in new} to patterns where the object follows the verb, which removed ungrammatical lines.
+  \item The configurations of Table~\ref{tab:configs}, the comparisons of Table~\ref{tab:comparisons-plan} and the metrics were frozen in code.
+  \item The synthetic test collection, MaintIE and CLINC150 were run once with the frozen code. Nothing was changed after that run.
+\end{enumerate}
+
+Development results are reported in Appendix~\ref{app:dev} for completeness. They are not evidence.
+
+\subsection{Splits and memory}
+
+On the synthetic collections and MaintIE, requests are split into five folds of whole groups. Groups are shuffled with a fixed seed and assigned greedily to the smallest fold, which balances fold sizes when groups differ in size. Each fold in turn is the query set; the labelled requests of the other four folds are the memory. A run aborts if any group appears on both sides. On CLINC150 the official splits are used. Every system is evaluated on the same folds, so all comparisons are paired.
+
+Group splits matter because of memory. Without them, a line could be answered by an identical or near-identical line of the same job in memory, a textbook case of leakage~\citep{kaufman2012leakage}.
+
+\subsection{Uncertainty}
+
+Rates come with 95\% Wilson score intervals~\citep{wilson1927}. A paired difference between a reference system $A$ and a challenger $B$ on a binary per-request outcome $y$ is
+\[
+  \Delta = \frac{1}{n}\sum_{q} \big(y_B(q) - y_A(q)\big),
+\]
+over the in-scope requests. Its interval comes from a cluster bootstrap~\citep{field2007bootstrap}: whole groups are resampled with replacement, 2\,000 times with a fixed seed, both systems are evaluated on the same resample, and the 2.5 and 97.5 percentiles are reported. We also report the number of requests that only the challenger got right (\emph{gained}) and that only the reference got right (\emph{lost}).
+
+These intervals are descriptive. They are not corrected for the number of comparisons, they can be too narrow when few requests differ, and an interval of $[0, 0]$ only means that no difference was observed. We report every pre-specified comparison, whether or not its interval excludes zero.
+
+\subsection{Pre-specified comparisons}
+
+\begin{table}[t]
+\centering
+\small
+\caption{Comparisons fixed before the test run. Each is reported on \emph{first} and hit@3.}
+\label{tab:comparisons-plan}
+\begin{tabularx}{\linewidth}{@{}lXl@{}}
+\toprule
+RQ & Reference $\rightarrow$ challenger & Collections \\
+\midrule
+RQ1 & \sys{bm25}, \sys{tfidf}, \sys{ngram}: T $\to$ V, V $\to$ VS, VS $\to$ VSH & synthetic, MaintIE \\
+RQ1 & \sys{bm25}, \sys{tfidf}, \sys{ngram}: T $\to$ H & CLINC150 \\
+RQ2 & \sys{bm25-V} $\to$ \sys{K-V}; \sys{L-VSH} $\to$ \sys{KL-VSH} & synthetic, MaintIE \\
+RQ2 & \sys{bm25-H} $\to$ \sys{L-H} & CLINC150 \\
+RQ4 & \sys{R-wait} $\to$ \sys{R-wait+frame}; \sys{R-wait} $\to$ \sys{R-wait+nearest} & synthetic, MaintIE \\
+RQ6 & \sys{KL-VSH} $\to$ \sys{KL-VSH-clar}; \sys{R-wait} $\to$ \sys{R} & synthetic, MaintIE \\
+REF & \sys{R-wait} $\to$ \sys{L-VSH}; \sys{R-wait} $\to$ \sys{KL-VSH} & synthetic, MaintIE \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Descriptive analyses}
+
+Four analyses were planned as descriptive, without tests.
+
+\begin{itemize}
+  \item \textbf{Coverage against list length} (RQ5). The stored candidate list of each request is truncated where the fused score falls below a ratio $r \in \{0, 0.05, \dots, 1\}$ of the best score; we plot hit at the resulting length against the mean length.
+  \item \textbf{Risk against coverage} (RQ5). A system answers only when the confidence of its first candidate is at least $t \in \{0, 0.01, \dots, 1\}$~\citep{geifman2017selective}.
+  \item \textbf{CLINC150 operating point} (RQ5). The threshold $t$ that maximises (correct in-scope first + abstained out-of-scope) / $N$ on the validation split, the smallest on ties, applied once to the test split.
+  \item \textbf{Rerank headroom} (RQ4) and \textbf{breakdown by kind of line} (synthetic test collection).
+\end{itemize}
+
+\subsection{Implementation and reproducibility}
+
+The library, the generator, the experiment runner and the figure and table scripts use only the Python standard library. The full run takes about one minute on a laptop. A manifest records the library and Python versions, all seeds, the SHA-256 digest of every input and a digest of the source code; a rerun with the same manifest reproduces every table of this report byte for byte, except for timings. The tables and plots of this report are generated from the result files, not typed by hand.

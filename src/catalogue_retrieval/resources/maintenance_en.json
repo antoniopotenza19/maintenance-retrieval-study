@@ -1,0 +1,783 @@
+{
+ "name": "generic-maintenance-en",
+ "description": "Generic English maintenance vocabulary written for this study from general domain knowledge. It is not derived from any company document or from the evaluated corpora.",
+ "terms": [
+  {
+   "canonical": "replace",
+   "category": "action",
+   "variants": [
+    "replaced",
+    "replacing",
+    "replacement",
+    "replacements",
+    "repl",
+    "rplc",
+    "rplcd",
+    "replc",
+    "c/o",
+    "change out",
+    "changed out",
+    "changeout",
+    "changeouts",
+    "swap",
+    "swapped",
+    "swap out",
+    "swapped out",
+    "r&r",
+    "renew",
+    "renewed"
+   ]
+  },
+  {
+   "canonical": "repair",
+   "category": "action",
+   "variants": [
+    "repaired",
+    "repairing",
+    "repairs",
+    "fix",
+    "fixed",
+    "fixing",
+    "mend",
+    "mended",
+    "patch",
+    "patched"
+   ]
+  },
+  {
+   "canonical": "inspect",
+   "category": "action",
+   "variants": [
+    "inspected",
+    "inspecting",
+    "inspection",
+    "inspections",
+    "insp",
+    "check",
+    "checked",
+    "checking",
+    "checks",
+    "chk",
+    "chkd",
+    "examine",
+    "examined",
+    "look at",
+    "looked at",
+    "visual"
+   ]
+  },
+  {
+   "canonical": "clean",
+   "category": "action",
+   "variants": [
+    "cleaned",
+    "cleaning",
+    "clean out",
+    "cleaned out",
+    "wash",
+    "washed",
+    "washing",
+    "flush",
+    "flushed",
+    "blow out",
+    "blew out",
+    "blown out"
+   ]
+  },
+  {
+   "canonical": "lubricate",
+   "category": "action",
+   "variants": [
+    "lubricated",
+    "lubricating",
+    "lubrication",
+    "lube",
+    "lubed",
+    "grease",
+    "greased",
+    "greasing"
+   ]
+  },
+  {
+   "canonical": "adjust",
+   "category": "action",
+   "variants": [
+    "adjusted",
+    "adjusting",
+    "adjustment",
+    "adj",
+    "retension",
+    "retensioned",
+    "re-tension",
+    "tension",
+    "tensioned"
+   ]
+  },
+  {
+   "canonical": "align",
+   "category": "action",
+   "variants": [
+    "aligned",
+    "aligning",
+    "alignment",
+    "realign",
+    "realigned",
+    "re-align"
+   ]
+  },
+  {
+   "canonical": "tighten",
+   "category": "action",
+   "variants": [
+    "tightened",
+    "tightening",
+    "torque",
+    "torqued",
+    "retorque",
+    "retorqued",
+    "re-torque",
+    "nip up"
+   ]
+  },
+  {
+   "canonical": "calibrate",
+   "category": "action",
+   "variants": [
+    "calibrated",
+    "calibrating",
+    "calibration",
+    "calib",
+    "recalibrate",
+    "recalibrated"
+   ]
+  },
+  {
+   "canonical": "diagnose",
+   "category": "action",
+   "variants": [
+    "diagnosed",
+    "diagnosis",
+    "diag",
+    "troubleshoot",
+    "troubleshooting",
+    "troubleshot",
+    "fault find",
+    "fault finding",
+    "fault found",
+    "investigate",
+    "investigated"
+   ]
+  },
+  {
+   "canonical": "test",
+   "category": "action",
+   "variants": [
+    "tested",
+    "testing",
+    "tests",
+    "function test",
+    "run test",
+    "trial",
+    "trialled"
+   ]
+  },
+  {
+   "canonical": "install",
+   "category": "action",
+   "variants": [
+    "installed",
+    "installing",
+    "installation",
+    "fit",
+    "fitted",
+    "fitting",
+    "mount",
+    "mounted"
+   ]
+  },
+  {
+   "canonical": "remove",
+   "category": "action",
+   "variants": [
+    "removed",
+    "removing",
+    "removal",
+    "take off",
+    "took off",
+    "taken off",
+    "dismount",
+    "dismounted"
+   ]
+  },
+  {
+   "canonical": "disassemble",
+   "category": "action",
+   "variants": [
+    "disassembled",
+    "disassembling",
+    "disassembly",
+    "dismantle",
+    "dismantled",
+    "strip down",
+    "stripped down",
+    "strip",
+    "stripped"
+   ]
+  },
+  {
+   "canonical": "reassemble",
+   "category": "action",
+   "variants": [
+    "reassembled",
+    "reassembling",
+    "reassembly",
+    "assemble",
+    "assembled",
+    "re-assemble"
+   ]
+  },
+  {
+   "canonical": "overhaul",
+   "category": "action",
+   "variants": [
+    "overhauled",
+    "overhauling",
+    "rebuild",
+    "rebuilt",
+    "recondition",
+    "reconditioned"
+   ]
+  },
+  {
+   "canonical": "refill",
+   "category": "action",
+   "variants": [
+    "refilled",
+    "refilling",
+    "top up",
+    "topped up",
+    "top off",
+    "topped off",
+    "fill",
+    "filled"
+   ]
+  },
+  {
+   "canonical": "drain",
+   "category": "action",
+   "variants": [
+    "drained",
+    "draining"
+   ]
+  },
+  {
+   "canonical": "measure",
+   "category": "action",
+   "variants": [
+    "measured",
+    "measuring",
+    "measurement",
+    "sample",
+    "sampled",
+    "sampling"
+   ]
+  },
+  {
+   "canonical": "weld",
+   "category": "action",
+   "variants": [
+    "welded",
+    "welding",
+    "reweld",
+    "rewelded"
+   ]
+  },
+  {
+   "canonical": "isolate",
+   "category": "action",
+   "variants": [
+    "isolated",
+    "isolating",
+    "isolation",
+    "lock out",
+    "locked out",
+    "lockout",
+    "loto",
+    "de-isolate",
+    "deisolate",
+    "deisolated"
+   ]
+  },
+  {
+   "canonical": "paint",
+   "category": "action",
+   "variants": [
+    "painted",
+    "painting",
+    "repaint",
+    "repainted"
+   ]
+  },
+  {
+   "canonical": "service",
+   "category": "action",
+   "variants": [
+    "serviced",
+    "servicing",
+    "pm",
+    "preventive maintenance",
+    "preventative maintenance"
+   ]
+  },
+  {
+   "canonical": "modify",
+   "category": "action",
+   "variants": [
+    "modified",
+    "modifying",
+    "modification",
+    "mod",
+    "extend",
+    "extended"
+   ]
+  },
+  {
+   "canonical": "move",
+   "category": "action",
+   "variants": [
+    "moved",
+    "moving",
+    "relocate",
+    "relocated",
+    "transport",
+    "transported"
+   ]
+  },
+  {
+   "canonical": "operate",
+   "category": "action",
+   "variants": [
+    "operated",
+    "operating",
+    "start",
+    "started up",
+    "start up",
+    "restart",
+    "restarted",
+    "shut down",
+    "shutdown"
+   ]
+  },
+  {
+   "canonical": "assist",
+   "category": "action",
+   "variants": [
+    "assisted",
+    "assisting",
+    "help",
+    "helped",
+    "support",
+    "supported"
+   ]
+  },
+  {
+   "canonical": "bearing",
+   "category": "object",
+   "variants": [
+    "bearings",
+    "brg",
+    "brgs",
+    "bearng",
+    "bering"
+   ]
+  },
+  {
+   "canonical": "belt",
+   "category": "object",
+   "variants": [
+    "belts",
+    "v-belt",
+    "v belt",
+    "vbelt",
+    "drive belt"
+   ]
+  },
+  {
+   "canonical": "seal",
+   "category": "object",
+   "variants": [
+    "seals",
+    "mech seal",
+    "mechanical seal",
+    "oil seal",
+    "lip seal"
+   ]
+  },
+  {
+   "canonical": "gasket",
+   "category": "object",
+   "variants": [
+    "gaskets",
+    "gskt"
+   ]
+  },
+  {
+   "canonical": "filter",
+   "category": "object",
+   "variants": [
+    "filters",
+    "fltr",
+    "filtr",
+    "filter element"
+   ]
+  },
+  {
+   "canonical": "motor",
+   "category": "object",
+   "variants": [
+    "motors",
+    "mtr",
+    "electric motor",
+    "e-motor"
+   ]
+  },
+  {
+   "canonical": "pump",
+   "category": "object",
+   "variants": [
+    "pumps",
+    "pmp"
+   ]
+  },
+  {
+   "canonical": "valve",
+   "category": "object",
+   "variants": [
+    "valves",
+    "vlv",
+    "v/v"
+   ]
+  },
+  {
+   "canonical": "sensor",
+   "category": "object",
+   "variants": [
+    "sensors",
+    "probe",
+    "probes",
+    "prox",
+    "proximity sensor",
+    "transmitter"
+   ]
+  },
+  {
+   "canonical": "coupling",
+   "category": "object",
+   "variants": [
+    "couplings",
+    "cplg",
+    "coupler"
+   ]
+  },
+  {
+   "canonical": "gearbox",
+   "category": "object",
+   "variants": [
+    "gear box",
+    "gearboxes",
+    "gbox",
+    "g/box",
+    "reducer",
+    "gear reducer"
+   ]
+  },
+  {
+   "canonical": "chain",
+   "category": "object",
+   "variants": [
+    "chains",
+    "drive chain"
+   ]
+  },
+  {
+   "canonical": "roller",
+   "category": "object",
+   "variants": [
+    "rollers",
+    "idler",
+    "idlers"
+   ]
+  },
+  {
+   "canonical": "hose",
+   "category": "object",
+   "variants": [
+    "hoses",
+    "hse",
+    "hydraulic hose"
+   ]
+  },
+  {
+   "canonical": "nozzle",
+   "category": "object",
+   "variants": [
+    "nozzles",
+    "jet",
+    "jets"
+   ]
+  },
+  {
+   "canonical": "fan",
+   "category": "object",
+   "variants": [
+    "fans",
+    "blower"
+   ]
+  },
+  {
+   "canonical": "compressor",
+   "category": "object",
+   "variants": [
+    "compressors",
+    "comp",
+    "compr"
+   ]
+  },
+  {
+   "canonical": "cylinder",
+   "category": "object",
+   "variants": [
+    "cylinders",
+    "cyl",
+    "ram",
+    "actuator"
+   ]
+  },
+  {
+   "canonical": "conveyor",
+   "category": "object",
+   "variants": [
+    "conveyors",
+    "conv"
+   ]
+  },
+  {
+   "canonical": "guard",
+   "category": "object",
+   "variants": [
+    "guards",
+    "cover",
+    "covers"
+   ]
+  },
+  {
+   "canonical": "pulley",
+   "category": "object",
+   "variants": [
+    "pulleys",
+    "sheave",
+    "sheaves"
+   ]
+  },
+  {
+   "canonical": "shaft",
+   "category": "object",
+   "variants": [
+    "shafts"
+   ]
+  },
+  {
+   "canonical": "impeller",
+   "category": "object",
+   "variants": [
+    "impellers"
+   ]
+  },
+  {
+   "canonical": "oil",
+   "category": "object",
+   "variants": [
+    "lube oil",
+    "lubricant",
+    "hydraulic oil",
+    "gear oil"
+   ]
+  },
+  {
+   "canonical": "light",
+   "category": "object",
+   "variants": [
+    "lights",
+    "lamp",
+    "lamps",
+    "globe",
+    "bulb"
+   ]
+  },
+  {
+   "canonical": "switch",
+   "category": "object",
+   "variants": [
+    "switches",
+    "sw",
+    "limit switch"
+   ]
+  },
+  {
+   "canonical": "cable",
+   "category": "object",
+   "variants": [
+    "cables",
+    "wire",
+    "wiring",
+    "lead"
+   ]
+  },
+  {
+   "canonical": "fuse",
+   "category": "object",
+   "variants": [
+    "fuses"
+   ]
+  },
+  {
+   "canonical": "brake",
+   "category": "object",
+   "variants": [
+    "brakes"
+   ]
+  },
+  {
+   "canonical": "battery",
+   "category": "object",
+   "variants": [
+    "batteries",
+    "batt"
+   ]
+  },
+  {
+   "canonical": "pipe",
+   "category": "object",
+   "variants": [
+    "pipes",
+    "pipework",
+    "piping"
+   ]
+  },
+  {
+   "canonical": "tank",
+   "category": "object",
+   "variants": [
+    "tanks",
+    "reservoir"
+   ]
+  },
+  {
+   "canonical": "heater",
+   "category": "object",
+   "variants": [
+    "heaters",
+    "heating element"
+   ]
+  },
+  {
+   "canonical": "gauge",
+   "category": "object",
+   "variants": [
+    "gauges",
+    "gage",
+    "gages"
+   ]
+  },
+  {
+   "canonical": "screen",
+   "category": "object",
+   "variants": [
+    "screens",
+    "mesh"
+   ]
+  },
+  {
+   "canonical": "spring",
+   "category": "object",
+   "variants": [
+    "springs"
+   ]
+  },
+  {
+   "canonical": "bolt",
+   "category": "object",
+   "variants": [
+    "bolts",
+    "fastener",
+    "fasteners",
+    "screw",
+    "screws"
+   ]
+  },
+  {
+   "canonical": "contactor",
+   "category": "object",
+   "variants": [
+    "contactors",
+    "relay",
+    "relays"
+   ]
+  },
+  {
+   "canonical": "tyre",
+   "category": "object",
+   "variants": [
+    "tyres",
+    "tire",
+    "tires"
+   ]
+  },
+  {
+   "canonical": "engine",
+   "category": "object",
+   "variants": [
+    "engines",
+    "eng"
+   ]
+  }
+ ],
+ "markers": {
+  "not_done": [
+   "to be",
+   "tbd",
+   "needs",
+   "need",
+   "needed",
+   "require",
+   "requires",
+   "required",
+   "pending",
+   "awaiting",
+   "waiting for",
+   "did not",
+   "didnt",
+   "not done",
+   "not completed",
+   "unable",
+   "could not",
+   "couldnt",
+   "cannot",
+   "cant",
+   "next shift",
+   "tomorrow",
+   "will",
+   "requested"
+  ],
+  "partial": [
+   "started",
+   "began",
+   "begun",
+   "partially",
+   "partial",
+   "in progress",
+   "ongoing",
+   "half"
+  ]
+ }
+}

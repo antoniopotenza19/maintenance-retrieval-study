@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="430" viewBox="0 0 1000 430" role="img" aria-label="Pipeline: normalisation and vocabulary, retrieval channels, rank fusion, decision policy">
+<title>Pipeline: normalisation and vocabulary, retrieval channels, rank fusion, decision policy</title>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#12293A"/><stop offset="1" stop-color="#1C3542"/></linearGradient>
+<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1" fill="#FFFFFF" fill-opacity="0.045"/></pattern>
+<marker id="a-79AFC4" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#79AFC4"/></marker><marker id="a-E2B076" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#E2B076"/></marker><marker id="a-87A2AF" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#87A2AF"/></marker><marker id="a-D98A74" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#D98A74"/></marker><marker id="a-8DBE9B" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#8DBE9B"/></marker>
+</defs>
+<rect width="1000" height="430" rx="18" fill="url(#bg)"/>
+<rect width="1000" height="430" rx="18" fill="url(#dots)"/>
+<rect x="32" y="30" width="22" height="3" rx="1.5" fill="#E2B076"/>
+<text x="64.0" y="36.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#E2B076" text-anchor="start" letter-spacing="1.6">PIPELINE</text>
+<text x="32.0" y="66.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#FFFFFF" text-anchor="start">From a description to what the technician sees</text>
+<rect x="24.0" y="96.0" width="223.0" height="250.0" rx="14" fill="#FFFFFF" fill-opacity="0.025" stroke="#2B4A59" stroke-width="1.2"/>
+<text x="40.0" y="120.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#E2B076" text-anchor="start" letter-spacing="1.2">01</text>
+<text x="60.0" y="120.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#87A2AF" text-anchor="start" letter-spacing="1.4">NORMALISE</text>
+<text x="40.0" y="160.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#D5E1E7" text-anchor="start">lower case, accents,</text>
+<text x="40.0" y="190.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#D5E1E7" text-anchor="start">separators</text>
+<text x="40.0" y="220.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#D5E1E7" text-anchor="start">technical vocabulary</text>
+<text x="40.0" y="250.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#D5E1E7" text-anchor="start">(variants → canonical)</text>
+<line x1="248.0" y1="221.0" x2="259.0" y2="221.0" stroke="#79AFC4" stroke-width="1.6" marker-end="url(#a-79AFC4)"/>
+<rect x="260.0" y="96.0" width="223.0" height="250.0" rx="14" fill="#FFFFFF" fill-opacity="0.025" stroke="#2B4A59" stroke-width="1.2"/>
+<text x="276.0" y="120.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#E2B076" text-anchor="start" letter-spacing="1.2">02</text>
+<text x="296.0" y="120.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#87A2AF" text-anchor="start" letter-spacing="1.4">RETRIEVE</text>
+<text x="276.0" y="160.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#FFFFFF" text-anchor="start">activity-object frames</text>
+<text x="276.0" y="190.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#FFFFFF" text-anchor="start">BM25 over entries</text>
+<text x="276.0" y="220.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#FFFFFF" text-anchor="start">character 3–5-grams</text>
+<text x="276.0" y="250.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#FFFFFF" text-anchor="start">titles · aliases · memory</text>
+<line x1="484.0" y1="221.0" x2="495.0" y2="221.0" stroke="#79AFC4" stroke-width="1.6" marker-end="url(#a-79AFC4)"/>
+<rect x="496.0" y="96.0" width="223.0" height="250.0" rx="14" fill="#FFFFFF" fill-opacity="0.025" stroke="#2B4A59" stroke-width="1.2"/>
+<text x="512.0" y="120.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#E2B076" text-anchor="start" letter-spacing="1.2">03</text>
+<text x="532.0" y="120.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#87A2AF" text-anchor="start" letter-spacing="1.4">FUSE</text>
+<text x="512.0" y="160.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#FFFFFF" text-anchor="start">Reciprocal Rank Fusion</text>
+<text x="512.0" y="190.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#FFFFFF" text-anchor="start">Σ 1 / (60 + rank)</text>
+<text x="512.0" y="220.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#FFFFFF" text-anchor="start">positions only,</text>
+<text x="512.0" y="250.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#FFFFFF" text-anchor="start">no score calibration</text>
+<line x1="720.0" y1="221.0" x2="731.0" y2="221.0" stroke="#79AFC4" stroke-width="1.6" marker-end="url(#a-79AFC4)"/>
+<rect x="732.0" y="96.0" width="223.0" height="250.0" rx="14" fill="#FFFFFF" fill-opacity="0.025" stroke="#2B4A59" stroke-width="1.2"/>
+<text x="748.0" y="120.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#E2B076" text-anchor="start" letter-spacing="1.2">04</text>
+<text x="768.0" y="120.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#87A2AF" text-anchor="start" letter-spacing="1.4">DECIDE</text>
+<text x="748.0" y="160.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#FFFFFF" text-anchor="start">truncate to ≤ 3</text>
+<text x="748.0" y="190.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#FFFFFF" text-anchor="start">ask one question</text>
+<text x="748.0" y="220.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#FFFFFF" text-anchor="start">or abstain</text>
+<text x="748.0" y="250.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#FFFFFF" text-anchor="start">nothing preselected</text>
+<rect x="260.0" y="365.0" width="170.0" height="26.0" rx="13.0" fill="#8DBE9B" fill-opacity="0.14" stroke="#8DBE9B" stroke-width="1.1"/>
+<text x="345.0" y="382.3" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#8DBE9B" text-anchor="middle">structured knowledge</text>
+<rect x="440.0" y="365.0" width="150.0" height="26.0" rx="13.0" fill="#79AFC4" fill-opacity="0.14" stroke="#79AFC4" stroke-width="1.1"/>
+<text x="515.0" y="382.3" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#79AFC4" text-anchor="middle">lexical matching</text>
+<rect x="600.0" y="365.0" width="150.0" height="26.0" rx="13.0" fill="#E2B076" fill-opacity="0.14" stroke="#E2B076" stroke-width="1.1"/>
+<text x="675.0" y="382.3" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#E2B076" text-anchor="middle">historical memory</text>
+<text x="500.0" y="412.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#9BB0BB" text-anchor="middle">Each channel can be switched off; every configuration in the study is one combination of these blocks.</text>
+</svg>

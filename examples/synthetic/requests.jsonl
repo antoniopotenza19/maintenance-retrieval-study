@@ -1,0 +1,955 @@
+{"id": "J0000-1", "text": "replaced the pump impeller, found worn", "labels": ["T031"], "group": "J0000", "meta": {"machine": "P-204", "kind": "single", "variants": ["replaced", "pump impeller"], "typo": false}}
+{"id": "J0000-2", "text": "lubricatde roller", "labels": ["T064"], "group": "J0000", "meta": {"machine": "P-204", "kind": "single", "variants": ["lubricated", "roller"], "typo": true}}
+{"id": "J0001-1", "text": "strainer c/o (urgent)", "labels": ["T041"], "group": "J0001", "meta": {"machine": "AHU-4", "kind": "single", "variants": ["c/o", "strainer"], "typo": false}}
+{"id": "J0001-2", "text": "AHU-4: lubed bushes runing ok", "labels": ["T072"], "group": "J0001", "meta": {"machine": "AHU-4", "kind": "single", "variants": ["lubed", "bushes"], "typo": true}}
+{"id": "J0001-3", "text": "bush lubricated (urgent)", "labels": ["T072"], "group": "J0001", "meta": {"machine": "AHU-4", "kind": "single", "variants": ["lubricated", "bush"], "typo": false}}
+{"id": "J0001-4", "text": "re-calibrated the tc and repl", "labels": ["T055", "T056"], "group": "J0001", "meta": {"machine": "AHU-4", "kind": "multi", "typo": false}}
+{"id": "J0002-1", "text": "repl pmp on palletiser, tested ok", "labels": ["T027"], "group": "J0002", "meta": {"machine": "palletiser", "kind": "single", "variants": ["repl", "pmp"], "typo": false}}
+{"id": "J0002-2", "text": "palletiser: inspected power lead (urgent)", "labels": ["T061"], "group": "J0002", "meta": {"machine": "palletiser", "kind": "single", "variants": ["inspected", "power lead"], "typo": false}}
+{"id": "J0003-1", "text": "put in new light then labeller - test ran prox", "labels": ["T052", "T062"], "group": "J0003", "meta": {"machine": "labeller", "kind": "multi", "typo": false}}
+{"id": "J0003-2", "text": "chngd the gskt and tweaked the pneumatic ram", "labels": ["T006", "T048"], "group": "J0003", "meta": {"machine": "labeller", "kind": "multi", "typo": false}}
+{"id": "J0003-3", "text": "fitted new control valve, found worn", "labels": ["T033"], "group": "J0003", "meta": {"machine": "labeller", "kind": "single", "variants": ["fitted new", "control valve"], "typo": false}}
+{"id": "J0003-4", "text": "olied bush on labeller, found worn", "labels": ["T072"], "group": "J0003", "meta": {"machine": "labeller", "kind": "single", "variants": ["oiled", "bush"], "typo": true}}
+{"id": "J0004-1", "text": "renewed solenoid", "labels": ["T037"], "group": "J0004", "meta": {"machine": "CV-12", "kind": "single", "variants": ["renewed", "solenoid"], "typo": false}}
+{"id": "J0004-2", "text": "CV-12: laser aligned pully, replaced", "labels": ["T015", "T016"], "group": "J0004", "meta": {"machine": "CV-12", "kind": "multi", "typo": false}}
+{"id": "J0004-3", "text": "chain oiled", "labels": ["T013"], "group": "J0004", "meta": {"machine": "CV-12", "kind": "single", "variants": ["oiled", "chain"], "typo": false}}
+{"id": "J0005-1", "text": "zeroed enc and fitted new", "labels": ["T053", "T054"], "group": "J0005", "meta": {"machine": "palletiser", "kind": "multi", "typo": false}}
+{"id": "J0005-2", "text": "palletiser vibration high", "labels": [], "group": "J0005", "meta": {"machine": "palletiser", "kind": "observation", "typo": false}}
+{"id": "J0005-3", "text": "bearing had a look at then lubricated", "labels": ["T002", "T003"], "group": "J0005", "meta": {"machine": "palletiser", "kind": "multi", "typo": false}}
+{"id": "J0005-4", "text": "palletiser - lubricated drive chain, tested ok", "labels": ["T013"], "group": "J0005", "meta": {"machine": "palletiser", "kind": "single", "variants": ["lubricated", "drive chain"], "typo": false}}
+{"id": "J0005-5", "text": "lubed it on palletiser (urgent)", "labels": ["T072"], "group": "J0005", "meta": {"machine": "palletiser", "kind": "implicit", "variants": ["lubed", "it"], "typo": false}}
+{"id": "J0006-1", "text": "fitted new oil, filled", "labels": ["T073", "T074"], "group": "J0006", "meta": {"machine": "P-101", "kind": "multi", "typo": false}}
+{"id": "J0006-2", "text": "P-101 - fixed pneumatic ram", "labels": ["T047"], "group": "J0006", "meta": {"machine": "P-101", "kind": "single", "variants": ["fixed", "pneumatic ram"], "typo": false}}
+{"id": "J0006-3", "text": "repaired the hyd hose, tested ok", "labels": ["T040"], "group": "J0006", "meta": {"machine": "P-101", "kind": "single", "variants": ["repaired", "hyd hose"], "typo": false}}
+{"id": "J0007-1", "text": "renewed cylinder, tested ok", "labels": ["T046"], "group": "J0007", "meta": {"machine": "CV-7", "kind": "single", "variants": ["renewed", "cylinder"], "typo": false}}
+{"id": "J0007-2", "text": "CV-7 - re-tensioned prox (urgent)", "labels": ["T050"], "group": "J0007", "meta": {"machine": "CV-7", "kind": "single", "variants": ["re-tensioned", "prox"], "typo": false}}
+{"id": "J0007-3", "text": "had a look at the belt line - ok now", "labels": ["T065"], "group": "J0007", "meta": {"machine": "CV-7", "kind": "single", "variants": ["had a look at", "belt line"], "typo": false}}
+{"id": "J0007-4", "text": "put in new pulley", "labels": ["T015"], "group": "J0007", "meta": {"machine": "CV-7", "kind": "single", "variants": ["put in new", "pulley"], "typo": false}}
+{"id": "J0007-5", "text": "CV-7 - changed idler running ok", "labels": ["T063"], "group": "J0007", "meta": {"machine": "CV-7", "kind": "single", "variants": ["changed", "idler"], "typo": false}}
+{"id": "J0008-1", "text": "funtcion tested starter and repl", "labels": ["T057", "T058"], "group": "J0008", "meta": {"machine": "P-204", "kind": "multi", "typo": true}}
+{"id": "J0008-2", "text": "light requires change - parts on order", "labels": [], "group": "J0008", "meta": {"machine": "P-204", "kind": "not_done", "typo": false}}
+{"id": "J0009-1", "text": "capper - tightened mesh guard (urgent)", "labels": ["T070"], "group": "J0009", "meta": {"machine": "capper", "kind": "single", "variants": ["tightened", "mesh guard"], "typo": false}}
+{"id": "J0009-2", "text": "capper: stripped and rebuilt box and capper - repl gasket", "labels": ["T006", "T025"], "group": "J0009", "meta": {"machine": "capper", "kind": "multi", "typo": false}}
+{"id": "J0009-3", "text": "c/o the mtr", "labels": ["T020"], "group": "J0009", "meta": {"machine": "capper", "kind": "single", "variants": ["c/o", "mtr"], "typo": false}}
+{"id": "J0010-1", "text": "P-204: c/o wirng running ok", "labels": ["T059"], "group": "J0010", "meta": {"machine": "P-204", "kind": "single", "variants": ["c/o", "wiring"], "typo": true}}
+{"id": "J0010-2", "text": "lined up the cplg", "labels": ["T018"], "group": "J0010", "meta": {"machine": "P-204", "kind": "single", "variants": ["lined up", "cplg"], "typo": false}}
+{"id": "J0011-1", "text": "rebuilt gearbox running ok", "labels": ["T025"], "group": "J0011", "meta": {"machine": "press 2", "kind": "single", "variants": ["rebuilt", "gearbox"], "typo": false}}
+{"id": "J0011-2", "text": "replaced filter on prss 2 (urgent)", "labels": ["T041"], "group": "J0011", "meta": {"machine": "press 2", "kind": "single", "variants": ["replaced", "filter"], "typo": true}}
+{"id": "J0011-3", "text": "checkde it, tested ok", "labels": ["T005"], "group": "J0011", "meta": {"machine": "press 2", "kind": "implicit", "variants": ["checked", "it"], "typo": true}}
+{"id": "J0012-1", "text": "press 2 - inspected box then press 2 - adj prox switch", "labels": ["T026", "T050"], "group": "J0012", "meta": {"machine": "press 2", "kind": "multi", "typo": false}}
+{"id": "J0012-2", "text": "hose mended", "labels": ["T040"], "group": "J0012", "meta": {"machine": "press 2", "kind": "single", "variants": ["mended", "hose"], "typo": false}}
+{"id": "J0012-3", "text": "press 2 - ran up solenoid as per PM", "labels": ["T038"], "group": "J0012", "meta": {"machine": "press 2", "kind": "single", "variants": ["ran up", "solenoid"], "typo": false}}
+{"id": "J0012-4", "text": "replaced water pump on press 2 running ok", "labels": ["T027"], "group": "J0012", "meta": {"machine": "press 2", "kind": "single", "variants": ["replaced", "water pump"], "typo": false}}
+{"id": "J0013-1", "text": "changed impeller on labeller, found worn", "labels": ["T031"], "group": "J0013", "meta": {"machine": "labeller", "kind": "single", "variants": ["changed", "impeller"], "typo": false}}
+{"id": "J0013-2", "text": "re-tensioned the vee belt running ok", "labels": ["T008"], "group": "J0013", "meta": {"machine": "labeller", "kind": "single", "variants": ["re-tensioned", "vee belt"], "typo": false}}
+{"id": "J0013-3", "text": "inspected the belt line and topped off the gearbox oil", "labels": ["T065", "T074"], "group": "J0013", "meta": {"machine": "labeller", "kind": "multi", "typo": false}}
+{"id": "J0014-1", "text": "played with nozzzles on CV-7", "labels": ["T045"], "group": "J0014", "meta": {"machine": "CV-7", "kind": "vague", "typo": true}}
+{"id": "J0014-2", "text": "sorted conveyor on CV-7", "labels": ["T068"], "group": "J0014", "meta": {"machine": "CV-7", "kind": "vague", "typo": false}}
+{"id": "J0015-1", "text": "rollers c/o and greased", "labels": ["T063", "T064"], "group": "J0015", "meta": {"machine": "CV-12", "kind": "multi", "typo": false}}
+{"id": "J0016-1", "text": "function tested solenoid", "labels": ["T038"], "group": "J0016", "meta": {"machine": "line 3", "kind": "single", "variants": ["function tested", "solenoid"], "typo": false}}
+{"id": "J0016-2", "text": "re-tensioned the pneumatic ram (urgent)", "labels": ["T048"], "group": "J0016", "meta": {"machine": "line 3", "kind": "single", "variants": ["re-tensioned", "pneumatic ram"], "typo": false}}
+{"id": "J0016-3", "text": "line 3: lubricated roller + renewed", "labels": ["T063", "T064"], "group": "J0016", "meta": {"machine": "line 3", "kind": "multi", "typo": false}}
+{"id": "J0016-4", "text": "test ran the coil", "labels": ["T038"], "group": "J0016", "meta": {"machine": "line 3", "kind": "single", "variants": ["test ran", "coil"], "typo": false}}
+{"id": "J0016-5", "text": "mended power lead on line 3 (urgent)", "labels": ["T060"], "group": "J0016", "meta": {"machine": "line 3", "kind": "single", "variants": ["mended", "power lead"], "typo": false}}
+{"id": "J0017-1", "text": "repl globe + line 3: fixed up pneumatic ram", "labels": ["T047", "T062"], "group": "J0017", "meta": {"machine": "line 3", "kind": "multi", "typo": false}}
+{"id": "J0017-2", "text": "line 3 - lined up shaeve as per PM", "labels": ["T016"], "group": "J0017", "meta": {"machine": "line 3", "kind": "single", "variants": ["lined up", "sheave"], "typo": true}}
+{"id": "J0018-1", "text": "chn adj, tested ok", "labels": ["T012"], "group": "J0018", "meta": {"machine": "filler", "kind": "single", "variants": ["adj", "chn"], "typo": false}}
+{"id": "J0018-2", "text": "ordered spares for filler", "labels": [], "group": "J0018", "meta": {"machine": "filler", "kind": "out_of_catalogue", "typo": false}}
+{"id": "J0018-3", "text": "repaired it on filler running ok", "labels": ["T047"], "group": "J0018", "meta": {"machine": "filler", "kind": "implicit", "variants": ["repaired", "it"], "typo": false}}
+{"id": "J0019-1", "text": "inspected conv on capper, tested ok", "labels": ["T065"], "group": "J0019", "meta": {"machine": "capper", "kind": "single", "variants": ["inspected", "conv"], "typo": false}}
+{"id": "J0020-1", "text": "lubed bush running ok", "labels": ["T072"], "group": "J0020", "meta": {"machine": "boiler feed", "kind": "single", "variants": ["lubed", "bush"], "typo": false}}
+{"id": "J0020-2", "text": "did paperwork", "labels": [], "group": "J0020", "meta": {"machine": "boiler feed", "kind": "out_of_catalogue", "typo": false}}
+{"id": "J0021-1", "text": "line 3 - degreased fltr, tested ok", "labels": ["T042"], "group": "J0021", "meta": {"machine": "line 3", "kind": "single", "variants": ["degreased", "fltr"], "typo": false}}
+{"id": "J0021-2", "text": "line 3 - laser aligned vee belt, tested ok", "labels": ["T010"], "group": "J0021", "meta": {"machine": "line 3", "kind": "single", "variants": ["laser aligned", "vee belt"], "typo": false}}
+{"id": "J0021-3", "text": "tested sol coil (urgent)", "labels": ["T038"], "group": "J0021", "meta": {"machine": "line 3", "kind": "single", "variants": ["tested", "sol coil"], "typo": false}}
+{"id": "J0022-1", "text": "palletiser - fitted new hydraulic line as per PM", "labels": ["T039"], "group": "J0022", "meta": {"machine": "palletiser", "kind": "single", "variants": ["fitted new", "hydraulic line"], "typo": false}}
+{"id": "J0022-2", "text": "fitted new bushes on palletiser", "labels": ["T071"], "group": "J0022", "meta": {"machine": "palletiser", "kind": "single", "variants": ["fitted new", "bushes"], "typo": false}}
+{"id": "J0022-3", "text": "lubed drive end bearing on palletiser + chkd", "labels": ["T002", "T003"], "group": "J0022", "meta": {"machine": "palletiser", "kind": "multi", "typo": false}}
+{"id": "J0022-4", "text": "palletiser: oiled chn, found worn", "labels": ["T013"], "group": "J0022", "meta": {"machine": "palletiser", "kind": "single", "variants": ["oiled", "chn"], "typo": false}}
+{"id": "J0022-5", "text": "washed belt line on palletiser", "labels": ["T066"], "group": "J0022", "meta": {"machine": "palletiser", "kind": "single", "variants": ["washed", "belt line"], "typo": false}}
+{"id": "J0023-1", "text": "palletiser - put in new prox (urgent)", "labels": ["T049"], "group": "J0023", "meta": {"machine": "palletiser", "kind": "single", "variants": ["put in new", "prox"], "typo": false}}
+{"id": "J0023-2", "text": "need to swap relay on palletiser", "labels": [], "group": "J0023", "meta": {"machine": "palletiser", "kind": "not_done", "typo": false}}
+{"id": "J0023-3", "text": "fitted new hyd hose, tested ok", "labels": ["T039"], "group": "J0023", "meta": {"machine": "palletiser", "kind": "single", "variants": ["fitted new", "hyd hose"], "typo": false}}
+{"id": "J0023-4", "text": "thermocouplle re-calibrated", "labels": ["T056"], "group": "J0023", "meta": {"machine": "palletiser", "kind": "single", "variants": ["re-calibrated", "thermocouple"], "typo": true}}
+{"id": "J0024-1", "text": "filter renewed, found worn", "labels": ["T041"], "group": "J0024", "meta": {"machine": "chiller", "kind": "single", "variants": ["renewed", "filter"], "typo": false}}
+{"id": "J0024-2", "text": "chiller - chngd cplg", "labels": ["T017"], "group": "J0024", "meta": {"machine": "chiller", "kind": "single", "variants": ["chngd", "cplg"], "typo": false}}
+{"id": "J0024-3", "text": "chiller: oiled idler then renewed", "labels": ["T063", "T064"], "group": "J0024", "meta": {"machine": "chiller", "kind": "multi", "typo": false}}
+{"id": "J0024-4", "text": "renewed hydraulic line on chiller", "labels": ["T039"], "group": "J0024", "meta": {"machine": "chiller", "kind": "single", "variants": ["renewed", "hydraulic line"], "typo": false}}
+{"id": "J0024-5", "text": "pully renewed - ok now", "labels": ["T015"], "group": "J0024", "meta": {"machine": "chiller", "kind": "single", "variants": ["renewed", "pully"], "typo": false}}
+{"id": "J0025-1", "text": "labeller: oiled chn as per PM", "labels": ["T013"], "group": "J0025", "meta": {"machine": "labeller", "kind": "single", "variants": ["oiled", "chn"], "typo": false}}
+{"id": "J0026-1", "text": "repaired cylinder on CV-12 (urgent)", "labels": ["T047"], "group": "J0026", "meta": {"machine": "CV-12", "kind": "single", "variants": ["repaired", "cylinder"], "typo": false}}
+{"id": "J0026-2", "text": "CV-12 - checked box", "labels": ["T026"], "group": "J0026", "meta": {"machine": "CV-12", "kind": "single", "variants": ["checked", "box"], "typo": false}}
+{"id": "J0026-3", "text": "put in new soleniod on CV-12", "labels": ["T037"], "group": "J0026", "meta": {"machine": "CV-12", "kind": "single", "variants": ["put in new", "solenoid"], "typo": true}}
+{"id": "J0027-1", "text": "labeller - tseted mtr", "labels": ["T023"], "group": "J0027", "meta": {"machine": "labeller", "kind": "single", "variants": ["tested", "mtr"], "typo": true}}
+{"id": "J0027-2", "text": "labeller: changed cylinder as per PM", "labels": ["T046"], "group": "J0027", "meta": {"machine": "labeller", "kind": "single", "variants": ["changed", "cylinder"], "typo": false}}
+{"id": "J0027-3", "text": "chngd hydraulic line on labeller, found worn", "labels": ["T039"], "group": "J0027", "meta": {"machine": "labeller", "kind": "single", "variants": ["chngd", "hydraulic line"], "typo": false}}
+{"id": "J0027-4", "text": "washed fltr on labeller and replaced", "labels": ["T041", "T042"], "group": "J0027", "meta": {"machine": "labeller", "kind": "multi", "typo": false}}
+{"id": "J0027-5", "text": "labeller: renewed hyd hose", "labels": ["T039"], "group": "J0027", "meta": {"machine": "labeller", "kind": "single", "variants": ["renewed", "hyd hose"], "typo": false}}
+{"id": "J0028-1", "text": "repl the sprocket wheel", "labels": ["T014"], "group": "J0028", "meta": {"machine": "palletiser", "kind": "single", "variants": ["repl", "sprocket wheel"], "typo": false}}
+{"id": "J0028-2", "text": "starter swapped and adj the sensor", "labels": ["T050", "T057"], "group": "J0028", "meta": {"machine": "palletiser", "kind": "multi", "typo": false}}
+{"id": "J0029-1", "text": "plaletiser - put in new brg as per PM", "labels": ["T001"], "group": "J0029", "meta": {"machine": "palletiser", "kind": "single", "variants": ["put in new", "brg"], "typo": true}}
+{"id": "J0029-2", "text": "palletiser - fitted new gear oil, tested ok", "labels": ["T073"], "group": "J0029", "meta": {"machine": "palletiser", "kind": "single", "variants": ["fitted new", "gear oil"], "typo": false}}
+{"id": "J0029-3", "text": "renweed cv running ok", "labels": ["T033"], "group": "J0029", "meta": {"machine": "palletiser", "kind": "single", "variants": ["renewed", "cv"], "typo": true}}
+{"id": "J0030-1", "text": "aligned drive belt on P-101 (urgent)", "labels": ["T010"], "group": "J0030", "meta": {"machine": "P-101", "kind": "single", "variants": ["aligned", "drive belt"], "typo": false}}
+{"id": "J0030-2", "text": "realigned the cplg, found worn", "labels": ["T018"], "group": "J0030", "meta": {"machine": "P-101", "kind": "single", "variants": ["realigned", "cplg"], "typo": false}}
+{"id": "J0031-1", "text": "housekeeping in plant room", "labels": [], "group": "J0031", "meta": {"machine": "line 3", "kind": "out_of_catalogue", "typo": false}}
+{"id": "J0032-1", "text": "CV-12 - renewed relay, found worn", "labels": ["T057"], "group": "J0032", "meta": {"machine": "CV-12", "kind": "single", "variants": ["renewed", "relay"], "typo": false}}
+{"id": "J0032-2", "text": "CV-12: function tested contactor", "labels": ["T058"], "group": "J0032", "meta": {"machine": "CV-12", "kind": "single", "variants": ["function tested", "contactor"], "typo": false}}
+{"id": "J0032-3", "text": "chngd pump impeller on CV-12 as per PM", "labels": ["T031"], "group": "J0032", "meta": {"machine": "CV-12", "kind": "single", "variants": ["chngd", "pump impeller"], "typo": false}}
+{"id": "J0032-4", "text": "drive chain changed, found worn", "labels": ["T011"], "group": "J0032", "meta": {"machine": "CV-12", "kind": "single", "variants": ["changed", "drive chain"], "typo": false}}
+{"id": "J0033-1", "text": "replaced the bushes, capper - repl cplg", "labels": ["T017", "T071"], "group": "J0033", "meta": {"machine": "capper", "kind": "multi", "typo": false}}
+{"id": "J0033-2", "text": "lubed the brng", "labels": ["T002"], "group": "J0033", "meta": {"machine": "capper", "kind": "single", "variants": ["lubed", "brng"], "typo": false}}
+{"id": "J0033-3", "text": "ran up the contactor (urgent)", "labels": ["T058"], "group": "J0033", "meta": {"machine": "capper", "kind": "single", "variants": ["ran up", "contactor"], "typo": false}}
+{"id": "J0034-1", "text": "painted handrails near labeller", "labels": [], "group": "J0034", "meta": {"machine": "labeller", "kind": "out_of_catalogue", "typo": false}}
+{"id": "J0034-2", "text": "sorted pmp on labeller", "labels": ["T029"], "group": "J0034", "meta": {"machine": "labeller", "kind": "vague", "typo": false}}
+{"id": "J0035-1", "text": "cover patched up running ok", "labels": ["T069"], "group": "J0035", "meta": {"machine": "P-204", "kind": "single", "variants": ["patched up", "cover"], "typo": false}}
+{"id": "J0035-2", "text": "addd grease (urgent)", "labels": ["T075"], "group": "J0035", "meta": {"machine": "P-204", "kind": "single", "variants": ["added", "grease"], "typo": true}}
+{"id": "J0036-1", "text": "chiller: chkd spider then renewed starter on chiller", "labels": ["T019", "T057"], "group": "J0036", "meta": {"machine": "chiller", "kind": "multi", "typo": false}}
+{"id": "J0036-2", "text": "function tested cv on chiller", "labels": ["T036"], "group": "J0036", "meta": {"machine": "chiller", "kind": "single", "variants": ["function tested", "cv"], "typo": false}}
+{"id": "J0036-3", "text": "painted handrails near chiller", "labels": [], "group": "J0036", "meta": {"machine": "chiller", "kind": "out_of_catalogue", "typo": false}}
+{"id": "J0036-4", "text": "cog swapped, tested ok", "labels": ["T014"], "group": "J0036", "meta": {"machine": "chiller", "kind": "single", "variants": ["swapped", "cog"], "typo": false}}
+{"id": "J0036-5", "text": "chiller - fitted new rollers, found worn", "labels": ["T063"], "group": "J0036", "meta": {"machine": "chiller", "kind": "single", "variants": ["fitted new", "rollers"], "typo": false}}
+{"id": "J0037-1", "text": "thermocouple zeroed then function tested the sol coil", "labels": ["T038", "T056"], "group": "J0037", "meta": {"machine": "chiller", "kind": "multi", "typo": false}}
+{"id": "J0037-2", "text": "renewed gasket on chiller then c/o light", "labels": ["T006", "T062"], "group": "J0037", "meta": {"machine": "chiller", "kind": "multi", "typo": false}}
+{"id": "J0037-3", "text": "rneewed sol coil (urgent)", "labels": ["T037"], "group": "J0037", "meta": {"machine": "chiller", "kind": "single", "variants": ["renewed", "sol coil"], "typo": true}}
+{"id": "J0037-4", "text": "tightened cover on chiller as per PM", "labels": ["T070"], "group": "J0037", "meta": {"machine": "chiller", "kind": "single", "variants": ["tightened", "cover"], "typo": false}}
+{"id": "J0038-1", "text": "P-101 - inspected gland, tihgtened mesh guard", "labels": ["T005", "T070"], "group": "J0038", "meta": {"machine": "P-101", "kind": "multi", "typo": true}}
+{"id": "J0039-1", "text": "chngd cv then swapped light", "labels": ["T033", "T062"], "group": "J0039", "meta": {"machine": "CV-12", "kind": "multi", "typo": false}}
+{"id": "J0039-2", "text": "gasket repl", "labels": ["T006"], "group": "J0039", "meta": {"machine": "CV-12", "kind": "single", "variants": ["repl", "gasket"], "typo": false}}
+{"id": "J0039-3", "text": "lined up coupling on CV-12 running ok", "labels": ["T018"], "group": "J0039", "meta": {"machine": "CV-12", "kind": "single", "variants": ["lined up", "coupling"], "typo": false}}
+{"id": "J0040-1", "text": "palletiser: overhauled pmp", "labels": ["T028"], "group": "J0040", "meta": {"machine": "palletiser", "kind": "single", "variants": ["overhauled", "pmp"], "typo": false}}
+{"id": "J0040-2", "text": "degreased strainer on palletiser (urgent)", "labels": ["T042"], "group": "J0040", "meta": {"machine": "palletiser", "kind": "single", "variants": ["degreased", "strainer"], "typo": false}}
+{"id": "J0040-3", "text": "palletiser: had a look at v belts running ok", "labels": ["T009"], "group": "J0040", "meta": {"machine": "palletiser", "kind": "single", "variants": ["had a look at", "v belts"], "typo": false}}
+{"id": "J0041-1", "text": "press 2 - fxied up cover running ok", "labels": ["T069"], "group": "J0041", "meta": {"machine": "press 2", "kind": "single", "variants": ["fixed up", "cover"], "typo": true}}
+{"id": "J0041-2", "text": "strainer cleaned, found worn", "labels": ["T042"], "group": "J0041", "meta": {"machine": "press 2", "kind": "single", "variants": ["cleaned", "strainer"], "typo": false}}
+{"id": "J0041-3", "text": "pully repl as per PM", "labels": ["T015"], "group": "J0041", "meta": {"machine": "press 2", "kind": "single", "variants": ["repl", "pully"], "typo": false}}
+{"id": "J0041-4", "text": "pump seal had a look at", "labels": ["T005"], "group": "J0041", "meta": {"machine": "press 2", "kind": "single", "variants": ["had a look at", "pump seal"], "typo": false}}
+{"id": "J0041-5", "text": "put in new spray jet", "labels": ["T043"], "group": "J0041", "meta": {"machine": "press 2", "kind": "single", "variants": ["put in new", "spray jet"], "typo": false}}
+{"id": "J0042-1", "text": "zeroed it - ok now", "labels": ["T035"], "group": "J0042", "meta": {"machine": "labeller", "kind": "implicit", "variants": ["zeroed", "it"], "typo": false}}
+{"id": "J0042-2", "text": "tested control valve on labeller", "labels": ["T036"], "group": "J0042", "meta": {"machine": "labeller", "kind": "single", "variants": ["tested", "control valve"], "typo": false}}
+{"id": "J0043-1", "text": "line 3: changed bushes, founnd worn", "labels": ["T071"], "group": "J0043", "meta": {"machine": "line 3", "kind": "single", "variants": ["changed", "bushes"], "typo": true}}
+{"id": "J0044-1", "text": "pulse encoder re-calibrated - ok now", "labels": ["T054"], "group": "J0044", "meta": {"machine": "P-101", "kind": "single", "variants": ["re-calibrated", "pulse encoder"], "typo": false}}
+{"id": "J0044-2", "text": "adj the chain, found worn", "labels": ["T012"], "group": "J0044", "meta": {"machine": "P-101", "kind": "single", "variants": ["adj", "chain"], "typo": false}}
+{"id": "J0044-3", "text": "e motor making noise", "labels": [], "group": "J0044", "meta": {"machine": "P-101", "kind": "observation", "typo": false}}
+{"id": "J0044-4", "text": "prox changed - ok now", "labels": ["T049"], "group": "J0044", "meta": {"machine": "P-101", "kind": "single", "variants": ["changed", "prox"], "typo": false}}
+{"id": "J0044-5", "text": "P-101 - swapped pump impeller", "labels": ["T031"], "group": "J0044", "meta": {"machine": "P-101", "kind": "single", "variants": ["swapped", "pump impeller"], "typo": false}}
+{"id": "J0045-1", "text": "replaced the gskt", "labels": ["T006"], "group": "J0045", "meta": {"machine": "line 3", "kind": "single", "variants": ["replaced", "gskt"], "typo": false}}
+{"id": "J0045-2", "text": "degreased the filter", "labels": ["T042"], "group": "J0045", "meta": {"machine": "line 3", "kind": "single", "variants": ["degreased", "filter"], "typo": false}}
+{"id": "J0045-3", "text": "line 3 - renewed flange joint", "labels": ["T006"], "group": "J0045", "meta": {"machine": "line 3", "kind": "single", "variants": ["renewed", "flange joint"], "typo": false}}
+{"id": "J0046-1", "text": "blew out conv", "labels": ["T066"], "group": "J0046", "meta": {"machine": "mixer M3", "kind": "single", "variants": ["blew out", "conv"], "typo": false}}
+{"id": "J0046-2", "text": "mixer M3: c/o prox running ok", "labels": ["T049"], "group": "J0046", "meta": {"machine": "mixer M3", "kind": "single", "variants": ["c/o", "prox"], "typo": false}}
+{"id": "J0046-3", "text": "mixer M3 - calibrated vlv and mended", "labels": ["T034", "T035"], "group": "J0046", "meta": {"machine": "mixer M3", "kind": "multi", "typo": false}}
+{"id": "J0046-4", "text": "added brg grease on mixer M3", "labels": ["T075"], "group": "J0046", "meta": {"machine": "mixer M3", "kind": "single", "variants": ["added", "brg grease"], "typo": false}}
+{"id": "J0047-1", "text": "filler - ftted new thermocouple - ok now", "labels": ["T055"], "group": "J0047", "meta": {"machine": "filler", "kind": "single", "variants": ["fitted new", "thermocouple"], "typo": true}}
+{"id": "J0047-2", "text": "degreased the pump impellr - ok now", "labels": ["T032"], "group": "J0047", "meta": {"machine": "filler", "kind": "single", "variants": ["degreased", "pump impeller"], "typo": true}}
+{"id": "J0047-3", "text": "filler - inspected drive belt (urgent)", "labels": ["T009"], "group": "J0047", "meta": {"machine": "filler", "kind": "single", "variants": ["inspected", "drive belt"], "typo": false}}
+{"id": "J0047-4", "text": "gearbox checked, tested ok", "labels": ["T026"], "group": "J0047", "meta": {"machine": "filler", "kind": "single", "variants": ["checked", "gearbox"], "typo": false}}
+{"id": "J0047-5", "text": "nozzle running hot", "labels": [], "group": "J0047", "meta": {"machine": "filler", "kind": "observation", "typo": false}}
+{"id": "J0048-1", "text": "vlv to be spanned next shift", "labels": [], "group": "J0048", "meta": {"machine": "CV-12", "kind": "not_done", "typo": false}}
+{"id": "J0048-2", "text": "replaced cylinder (urgent)", "labels": ["T046"], "group": "J0048", "meta": {"machine": "CV-12", "kind": "single", "variants": ["replaced", "cylinder"], "typo": false}}
+{"id": "J0048-3", "text": "replaced tc on CV-12 running ok", "labels": ["T055"], "group": "J0048", "meta": {"machine": "CV-12", "kind": "single", "variants": ["replaced", "tc"], "typo": false}}
+{"id": "J0049-1", "text": "filler - repl globe - ok now", "labels": ["T062"], "group": "J0049", "meta": {"machine": "filler", "kind": "single", "variants": ["repl", "globe"], "typo": false}}
+{"id": "J0049-2", "text": "filler: function tested mtr as per PM", "labels": ["T023"], "group": "J0049", "meta": {"machine": "filler", "kind": "single", "variants": ["function tested", "mtr"], "typo": false}}
+{"id": "J0049-3", "text": "lubed idler on filler + swapped", "labels": ["T063", "T064"], "group": "J0049", "meta": {"machine": "filler", "kind": "multi", "typo": false}}
+{"id": "J0050-1", "text": "CV-12: re-tensioned cylinder", "labels": ["T048"], "group": "J0050", "meta": {"machine": "CV-12", "kind": "single", "variants": ["re-tensioned", "cylinder"], "typo": false}}
+{"id": "J0050-2", "text": "torqude guard + CV-12 - lubricated bushes", "labels": ["T070", "T072"], "group": "J0050", "meta": {"machine": "CV-12", "kind": "multi", "typo": true}}
+{"id": "J0050-3", "text": "blew out strainer running ok", "labels": ["T042"], "group": "J0050", "meta": {"machine": "CV-12", "kind": "single", "variants": ["blew out", "strainer"], "typo": false}}
+{"id": "J0050-4", "text": "fixed up the cylinder", "labels": ["T047"], "group": "J0050", "meta": {"machine": "CV-12", "kind": "single", "variants": ["fixed up", "cylinder"], "typo": false}}
+{"id": "J0050-5", "text": "CV-12 - changed drive end bearing, found worn", "labels": ["T001"], "group": "J0050", "meta": {"machine": "CV-12", "kind": "single", "variants": ["changed", "drive end bearing"], "typo": false}}
+{"id": "J0051-1", "text": "replaced it as per PM", "labels": ["T001"], "group": "J0051", "meta": {"machine": "chiller", "kind": "implicit", "variants": ["replaced", "it"], "typo": false}}
+{"id": "J0052-1", "text": "changed gland - ok now", "labels": ["T004"], "group": "J0052", "meta": {"machine": "P-101", "kind": "single", "variants": ["changed", "gland"], "typo": false}}
+{"id": "J0053-1", "text": "replaced cplg running ok", "labels": ["T017"], "group": "J0053", "meta": {"machine": "mixer M3", "kind": "single", "variants": ["replaced", "cplg"], "typo": false}}
+{"id": "J0053-2", "text": "mended guard running ok", "labels": ["T069"], "group": "J0053", "meta": {"machine": "mixer M3", "kind": "single", "variants": ["mended", "guard"], "typo": false}}
+{"id": "J0054-1", "text": "relay leaking", "labels": [], "group": "J0054", "meta": {"machine": "capper", "kind": "observation", "typo": false}}
+{"id": "J0055-1", "text": "checked bearings on P-101, found worn", "labels": ["T003"], "group": "J0055", "meta": {"machine": "P-101", "kind": "single", "variants": ["checked", "bearings"], "typo": false}}
+{"id": "J0056-1", "text": "replaced hose and repaired", "labels": ["T039", "T040"], "group": "J0056", "meta": {"machine": "CV-12", "kind": "multi", "typo": false}}
+{"id": "J0057-1", "text": "impelller replaced", "labels": ["T031"], "group": "J0057", "meta": {"machine": "line 2", "kind": "single", "variants": ["replaced", "impelller"], "typo": false}}
+{"id": "J0057-2", "text": "set up spray jet on line 2 - ok now", "labels": ["T045"], "group": "J0057", "meta": {"machine": "line 2", "kind": "single", "variants": ["set up", "spray jet"], "typo": false}}
+{"id": "J0057-3", "text": "roller replaced", "labels": ["T063"], "group": "J0057", "meta": {"machine": "line 2", "kind": "single", "variants": ["replaced", "roller"], "typo": false}}
+{"id": "J0058-1", "text": "replaced wiring running ok", "labels": ["T059"], "group": "J0058", "meta": {"machine": "P-204", "kind": "single", "variants": ["replaced", "wiring"], "typo": false}}
+{"id": "J0058-2", "text": "P-204 - realigned pully and c/o", "labels": ["T015", "T016"], "group": "J0058", "meta": {"machine": "P-204", "kind": "multi", "typo": false}}
+{"id": "J0059-1", "text": "rebuilt the box, tested ok", "labels": ["T025"], "group": "J0059", "meta": {"machine": "line 3", "kind": "single", "variants": ["rebuilt", "box"], "typo": false}}
+{"id": "J0059-2", "text": "line 3: chngd bushes", "labels": ["T071"], "group": "J0059", "meta": {"machine": "line 3", "kind": "single", "variants": ["chngd", "bushes"], "typo": false}}
+{"id": "J0059-3", "text": "lubed idler on line 3", "labels": ["T064"], "group": "J0059", "meta": {"machine": "line 3", "kind": "single", "variants": ["lubed", "idler"], "typo": false}}
+{"id": "J0059-4", "text": "set up prox swtch on line 3, ran up", "labels": ["T050", "T052"], "group": "J0059", "meta": {"machine": "line 3", "kind": "multi", "typo": true}}
+{"id": "J0059-5", "text": "pllayed with cyl on line 3", "labels": ["T048"], "group": "J0059", "meta": {"machine": "line 3", "kind": "vague", "typo": true}}
+{"id": "J0060-1", "text": "gaurd patched up (urgent)", "labels": ["T069"], "group": "J0060", "meta": {"machine": "CV-7", "kind": "single", "variants": ["patched up", "guard"], "typo": true}}
+{"id": "J0060-2", "text": "CV-7 - tweaked drive chain, found worn", "labels": ["T012"], "group": "J0060", "meta": {"machine": "CV-7", "kind": "single", "variants": ["tweaked", "drive chain"], "typo": false}}
+{"id": "J0060-3", "text": "gearbox oil filled", "labels": ["T074"], "group": "J0060", "meta": {"machine": "CV-7", "kind": "single", "variants": ["filled", "gearbox oil"], "typo": false}}
+{"id": "J0061-1", "text": "ran up motor on line 2 (urgent)", "labels": ["T023"], "group": "J0061", "meta": {"machine": "line 2", "kind": "single", "variants": ["ran up", "motor"], "typo": false}}
+{"id": "J0062-1", "text": "fitted new brng on labeller, found worn", "labels": ["T001"], "group": "J0062", "meta": {"machine": "labeller", "kind": "single", "variants": ["fitted new", "brng"], "typo": false}}
+{"id": "J0063-1", "text": "capper - tewaked chn", "labels": ["T012"], "group": "J0063", "meta": {"machine": "capper", "kind": "single", "variants": ["tweaked", "chn"], "typo": true}}
+{"id": "J0063-2", "text": "capper: cngd sensor, tested ok", "labels": ["T049"], "group": "J0063", "meta": {"machine": "capper", "kind": "single", "variants": ["chngd", "sensor"], "typo": true}}
+{"id": "J0064-1", "text": "oiled the bush (urgent)", "labels": ["T072"], "group": "J0064", "meta": {"machine": "line 3", "kind": "single", "variants": ["oiled", "bush"], "typo": false}}
+{"id": "J0064-2", "text": "repl bearing, greased", "labels": ["T001", "T002"], "group": "J0064", "meta": {"machine": "line 3", "kind": "multi", "typo": false}}
+{"id": "J0065-1", "text": "went over bearing on press 2", "labels": ["T003"], "group": "J0065", "meta": {"machine": "press 2", "kind": "vague", "typo": false}}
+{"id": "J0066-1", "text": "fitted new pump on line 2 running ok", "labels": ["T027"], "group": "J0066", "meta": {"machine": "line 2", "kind": "single", "variants": ["fitted new", "pump"], "typo": false}}
+{"id": "J0067-1", "text": "palletiser - changed encoder, sprocket wheel renewed", "labels": ["T014", "T053"], "group": "J0067", "meta": {"machine": "palletiser", "kind": "multi", "typo": false}}
+{"id": "J0067-2", "text": "palletiser - fitted new drive chain, set up", "labels": ["T011", "T012"], "group": "J0067", "meta": {"machine": "palletiser", "kind": "multi", "typo": false}}
+{"id": "J0067-3", "text": "palletiser - tested prox switch, put in new", "labels": ["T049", "T052"], "group": "J0067", "meta": {"machine": "palletiser", "kind": "multi", "typo": false}}
+{"id": "J0068-1", "text": "labeller - chngd enc", "labels": ["T053"], "group": "J0068", "meta": {"machine": "labeller", "kind": "single", "variants": ["chngd", "enc"], "typo": false}}
+{"id": "J0068-2", "text": "attended to cover on labeller", "labels": ["T069"], "group": "J0068", "meta": {"machine": "labeller", "kind": "vague", "typo": false}}
+{"id": "J0068-3", "text": "chngd gearbox on labeller - ok now", "labels": ["T024"], "group": "J0068", "meta": {"machine": "labeller", "kind": "single", "variants": ["chngd", "gearbox"], "typo": false}}
+{"id": "J0069-1", "text": "oiled brng, fouund worn", "labels": ["T002"], "group": "J0069", "meta": {"machine": "P-101", "kind": "single", "variants": ["oiled", "brng"], "typo": true}}
+{"id": "J0069-2", "text": "conveyor fixed up (urgent)", "labels": ["T068"], "group": "J0069", "meta": {"machine": "P-101", "kind": "single", "variants": ["fixed up", "conveyor"], "typo": false}}
+{"id": "J0069-3", "text": "P-101 - chkd brng running ok", "labels": ["T003"], "group": "J0069", "meta": {"machine": "P-101", "kind": "single", "variants": ["chkd", "brng"], "typo": false}}
+{"id": "J0069-4", "text": "chngd encoder as per PM", "labels": ["T053"], "group": "J0069", "meta": {"machine": "P-101", "kind": "single", "variants": ["chngd", "encoder"], "typo": false}}
+{"id": "J0070-1", "text": "re-tensioned the chn then chngd", "labels": ["T011", "T012"], "group": "J0070", "meta": {"machine": "line 3", "kind": "multi", "typo": false}}
+{"id": "J0070-2", "text": "fitted new encoder on line 3 - ok now", "labels": ["T053"], "group": "J0070", "meta": {"machine": "line 3", "kind": "single", "variants": ["fitted new", "encoder"], "typo": false}}
+{"id": "J0070-3", "text": "fitted new starter on line 3 as per PM", "labels": ["T057"], "group": "J0070", "meta": {"machine": "line 3", "kind": "single", "variants": ["fitted new", "starter"], "typo": false}}
+{"id": "J0070-4", "text": "line 3: test ran pmp and relpaced", "labels": ["T027", "T030"], "group": "J0070", "meta": {"machine": "line 3", "kind": "multi", "typo": true}}
+{"id": "J0070-5", "text": "swapped the brng, line 3 - ran up prox swtch", "labels": ["T001", "T052"], "group": "J0070", "meta": {"machine": "line 3", "kind": "multi", "typo": true}}
+{"id": "J0071-1", "text": "AHU-4 - put in new cog - ok now", "labels": ["T014"], "group": "J0071", "meta": {"machine": "AHU-4", "kind": "single", "variants": ["put in new", "cog"], "typo": false}}
+{"id": "J0071-2", "text": "topped off grase running ok", "labels": ["T075"], "group": "J0071", "meta": {"machine": "AHU-4", "kind": "single", "variants": ["topped off", "grease"], "typo": true}}
+{"id": "J0072-1", "text": "filler - tensioned sprya jet", "labels": ["T045"], "group": "J0072", "meta": {"machine": "filler", "kind": "single", "variants": ["tensioned", "spray jet"], "typo": true}}
+{"id": "J0072-2", "text": "belt line cleaned out (urgent)", "labels": ["T066"], "group": "J0072", "meta": {"machine": "filler", "kind": "single", "variants": ["cleaned out", "belt line"], "typo": false}}
+{"id": "J0072-3", "text": "changed the thermocouple - ok now", "labels": ["T055"], "group": "J0072", "meta": {"machine": "filler", "kind": "single", "variants": ["changed", "thermocouple"], "typo": false}}
+{"id": "J0073-1", "text": "set up cyl on P-204, greased buhes on P-204", "labels": ["T048", "T072"], "group": "J0073", "meta": {"machine": "P-204", "kind": "multi", "typo": true}}
+{"id": "J0073-2", "text": "washed fltr, tested ok", "labels": ["T042"], "group": "J0073", "meta": {"machine": "P-204", "kind": "single", "variants": ["washed", "fltr"], "typo": false}}
+{"id": "J0074-1", "text": "added brg grese", "labels": ["T075"], "group": "J0074", "meta": {"machine": "line 3", "kind": "single", "variants": ["added", "brg grease"], "typo": true}}
+{"id": "J0074-2", "text": "painted handrails near line 3", "labels": [], "group": "J0074", "meta": {"machine": "line 3", "kind": "out_of_catalogue", "typo": false}}
+{"id": "J0075-1", "text": "encoder calibrated running ok", "labels": ["T054"], "group": "J0075", "meta": {"machine": "capper", "kind": "single", "variants": ["calibrated", "encoder"], "typo": false}}
+{"id": "J0075-2", "text": "calibrated thermocuople on capper - ok now", "labels": ["T056"], "group": "J0075", "meta": {"machine": "capper", "kind": "single", "variants": ["calibrated", "thermocouple"], "typo": true}}
+{"id": "J0075-3", "text": "renewed the sheave", "labels": ["T015"], "group": "J0075", "meta": {"machine": "capper", "kind": "single", "variants": ["renewed", "sheave"], "typo": false}}
+{"id": "J0075-4", "text": "checked mech seal", "labels": ["T005"], "group": "J0075", "meta": {"machine": "capper", "kind": "single", "variants": ["checked", "mech seal"], "typo": false}}
+{"id": "J0075-5", "text": "capper - function tested solenoid then spanned enc", "labels": ["T038", "T054"], "group": "J0075", "meta": {"machine": "capper", "kind": "multi", "typo": false}}
+{"id": "J0076-1", "text": "replaced gear oil on boiler feed as per PM", "labels": ["T073"], "group": "J0076", "meta": {"machine": "boiler feed", "kind": "single", "variants": ["replaced", "gear oil"], "typo": false}}
+{"id": "J0076-2", "text": "boiler feed - set up belt + fitted new coil on boiler feed", "labels": ["T008", "T037"], "group": "J0076", "meta": {"machine": "boiler feed", "kind": "multi", "typo": false}}
+{"id": "J0077-1", "text": "P-204: lined up coupler, tested ok", "labels": ["T018"], "group": "J0077", "meta": {"machine": "P-204", "kind": "single", "variants": ["lined up", "coupler"], "typo": false}}
+{"id": "J0077-2", "text": "P-204: patched up power lead and tc zeroed", "labels": ["T056", "T060"], "group": "J0077", "meta": {"machine": "P-204", "kind": "multi", "typo": false}}
+{"id": "J0077-3", "text": "P-204 - tweaked it (urgent)", "labels": ["T045"], "group": "J0077", "meta": {"machine": "P-204", "kind": "implicit", "variants": ["tweaked", "it"], "typo": false}}
+{"id": "J0077-4", "text": "fitted new rollers + funciton tested starter", "labels": ["T058", "T063"], "group": "J0077", "meta": {"machine": "P-204", "kind": "multi", "typo": true}}
+{"id": "J0077-5", "text": "P-204 - fixed up it", "labels": ["T040"], "group": "J0077", "meta": {"machine": "P-204", "kind": "implicit", "variants": ["fixed up", "it"], "typo": false}}
+{"id": "J0078-1", "text": "renewed pulley, tested ok", "labels": ["T015"], "group": "J0078", "meta": {"machine": "labeller", "kind": "single", "variants": ["renewed", "pulley"], "typo": false}}
+{"id": "J0078-2", "text": "cv spanned then chngd", "labels": ["T033", "T035"], "group": "J0078", "meta": {"machine": "labeller", "kind": "multi", "typo": false}}
+{"id": "J0078-3", "text": "labeller - tested sensor rnuning ok", "labels": ["T052"], "group": "J0078", "meta": {"machine": "labeller", "kind": "single", "variants": ["tested", "sensor"], "typo": true}}
+{"id": "J0078-4", "text": "topped off it on labeller as per PM", "labels": ["T074"], "group": "J0078", "meta": {"machine": "labeller", "kind": "implicit", "variants": ["topped off", "it"], "typo": false}}
+{"id": "J0079-1", "text": "line 3 - set up conv then greased idler", "labels": ["T064", "T067"], "group": "J0079", "meta": {"machine": "line 3", "kind": "multi", "typo": false}}
+{"id": "J0080-1", "text": "dealt with pneumatic ram on P-204", "labels": ["T047"], "group": "J0080", "meta": {"machine": "P-204", "kind": "vague", "typo": false}}
+{"id": "J0080-2", "text": "sprocket noisy on P-204", "labels": [], "group": "J0080", "meta": {"machine": "P-204", "kind": "observation", "typo": false}}
+{"id": "J0080-3", "text": "c/o filter on P-204 as per PM", "labels": ["T041"], "group": "J0080", "meta": {"machine": "P-204", "kind": "single", "variants": ["c/o", "filter"], "typo": false}}
+{"id": "J0081-1", "text": "laser aligned the sheave (urgent)", "labels": ["T016"], "group": "J0081", "meta": {"machine": "CV-12", "kind": "single", "variants": ["laser aligned", "sheave"], "typo": false}}
+{"id": "J0081-2", "text": "tested the e motor, tested ok", "labels": ["T023"], "group": "J0081", "meta": {"machine": "CV-12", "kind": "single", "variants": ["tested", "e motor"], "typo": false}}
+{"id": "J0081-3", "text": "CV-12 - c/o gskt, mended hyd hose", "labels": ["T006", "T040"], "group": "J0081", "meta": {"machine": "CV-12", "kind": "multi", "typo": false}}
+{"id": "J0081-4", "text": "CV-12 - laer aligned pully - ok now", "labels": ["T016"], "group": "J0081", "meta": {"machine": "CV-12", "kind": "single", "variants": ["laser aligned", "pully"], "typo": true}}
+{"id": "J0081-5", "text": "CV-12 - mended mesh guard and nipped up", "labels": ["T069", "T070"], "group": "J0081", "meta": {"machine": "CV-12", "kind": "multi", "typo": false}}
+{"id": "J0082-1", "text": "bush leaking", "labels": [], "group": "J0082", "meta": {"machine": "line 2", "kind": "observation", "typo": false}}
+{"id": "J0083-1", "text": "fltr replaced, tested ok", "labels": ["T041"], "group": "J0083", "meta": {"machine": "line 3", "kind": "single", "variants": ["replaced", "fltr"], "typo": false}}
+{"id": "J0083-2", "text": "cleaned the fltr, replaced", "labels": ["T041", "T042"], "group": "J0083", "meta": {"machine": "line 3", "kind": "multi", "typo": false}}
+{"id": "J0083-3", "text": "line 3 - changed rollers as per PM", "labels": ["T063"], "group": "J0083", "meta": {"machine": "line 3", "kind": "single", "variants": ["changed", "rollers"], "typo": false}}
+{"id": "J0083-4", "text": "air ram c/o then fixed", "labels": ["T046", "T047"], "group": "J0083", "meta": {"machine": "line 3", "kind": "multi", "typo": false}}
+{"id": "J0083-5", "text": "had a look at gland on line 3", "labels": ["T005"], "group": "J0083", "meta": {"machine": "line 3", "kind": "single", "variants": ["had a look at", "gland"], "typo": false}}
+{"id": "J0084-1", "text": "lubricated chn - ok now", "labels": ["T013"], "group": "J0084", "meta": {"machine": "line 2", "kind": "single", "variants": ["lubricated", "chn"], "typo": false}}
+{"id": "J0084-2", "text": "line 2 - replaced pneumatic ram", "labels": ["T046"], "group": "J0084", "meta": {"machine": "line 2", "kind": "single", "variants": ["replaced", "pneumatic ram"], "typo": false}}
+{"id": "J0084-3", "text": "patched up vlv on line 2 as per PM", "labels": ["T034"], "group": "J0084", "meta": {"machine": "line 2", "kind": "single", "variants": ["patched up", "vlv"], "typo": false}}
+{"id": "J0084-4", "text": "line 2 - c/o impelller + had a look at the wirig", "labels": ["T031", "T061"], "group": "J0084", "meta": {"machine": "line 2", "kind": "multi", "typo": true}}
+{"id": "J0084-5", "text": "sorted guard on line 2", "labels": ["T069"], "group": "J0084", "meta": {"machine": "line 2", "kind": "vague", "typo": false}}
+{"id": "J0085-1", "text": "mended pmp", "labels": ["T029"], "group": "J0085", "meta": {"machine": "line 2", "kind": "single", "variants": ["mended", "pmp"], "typo": false}}
+{"id": "J0086-1", "text": "boiler feed: renewed box and chkd", "labels": ["T024", "T026"], "group": "J0086", "meta": {"machine": "boiler feed", "kind": "multi", "typo": false}}
+{"id": "J0086-2", "text": "boiler feed: looked over vee belt running ok", "labels": ["T009"], "group": "J0086", "meta": {"machine": "boiler feed", "kind": "single", "variants": ["looked over", "vee belt"], "typo": false}}
+{"id": "J0086-3", "text": "replaced it running ok", "labels": ["T071"], "group": "J0086", "meta": {"machine": "boiler feed", "kind": "implicit", "variants": ["replaced", "it"], "typo": false}}
+{"id": "J0086-4", "text": "swapped flange joint on boiler feed - ok now", "labels": ["T006"], "group": "J0086", "meta": {"machine": "boiler feed", "kind": "single", "variants": ["swapped", "flange joint"], "typo": false}}
+{"id": "J0086-5", "text": "boiler feed - swapped it as per PM", "labels": ["T031"], "group": "J0086", "meta": {"machine": "boiler feed", "kind": "implicit", "variants": ["swapped", "it"], "typo": false}}
+{"id": "J0087-1", "text": "fitted new impelller as per PM", "labels": ["T031"], "group": "J0087", "meta": {"machine": "palletiser", "kind": "single", "variants": ["fitted new", "impelller"], "typo": false}}
+{"id": "J0088-1", "text": "pump ran up as per PM", "labels": ["T030"], "group": "J0088", "meta": {"machine": "mixer M3", "kind": "single", "variants": ["ran up", "pump"], "typo": false}}
+{"id": "J0088-2", "text": "mixer M3: replaced enc + patched up the cylinder", "labels": ["T047", "T053"], "group": "J0088", "meta": {"machine": "mixer M3", "kind": "multi", "typo": false}}
+{"id": "J0088-3", "text": "fitted new nozzle - ok now", "labels": ["T043"], "group": "J0088", "meta": {"machine": "mixer M3", "kind": "single", "variants": ["fitted new", "nozzle"], "typo": false}}
+{"id": "J0088-4", "text": "need to fix conv on mixer M3", "labels": [], "group": "J0088", "meta": {"machine": "mixer M3", "kind": "not_done", "typo": false}}
+{"id": "J0089-1", "text": "AHU-4 - cleaned out filter", "labels": ["T042"], "group": "J0089", "meta": {"machine": "AHU-4", "kind": "single", "variants": ["cleaned out", "filter"], "typo": false}}
+{"id": "J0089-2", "text": "chngd globe", "labels": ["T062"], "group": "J0089", "meta": {"machine": "AHU-4", "kind": "single", "variants": ["chngd", "globe"], "typo": false}}
+{"id": "J0089-3", "text": "AHU-4: chngd beacon - ok now", "labels": ["T062"], "group": "J0089", "meta": {"machine": "AHU-4", "kind": "single", "variants": ["chngd", "beacon"], "typo": false}}
+{"id": "J0090-1", "text": "chiller - checked it", "labels": ["T003"], "group": "J0090", "meta": {"machine": "chiller", "kind": "implicit", "variants": ["checked", "it"], "typo": false}}
+{"id": "J0090-2", "text": "grease added running ok", "labels": ["T075"], "group": "J0090", "meta": {"machine": "chiller", "kind": "single", "variants": ["added", "grease"], "typo": false}}
+{"id": "J0090-3", "text": "chiller - changed light", "labels": ["T062"], "group": "J0090", "meta": {"machine": "chiller", "kind": "single", "variants": ["changed", "light"], "typo": false}}
+{"id": "J0090-4", "text": "tensioned cyl as per PM", "labels": ["T048"], "group": "J0090", "meta": {"machine": "chiller", "kind": "single", "variants": ["tensioned", "cyl"], "typo": false}}
+{"id": "J0091-1", "text": "P-204 - cleaned out filter and swapped", "labels": ["T041", "T042"], "group": "J0091", "meta": {"machine": "P-204", "kind": "multi", "typo": false}}
+{"id": "J0091-2", "text": "swapped the flange joint", "labels": ["T006"], "group": "J0091", "meta": {"machine": "P-204", "kind": "single", "variants": ["swapped", "flange joint"], "typo": false}}
+{"id": "J0091-3", "text": "P-204 - changed v belts, tseted ok", "labels": ["T007"], "group": "J0091", "meta": {"machine": "P-204", "kind": "single", "variants": ["changed", "v belts"], "typo": true}}
+{"id": "J0092-1", "text": "patched up the hyd hose, tested ok", "labels": ["T040"], "group": "J0092", "meta": {"machine": "labeller", "kind": "single", "variants": ["patched up", "hyd hose"], "typo": false}}
+{"id": "J0092-2", "text": "labeller: topped off brg grease", "labels": ["T075"], "group": "J0092", "meta": {"machine": "labeller", "kind": "single", "variants": ["topped off", "brg grease"], "typo": false}}
+{"id": "J0092-3", "text": "labeller: replaced chn, founnd worn", "labels": ["T011"], "group": "J0092", "meta": {"machine": "labeller", "kind": "single", "variants": ["replaced", "chn"], "typo": true}}
+{"id": "J0093-1", "text": "rollers oiled, tested ok", "labels": ["T064"], "group": "J0093", "meta": {"machine": "line 3", "kind": "single", "variants": ["oiled", "rollers"], "typo": false}}
+{"id": "J0093-2", "text": "line 3: repaired conv, found worn", "labels": ["T068"], "group": "J0093", "meta": {"machine": "line 3", "kind": "single", "variants": ["repaired", "conv"], "typo": false}}
+{"id": "J0093-3", "text": "tested coil", "labels": ["T038"], "group": "J0093", "meta": {"machine": "line 3", "kind": "single", "variants": ["tested", "coil"], "typo": false}}
+{"id": "J0094-1", "text": "AHU-4 - fixed power lead", "labels": ["T060"], "group": "J0094", "meta": {"machine": "AHU-4", "kind": "single", "variants": ["fixed", "power lead"], "typo": false}}
+{"id": "J0094-2", "text": "repl the pulse encoder then calibated", "labels": ["T053", "T054"], "group": "J0094", "meta": {"machine": "AHU-4", "kind": "multi", "typo": true}}
+{"id": "J0094-3", "text": "changed sheave on AHU-4, found worn", "labels": ["T015"], "group": "J0094", "meta": {"machine": "AHU-4", "kind": "single", "variants": ["changed", "sheave"], "typo": false}}
+{"id": "J0094-4", "text": "AHU-4 - tweaked prox as per PM", "labels": ["T050"], "group": "J0094", "meta": {"machine": "AHU-4", "kind": "single", "variants": ["tweaked", "prox"], "typo": false}}
+{"id": "J0094-5", "text": "sheave laser aligned", "labels": ["T016"], "group": "J0094", "meta": {"machine": "AHU-4", "kind": "single", "variants": ["laser aligned", "sheave"], "typo": false}}
+{"id": "J0095-1", "text": "bushes noisy on AHU-4", "labels": [], "group": "J0095", "meta": {"machine": "AHU-4", "kind": "observation", "typo": false}}
+{"id": "J0096-1", "text": "torqued the coveer then mended", "labels": ["T069", "T070"], "group": "J0096", "meta": {"machine": "labeller", "kind": "multi", "typo": true}}
+{"id": "J0096-2", "text": "chkd belt line (urgent)", "labels": ["T065"], "group": "J0096", "meta": {"machine": "labeller", "kind": "single", "variants": ["chkd", "belt line"], "typo": false}}
+{"id": "J0096-3", "text": "drive end bearign had a look at, belt line fixed up", "labels": ["T003", "T068"], "group": "J0096", "meta": {"machine": "labeller", "kind": "multi", "typo": true}}
+{"id": "J0097-1", "text": "mech seal inspected (urgent)", "labels": ["T005"], "group": "J0097", "meta": {"machine": "P-101", "kind": "single", "variants": ["inspected", "mech seal"], "typo": false}}
+{"id": "J0097-2", "text": "cleaned nozzles on P-101, tested ok", "labels": ["T044"], "group": "J0097", "meta": {"machine": "P-101", "kind": "single", "variants": ["cleaned", "nozzles"], "typo": false}}
+{"id": "J0098-1", "text": "adj chn, tested ok", "labels": ["T012"], "group": "J0098", "meta": {"machine": "AHU-4", "kind": "single", "variants": ["adj", "chn"], "typo": false}}
+{"id": "J0098-2", "text": "AHU-4: function tested valve", "labels": ["T036"], "group": "J0098", "meta": {"machine": "AHU-4", "kind": "single", "variants": ["function tested", "valve"], "typo": false}}
+{"id": "J0099-1", "text": "P-101 - nipped up cover", "labels": ["T070"], "group": "J0099", "meta": {"machine": "P-101", "kind": "single", "variants": ["nipped up", "cover"], "typo": false}}
+{"id": "J0099-2", "text": "aligned sheave on P-101", "labels": ["T016"], "group": "J0099", "meta": {"machine": "P-101", "kind": "single", "variants": ["aligned", "sheave"], "typo": false}}
+{"id": "J0099-3", "text": "chngd pulse encoder, tested ok", "labels": ["T053"], "group": "J0099", "meta": {"machine": "P-101", "kind": "single", "variants": ["chngd", "pulse encoder"], "typo": false}}
+{"id": "J0100-1", "text": "CV-7: wasehd strainer as per PM", "labels": ["T042"], "group": "J0100", "meta": {"machine": "CV-7", "kind": "single", "variants": ["washed", "strainer"], "typo": true}}
+{"id": "J0100-2", "text": "laser aligned coupler running ok", "labels": ["T018"], "group": "J0100", "meta": {"machine": "CV-7", "kind": "single", "variants": ["laser aligned", "coupler"], "typo": false}}
+{"id": "J0100-3", "text": "greased the bushing - ok now", "labels": ["T072"], "group": "J0100", "meta": {"machine": "CV-7", "kind": "single", "variants": ["greased", "bushing"], "typo": false}}
+{"id": "J0100-4", "text": "checked reducer on CV-7", "labels": ["T026"], "group": "J0100", "meta": {"machine": "CV-7", "kind": "single", "variants": ["checked", "reducer"], "typo": false}}
+{"id": "J0101-1", "text": "coupler needs aligning", "labels": [], "group": "J0101", "meta": {"machine": "filler", "kind": "not_done", "typo": false}}
+{"id": "J0101-2", "text": "travl to site", "labels": [], "group": "J0101", "meta": {"machine": "filler", "kind": "out_of_catalogue", "typo": true}}
+{"id": "J0101-3", "text": "cleaned pump impeller", "labels": ["T032"], "group": "J0101", "meta": {"machine": "filler", "kind": "single", "variants": ["cleaned", "pump impeller"], "typo": false}}
+{"id": "J0102-1", "text": "put in new chn, P-101 - replaced rollers", "labels": ["T011", "T063"], "group": "J0102", "meta": {"machine": "P-101", "kind": "multi", "typo": false}}
+{"id": "J0102-2", "text": "topped off grease running ok", "labels": ["T075"], "group": "J0102", "meta": {"machine": "P-101", "kind": "single", "variants": ["topped off", "grease"], "typo": false}}
+{"id": "J0103-1", "text": "AHU-4 - fitted new valve - ok now", "labels": ["T033"], "group": "J0103", "meta": {"machine": "AHU-4", "kind": "single", "variants": ["fitted new", "valve"], "typo": false}}
+{"id": "J0103-2", "text": "changed it", "labels": ["T014"], "group": "J0103", "meta": {"machine": "AHU-4", "kind": "implicit", "variants": ["changed", "it"], "typo": false}}
+{"id": "J0104-1", "text": "P-101 - calibrated temp probe as per PM", "labels": ["T056"], "group": "J0104", "meta": {"machine": "P-101", "kind": "single", "variants": ["calibrated", "temp probe"], "typo": false}}
+{"id": "J0104-2", "text": "fitted new solenoid, tested ok", "labels": ["T037"], "group": "J0104", "meta": {"machine": "P-101", "kind": "single", "variants": ["fitted new", "solenoid"], "typo": false}}
+{"id": "J0104-3", "text": "lubricated bushing", "labels": ["T072"], "group": "J0104", "meta": {"machine": "P-101", "kind": "single", "variants": ["lubricated", "bushing"], "typo": false}}
+{"id": "J0104-4", "text": "P-101: overhaulled pump (urgent)", "labels": ["T028"], "group": "J0104", "meta": {"machine": "P-101", "kind": "single", "variants": ["overhauled", "pump"], "typo": true}}
+{"id": "J0105-1", "text": "re-tensioned the drive belt - ok now", "labels": ["T008"], "group": "J0105", "meta": {"machine": "press 2", "kind": "single", "variants": ["re-tensioned", "drive belt"], "typo": false}}
+{"id": "J0105-2", "text": "insspected the gbox as per PM", "labels": ["T026"], "group": "J0105", "meta": {"machine": "press 2", "kind": "single", "variants": ["inspected", "gbox"], "typo": true}}
+{"id": "J0105-3", "text": "prss 2 - put in new nozzle - ok now", "labels": ["T043"], "group": "J0105", "meta": {"machine": "press 2", "kind": "single", "variants": ["put in new", "nozzle"], "typo": true}}
+{"id": "J0105-4", "text": "fitted new it on press 2 as per PM", "labels": ["T011"], "group": "J0105", "meta": {"machine": "press 2", "kind": "implicit", "variants": ["fitted new", "it"], "typo": false}}
+{"id": "J0105-5", "text": "chkd pump seal on press 2", "labels": ["T005"], "group": "J0105", "meta": {"machine": "press 2", "kind": "single", "variants": ["chkd", "pump seal"], "typo": false}}
+{"id": "J0106-1", "text": "played with sensor on capper", "labels": ["T050"], "group": "J0106", "meta": {"machine": "capper", "kind": "vague", "typo": false}}
+{"id": "J0106-2", "text": "c/o hyd hose", "labels": ["T039"], "group": "J0106", "meta": {"machine": "capper", "kind": "single", "variants": ["c/o", "hyd hose"], "typo": false}}
+{"id": "J0107-1", "text": "fixed cable on press 2", "labels": ["T060"], "group": "J0107", "meta": {"machine": "press 2", "kind": "single", "variants": ["fixed", "cable"], "typo": false}}
+{"id": "J0107-2", "text": "press 2 - spanned tc (urgent)", "labels": ["T056"], "group": "J0107", "meta": {"machine": "press 2", "kind": "single", "variants": ["spanned", "tc"], "typo": false}}
+{"id": "J0107-3", "text": "re-tensioned pneumatic ram (urgent)", "labels": ["T048"], "group": "J0107", "meta": {"machine": "press 2", "kind": "single", "variants": ["re-tensioned", "pneumatic ram"], "typo": false}}
+{"id": "J0108-1", "text": "did paperwork", "labels": [], "group": "J0108", "meta": {"machine": "filler", "kind": "out_of_catalogue", "typo": false}}
+{"id": "J0108-2", "text": "changed sprocket wheel and chkd the spider", "labels": ["T014", "T019"], "group": "J0108", "meta": {"machine": "filler", "kind": "multi", "typo": false}}
+{"id": "J0108-3", "text": "cyl worn, monitor", "labels": [], "group": "J0108", "meta": {"machine": "filler", "kind": "observation", "typo": false}}
+{"id": "J0108-4", "text": "put in new chain on filler", "labels": ["T011"], "group": "J0108", "meta": {"machine": "filler", "kind": "single", "variants": ["put in new", "chain"], "typo": false}}
+{"id": "J0108-5", "text": "stocktake of stores", "labels": [], "group": "J0108", "meta": {"machine": "filler", "kind": "out_of_catalogue", "typo": false}}
+{"id": "J0109-1", "text": "painted handrails near cappr", "labels": [], "group": "J0109", "meta": {"machine": "capper", "kind": "out_of_catalogue", "typo": true}}
+{"id": "J0109-2", "text": "played with chn on capper", "labels": ["T012"], "group": "J0109", "meta": {"machine": "capper", "kind": "vague", "typo": false}}
+{"id": "J0109-3", "text": "played with conv on capper", "labels": ["T067"], "group": "J0109", "meta": {"machine": "capper", "kind": "vague", "typo": false}}
+{"id": "J0109-4", "text": "chn to be tweaked next shift", "labels": [], "group": "J0109", "meta": {"machine": "capper", "kind": "not_done", "typo": false}}
+{"id": "J0110-1", "text": "changed it on labeller, tested ok", "labels": ["T015"], "group": "J0110", "meta": {"machine": "labeller", "kind": "implicit", "variants": ["changed", "it"], "typo": false}}
+{"id": "J0110-2", "text": "labeller: replaced hydraulic line", "labels": ["T039"], "group": "J0110", "meta": {"machine": "labeller", "kind": "single", "variants": ["replaced", "hydraulic line"], "typo": false}}
+{"id": "J0111-1", "text": "line 3 - chngd it", "labels": ["T055"], "group": "J0111", "meta": {"machine": "line 3", "kind": "implicit", "variants": ["chngd", "it"], "typo": false}}
+{"id": "J0111-2", "text": "went over gearbox on line 3", "labels": ["T026"], "group": "J0111", "meta": {"machine": "line 3", "kind": "vague", "typo": false}}
+{"id": "J0111-3", "text": "dealt with conveyor on line 3", "labels": ["T068"], "group": "J0111", "meta": {"machine": "line 3", "kind": "vague", "typo": false}}
+{"id": "J0112-1", "text": "P-204 - swappd brng running ok", "labels": ["T001"], "group": "J0112", "meta": {"machine": "P-204", "kind": "single", "variants": ["swapped", "brng"], "typo": true}}
+{"id": "J0112-2", "text": "repl gearbox oil - ok now", "labels": ["T073"], "group": "J0112", "meta": {"machine": "P-204", "kind": "single", "variants": ["repl", "gearbox oil"], "typo": false}}
+{"id": "J0113-1", "text": "test ran the sensr as per PM", "labels": ["T052"], "group": "J0113", "meta": {"machine": "filler", "kind": "single", "variants": ["test ran", "sensr"], "typo": false}}
+{"id": "J0113-2", "text": "filler: repaired cylinder", "labels": ["T047"], "group": "J0113", "meta": {"machine": "filler", "kind": "single", "variants": ["repaired", "cylinder"], "typo": false}}
+{"id": "J0113-3", "text": "filler - lubricated chn", "labels": ["T013"], "group": "J0113", "meta": {"machine": "filler", "kind": "single", "variants": ["lubricated", "chn"], "typo": false}}
+{"id": "J0114-1", "text": "put in new spider on P-101 - ok now", "labels": ["T017"], "group": "J0114", "meta": {"machine": "P-101", "kind": "single", "variants": ["put in new", "spider"], "typo": false}}
+{"id": "J0114-2", "text": "torqued it running ok", "labels": ["T070"], "group": "J0114", "meta": {"machine": "P-101", "kind": "implicit", "variants": ["torqued", "it"], "typo": false}}
+{"id": "J0114-3", "text": "attended safety meeting", "labels": [], "group": "J0114", "meta": {"machine": "P-101", "kind": "out_of_catalogue", "typo": false}}
+{"id": "J0114-4", "text": "P-101: patched up wring", "labels": ["T060"], "group": "J0114", "meta": {"machine": "P-101", "kind": "single", "variants": ["patched up", "wiring"], "typo": true}}
+{"id": "J0114-5", "text": "fitted new relay on P-101 as per PM", "labels": ["T057"], "group": "J0114", "meta": {"machine": "P-101", "kind": "single", "variants": ["fitted new", "relay"], "typo": false}}
+{"id": "J0115-1", "text": "labeller - repl sprocket as per PM", "labels": ["T014"], "group": "J0115", "meta": {"machine": "labeller", "kind": "single", "variants": ["repl", "sprocket"], "typo": false}}
+{"id": "J0115-2", "text": "labeller: raligned pully, tested ok", "labels": ["T016"], "group": "J0115", "meta": {"machine": "labeller", "kind": "single", "variants": ["realigned", "pully"], "typo": true}}
+{"id": "J0115-3", "text": "prox switch needs chngeing", "labels": [], "group": "J0115", "meta": {"machine": "labeller", "kind": "not_done", "typo": true}}
+{"id": "J0115-4", "text": "lubed it on labeller, found worn", "labels": ["T072"], "group": "J0115", "meta": {"machine": "labeller", "kind": "implicit", "variants": ["lubed", "it"], "typo": false}}
+{"id": "J0116-1", "text": "conveyor repaired, found worn", "labels": ["T068"], "group": "J0116", "meta": {"machine": "mixer M3", "kind": "single", "variants": ["repaired", "conveyor"], "typo": false}}
+{"id": "J0116-2", "text": "mixer M3 - swapped rollers as per PM", "labels": ["T063"], "group": "J0116", "meta": {"machine": "mixer M3", "kind": "single", "variants": ["swapped", "rollers"], "typo": false}}
+{"id": "J0116-3", "text": "set up conveyor on mixer M3 - ok now", "labels": ["T067"], "group": "J0116", "meta": {"machine": "mixer M3", "kind": "single", "variants": ["set up", "conveyor"], "typo": false}}
+{"id": "J0116-4", "text": "attennded to hydraulic line on mixer M3", "labels": ["T040"], "group": "J0116", "meta": {"machine": "mixer M3", "kind": "vague", "typo": true}}
+{"id": "J0117-1", "text": "swapped the tc", "labels": ["T055"], "group": "J0117", "meta": {"machine": "capper", "kind": "single", "variants": ["swapped", "tc"], "typo": false}}
+{"id": "J0117-2", "text": "capper: washed pump impeller", "labels": ["T032"], "group": "J0117", "meta": {"machine": "capper", "kind": "single", "variants": ["washed", "pump impeller"], "typo": false}}
+{"id": "J0117-3", "text": "adj belt line on capper", "labels": ["T067"], "group": "J0117", "meta": {"machine": "capper", "kind": "single", "variants": ["adj", "belt line"], "typo": true}}
+{"id": "J0117-4", "text": "capper vibration high", "labels": [], "group": "J0117", "meta": {"machine": "capper", "kind": "observation", "typo": false}}
+{"id": "J0118-1", "text": "went over gearbox on P-101", "labels": ["T026"], "group": "J0118", "meta": {"machine": "P-101", "kind": "vague", "typo": false}}
+{"id": "J0118-2", "text": "P-101: lubed bushes + P-101 - greased roller", "labels": ["T064", "T072"], "group": "J0118", "meta": {"machine": "P-101", "kind": "multi", "typo": false}}
+{"id": "J0118-3", "text": "P-101 - adjusted cyl running ok", "labels": ["T048"], "group": "J0118", "meta": {"machine": "P-101", "kind": "single", "variants": ["adjusted", "cyl"], "typo": false}}
+{"id": "J0118-4", "text": "inspected seal on P-101 (urgent)", "labels": ["T005"], "group": "J0118", "meta": {"machine": "P-101", "kind": "single", "variants": ["inspected", "seal"], "typo": false}}
+{"id": "J0119-1", "text": "blew out strainer, tested ok", "labels": ["T042"], "group": "J0119", "meta": {"machine": "labeller", "kind": "single", "variants": ["blew out", "strainer"], "typo": false}}
+{"id": "J0119-2", "text": "re-tensioned belt line on labeller, found worn", "labels": ["T067"], "group": "J0119", "meta": {"machine": "labeller", "kind": "single", "variants": ["re-tensioned", "belt line"], "typo": false}}
+{"id": "J0119-3", "text": "inspected gearbox, found worn", "labels": ["T026"], "group": "J0119", "meta": {"machine": "labeller", "kind": "single", "variants": ["inspected", "gearbox"], "typo": false}}
+{"id": "J0119-4", "text": "labeller - added gear oil", "labels": ["T074"], "group": "J0119", "meta": {"machine": "labeller", "kind": "single", "variants": ["added", "gear oil"], "typo": false}}
+{"id": "J0120-1", "text": "pump impeller needs replaceing", "labels": [], "group": "J0120", "meta": {"machine": "chiller", "kind": "not_done", "typo": false}}
+{"id": "J0120-2", "text": "c/o it running ok", "labels": ["T071"], "group": "J0120", "meta": {"machine": "chiller", "kind": "implicit", "variants": ["c/o", "it"], "typo": false}}
+{"id": "J0120-3", "text": "travel to site", "labels": [], "group": "J0120", "meta": {"machine": "chiller", "kind": "out_of_catalogue", "typo": false}}
+{"id": "J0121-1", "text": "changed the nozzle and blew out", "labels": ["T043", "T044"], "group": "J0121", "meta": {"machine": "filler", "kind": "multi", "typo": false}}
+{"id": "J0121-2", "text": "inspected gland, tested ok", "labels": ["T005"], "group": "J0121", "meta": {"machine": "filler", "kind": "single", "variants": ["inspected", "gland"], "typo": false}}
+{"id": "J0121-3", "text": "filler tripped again", "labels": [], "group": "J0121", "meta": {"machine": "filler", "kind": "observation", "typo": false}}
+{"id": "J0121-4", "text": "put in new pump seal on filler", "labels": ["T004"], "group": "J0121", "meta": {"machine": "filler", "kind": "single", "variants": ["put in new", "pump seal"], "typo": false}}
+{"id": "J0122-1", "text": "went over cplg on line 3", "labels": ["T019"], "group": "J0122", "meta": {"machine": "line 3", "kind": "vague", "typo": false}}
+{"id": "J0123-1", "text": "put in new enc on P-204", "labels": ["T053"], "group": "J0123", "meta": {"machine": "P-204", "kind": "single", "variants": ["put in new", "enc"], "typo": false}}
+{"id": "J0123-2", "text": "fited new sheave on P-204", "labels": ["T015"], "group": "J0123", "meta": {"machine": "P-204", "kind": "single", "variants": ["fitted new", "sheave"], "typo": true}}
+{"id": "J0123-3", "text": "coil requires run up - parts on order", "labels": [], "group": "J0123", "meta": {"machine": "P-204", "kind": "not_done", "typo": false}}
+{"id": "J0124-1", "text": "labeller - test ran relay", "labels": ["T058"], "group": "J0124", "meta": {"machine": "labeller", "kind": "single", "variants": ["test ran", "relay"], "typo": false}}
+{"id": "J0124-2", "text": "replaced sprocket then labeller: degreased spray jet", "labels": ["T014", "T044"], "group": "J0124", "meta": {"machine": "labeller", "kind": "multi", "typo": false}}
+{"id": "J0124-3", "text": "greased bush as per PM", "labels": ["T072"], "group": "J0124", "meta": {"machine": "labeller", "kind": "single", "variants": ["greased", "bush"], "typo": false}}
+{"id": "J0124-4", "text": "labeller: re-calibrated tc, fonud worn", "labels": ["T056"], "group": "J0124", "meta": {"machine": "labeller", "kind": "single", "variants": ["re-calibrated", "tc"], "typo": true}}
+{"id": "J0124-5", "text": "labeller - chngd pump impeller - ok now", "labels": ["T031"], "group": "J0124", "meta": {"machine": "labeller", "kind": "single", "variants": ["chngd", "pump impeller"], "typo": false}}
+{"id": "J0125-1", "text": "repl the temp probe (urgent)", "labels": ["T055"], "group": "J0125", "meta": {"machine": "AHU-4", "kind": "single", "variants": ["repl", "temp probe"], "typo": false}}
+{"id": "J0125-2", "text": "put in new water pump on AHU-4", "labels": ["T027"], "group": "J0125", "meta": {"machine": "AHU-4", "kind": "single", "variants": ["put in new", "water pump"], "typo": false}}
+{"id": "J0126-1", "text": "chngd pump seal on line 2 (urgent)", "labels": ["T004"], "group": "J0126", "meta": {"machine": "line 2", "kind": "single", "variants": ["chngd", "pump seal"], "typo": false}}
+{"id": "J0126-2", "text": "motor chngd (urgent)", "labels": ["T020"], "group": "J0126", "meta": {"machine": "line 2", "kind": "single", "variants": ["chngd", "motor"], "typo": false}}
+{"id": "J0127-1", "text": "inspected coupler", "labels": ["T019"], "group": "J0127", "meta": {"machine": "palletiser", "kind": "single", "variants": ["inspected", "coupler"], "typo": false}}
+{"id": "J0128-1", "text": "press 2: chkd coupler (urgent)", "labels": ["T019"], "group": "J0128", "meta": {"machine": "press 2", "kind": "single", "variants": ["chkd", "coupler"], "typo": false}}
+{"id": "J0128-2", "text": "stocktake of stores", "labels": [], "group": "J0128", "meta": {"machine": "press 2", "kind": "out_of_catalogue", "typo": false}}
+{"id": "J0128-3", "text": "presss 2 - lubricated it running ok", "labels": ["T064"], "group": "J0128", "meta": {"machine": "press 2", "kind": "implicit", "variants": ["lubricated", "it"], "typo": true}}
+{"id": "J0128-4", "text": "replcaed vlv on press 2 and ran up", "labels": ["T033", "T036"], "group": "J0128", "meta": {"machine": "press 2", "kind": "multi", "typo": true}}
+{"id": "J0128-5", "text": "press 2 - c/o nozzles, tested ok", "labels": ["T043"], "group": "J0128", "meta": {"machine": "press 2", "kind": "single", "variants": ["c/o", "nozzles"], "typo": false}}
+{"id": "J0129-1", "text": "replaced beacon - ok now", "labels": ["T062"], "group": "J0129", "meta": {"machine": "mixer M3", "kind": "single", "variants": ["replaced", "beacon"], "typo": false}}
+{"id": "J0129-2", "text": "had a look at conv (urgent)", "labels": ["T065"], "group": "J0129", "meta": {"machine": "mixer M3", "kind": "single", "variants": ["had a look at", "conv"], "typo": false}}
+{"id": "J0129-3", "text": "put in new gskt", "labels": ["T006"], "group": "J0129", "meta": {"machine": "mixer M3", "kind": "single", "variants": ["put in new", "gskt"], "typo": false}}
+{"id": "J0130-1", "text": "chngd hose", "labels": ["T039"], "group": "J0130", "meta": {"machine": "line 2", "kind": "single", "variants": ["chngd", "hose"], "typo": false}}
+{"id": "J0130-2", "text": "function tested solenoid on line 2", "labels": ["T038"], "group": "J0130", "meta": {"machine": "line 2", "kind": "single", "variants": ["function tested", "solenoid"], "typo": false}}
+{"id": "J0130-3", "text": "hose cngd", "labels": ["T039"], "group": "J0130", "meta": {"machine": "line 2", "kind": "single", "variants": ["chngd", "hose"], "typo": true}}
+{"id": "J0131-1", "text": "tested it on palletiser", "labels": ["T030"], "group": "J0131", "meta": {"machine": "palletiser", "kind": "implicit", "variants": ["tested", "it"], "typo": false}}
+{"id": "J0131-2", "text": "palletiser - put in new rollers", "labels": ["T063"], "group": "J0131", "meta": {"machine": "palletiser", "kind": "single", "variants": ["put in new", "rollers"], "typo": false}}
+{"id": "J0132-1", "text": "tensioned chain running ok", "labels": ["T012"], "group": "J0132", "meta": {"machine": "line 3", "kind": "single", "variants": ["tensioned", "chain"], "typo": false}}
+{"id": "J0132-2", "text": "drive motor to be inspected next shift", "labels": [], "group": "J0132", "meta": {"machine": "line 3", "kind": "not_done", "typo": false}}
+{"id": "J0132-3", "text": "renewed filters on line 3", "labels": ["T041"], "group": "J0132", "meta": {"machine": "line 3", "kind": "single", "variants": ["renewed", "filters"], "typo": false}}
+{"id": "J0132-4", "text": "aligned cplg on line 3, checkeed", "labels": ["T018", "T019"], "group": "J0132", "meta": {"machine": "line 3", "kind": "multi", "typo": true}}
+{"id": "J0133-1", "text": "P-101 - looked over belt line", "labels": ["T065"], "group": "J0133", "meta": {"machine": "P-101", "kind": "single", "variants": ["looked over", "belt line"], "typo": false}}
+{"id": "J0133-2", "text": "ordered spares for P-101", "labels": [], "group": "J0133", "meta": {"machine": "P-101", "kind": "out_of_catalogue", "typo": false}}
+{"id": "J0133-3", "text": "did paperwork", "labels": [], "group": "J0133", "meta": {"machine": "P-101", "kind": "out_of_catalogue", "typo": false}}
+{"id": "J0134-1", "text": "inspected the belts - ok now", "labels": ["T009"], "group": "J0134", "meta": {"machine": "boiler feed", "kind": "single", "variants": ["inspected", "belts"], "typo": false}}
+{"id": "J0134-2", "text": "boiler feed - cleaned out impelller", "labels": ["T032"], "group": "J0134", "meta": {"machine": "boiler feed", "kind": "single", "variants": ["cleaned out", "impelller"], "typo": false}}
+{"id": "J0135-1", "text": "housekeeping in plant room", "labels": [], "group": "J0135", "meta": {"machine": "press 2", "kind": "out_of_catalogue", "typo": false}}
+{"id": "J0135-2", "text": "fixed up it on press 2, found worn", "labels": ["T047"], "group": "J0135", "meta": {"machine": "press 2", "kind": "implicit", "variants": ["fixed up", "it"], "typo": false}}
+{"id": "J0136-1", "text": "P-204 - put in new cylinder, fond worn", "labels": ["T046"], "group": "J0136", "meta": {"machine": "P-204", "kind": "single", "variants": ["put in new", "cylinder"], "typo": true}}
+{"id": "J0136-2", "text": "dealt with power lead on P-204", "labels": ["T060"], "group": "J0136", "meta": {"machine": "P-204", "kind": "vague", "typo": false}}
+{"id": "J0136-3", "text": "test ran the prox swwitch", "labels": ["T052"], "group": "J0136", "meta": {"machine": "P-204", "kind": "single", "variants": ["test ran", "prox switch"], "typo": true}}
+{"id": "J0137-1", "text": "attended safety meeting", "labels": [], "group": "J0137", "meta": {"machine": "palletiser", "kind": "out_of_catalogue", "typo": false}}
+{"id": "J0137-2", "text": "c/o the bushing running ok", "labels": ["T071"], "group": "J0137", "meta": {"machine": "palletiser", "kind": "single", "variants": ["c/o", "bushing"], "typo": false}}
+{"id": "J0137-3", "text": "palletiser - checked gland, tested ok", "labels": ["T005"], "group": "J0137", "meta": {"machine": "palletiser", "kind": "single", "variants": ["checked", "gland"], "typo": false}}
+{"id": "J0138-1", "text": "inspected the gbox (urgent)", "labels": ["T026"], "group": "J0138", "meta": {"machine": "line 3", "kind": "single", "variants": ["inspected", "gbox"], "typo": false}}
+{"id": "J0139-1", "text": "filler - aligned it", "labels": ["T018"], "group": "J0139", "meta": {"machine": "filler", "kind": "implicit", "variants": ["aligned", "it"], "typo": false}}
+{"id": "J0139-2", "text": "attended safety meeting", "labels": [], "group": "J0139", "meta": {"machine": "filler", "kind": "out_of_catalogue", "typo": false}}
+{"id": "J0139-3", "text": "filler: repaired cable as per PM", "labels": ["T060"], "group": "J0139", "meta": {"machine": "filler", "kind": "single", "variants": ["repaired", "cable"], "typo": false}}
+{"id": "J0140-1", "text": "hydraulic line repl then P-204: ran up vlv", "labels": ["T036", "T039"], "group": "J0140", "meta": {"machine": "P-204", "kind": "multi", "typo": false}}
+{"id": "J0140-2", "text": "repl mech seal on P-204 running ok", "labels": ["T004"], "group": "J0140", "meta": {"machine": "P-204", "kind": "single", "variants": ["repl", "mech seal"], "typo": false}}
+{"id": "J0140-3", "text": "P-204 - torqued cover, tesed ok", "labels": ["T070"], "group": "J0140", "meta": {"machine": "P-204", "kind": "single", "variants": ["torqued", "cover"], "typo": true}}
+{"id": "J0140-4", "text": "laser aligned sheave on P-204 running ok", "labels": ["T016"], "group": "J0140", "meta": {"machine": "P-204", "kind": "single", "variants": ["laser aligned", "sheave"], "typo": false}}
+{"id": "J0141-1", "text": "filler - replaced brg", "labels": ["T001"], "group": "J0141", "meta": {"machine": "filler", "kind": "single", "variants": ["replaced", "brg"], "typo": false}}
+{"id": "J0141-2", "text": "brg grease added running ok", "labels": ["T075"], "group": "J0141", "meta": {"machine": "filler", "kind": "single", "variants": ["added", "brg grease"], "typo": false}}
+{"id": "J0141-3", "text": "filler - blew out belt line and replaced roller", "labels": ["T063", "T066"], "group": "J0141", "meta": {"machine": "filler", "kind": "multi", "typo": false}}
+{"id": "J0142-1", "text": "CV-12: replaced gasket, replaced sol coil", "labels": ["T006", "T037"], "group": "J0142", "meta": {"machine": "CV-12", "kind": "multi", "typo": false}}
+{"id": "J0142-2", "text": "fitted new hyd hose on CV-12 + put in new glland on CV-12", "labels": ["T004", "T039"], "group": "J0142", "meta": {"machine": "CV-12", "kind": "multi", "typo": true}}
+{"id": "J0143-1", "text": "thermocouple replaced runnnig ok", "labels": ["T055"], "group": "J0143", "meta": {"machine": "boiler feed", "kind": "single", "variants": ["replaced", "thermocouple"], "typo": true}}
+{"id": "J0143-2", "text": "boiler feed: laser aligned pully + boiler feed: fixed hose", "labels": ["T016", "T040"], "group": "J0143", "meta": {"machine": "boiler feed", "kind": "multi", "typo": false}}
+{"id": "J0143-3", "text": "swapped it on boiler feed as per PM", "labels": ["T011"], "group": "J0143", "meta": {"machine": "boiler feed", "kind": "implicit", "variants": ["swapped", "it"], "typo": false}}
+{"id": "J0143-4", "text": "fitted new lamp", "labels": ["T062"], "group": "J0143", "meta": {"machine": "boiler feed", "kind": "single", "variants": ["fitted new", "lamp"], "typo": false}}
+{"id": "J0143-5", "text": "boiler feed - tensioned cyl", "labels": ["T048"], "group": "J0143", "meta": {"machine": "boiler feed", "kind": "single", "variants": ["tensioned", "cyl"], "typo": false}}
+{"id": "J0144-1", "text": "sorted conv on boiler feed", "labels": ["T068"], "group": "J0144", "meta": {"machine": "boiler feed", "kind": "vague", "typo": false}}
+{"id": "J0144-2", "text": "put in new coupler on boiler feed (urgent)", "labels": ["T017"], "group": "J0144", "meta": {"machine": "boiler feed", "kind": "single", "variants": ["put in new", "coupler"], "typo": false}}
+{"id": "J0145-1", "text": "filler vibration high", "labels": [], "group": "J0145", "meta": {"machine": "filler", "kind": "observation", "typo": false}}
+{"id": "J0145-2", "text": "pump tested, reconditioned", "labels": ["T028", "T030"], "group": "J0145", "meta": {"machine": "filler", "kind": "multi", "typo": false}}
+{"id": "J0145-3", "text": "put in new pulse encoder as per PM", "labels": ["T053"], "group": "J0145", "meta": {"machine": "filler", "kind": "single", "variants": ["put in new", "pulse encoder"], "typo": false}}
+{"id": "J0146-1", "text": "topped off it, tested ok", "labels": ["T075"], "group": "J0146", "meta": {"machine": "capper", "kind": "implicit", "variants": ["topped off", "it"], "typo": false}}
+{"id": "J0146-2", "text": "adj it as per PM", "labels": ["T012"], "group": "J0146", "meta": {"machine": "capper", "kind": "implicit", "variants": ["adj", "it"], "typo": false}}
+{"id": "J0147-1", "text": "re-calibrated temp probe on CV-7 (urgent)", "labels": ["T056"], "group": "J0147", "meta": {"machine": "CV-7", "kind": "single", "variants": ["re-calibrated", "temp probe"], "typo": false}}
+{"id": "J0147-2", "text": "fitted new pulse encoder (urgent)", "labels": ["T053"], "group": "J0147", "meta": {"machine": "CV-7", "kind": "single", "variants": ["fitted new", "pulse encoder"], "typo": false}}
+{"id": "J0147-3", "text": "CV-7 - fitted new hose", "labels": ["T039"], "group": "J0147", "meta": {"machine": "CV-7", "kind": "single", "variants": ["fitted new", "hose"], "typo": false}}
+{"id": "J0147-4", "text": "replaced the brg then greased", "labels": ["T001", "T002"], "group": "J0147", "meta": {"machine": "CV-7", "kind": "multi", "typo": false}}
+{"id": "J0147-5", "text": "enc worn, mointor", "labels": [], "group": "J0147", "meta": {"machine": "CV-7", "kind": "observation", "typo": true}}
+{"id": "J0148-1", "text": "belt line patched up - ok now", "labels": ["T068"], "group": "J0148", "meta": {"machine": "AHU-4", "kind": "single", "variants": ["patched up", "belt line"], "typo": false}}
+{"id": "J0149-1", "text": "changed the bushing + sprocket wheel changed", "labels": ["T014", "T071"], "group": "J0149", "meta": {"machine": "line 2", "kind": "multi", "typo": false}}
+{"id": "J0149-2", "text": "topped up brg grease, fund worn", "labels": ["T075"], "group": "J0149", "meta": {"machine": "line 2", "kind": "single", "variants": ["topped up", "brg grease"], "typo": true}}
+{"id": "J0149-3", "text": "brg to be lubed next shift", "labels": [], "group": "J0149", "meta": {"machine": "line 2", "kind": "not_done", "typo": false}}
+{"id": "J0149-4", "text": "line 2 - fixed cylinder (urgent)", "labels": ["T047"], "group": "J0149", "meta": {"machine": "line 2", "kind": "single", "variants": ["fixed", "cylinder"], "typo": false}}
+{"id": "J0150-1", "text": "belt making noise", "labels": [], "group": "J0150", "meta": {"machine": "line 3", "kind": "observation", "typo": false}}
+{"id": "J0150-2", "text": "tensioned the chain + chngd coupler", "labels": ["T012", "T017"], "group": "J0150", "meta": {"machine": "line 3", "kind": "multi", "typo": false}}
+{"id": "J0151-1", "text": "belt line fixed up and claned out", "labels": ["T066", "T068"], "group": "J0151", "meta": {"machine": "AHU-4", "kind": "multi", "typo": true}}
+{"id": "J0151-2", "text": "blew out belt line on AHU-4 running ok", "labels": ["T066"], "group": "J0151", "meta": {"machine": "AHU-4", "kind": "single", "variants": ["blew out", "belt line"], "typo": false}}
+{"id": "J0151-3", "text": "swapped impelller as per PM", "labels": ["T031"], "group": "J0151", "meta": {"machine": "AHU-4", "kind": "single", "variants": ["swapped", "impelller"], "typo": false}}
+{"id": "J0151-4", "text": "AHU-4 - swapepd tc running ok", "labels": ["T055"], "group": "J0151", "meta": {"machine": "AHU-4", "kind": "single", "variants": ["swapped", "tc"], "typo": true}}
+{"id": "J0151-5", "text": "AHU-4 - calibrated it", "labels": ["T035"], "group": "J0151", "meta": {"machine": "AHU-4", "kind": "implicit", "variants": ["calibrated", "it"], "typo": false}}
+{"id": "J0152-1", "text": "topped off gearbox oil", "labels": ["T074"], "group": "J0152", "meta": {"machine": "press 2", "kind": "single", "variants": ["topped off", "gearbox oil"], "typo": false}}
+{"id": "J0152-2", "text": "prses 2 - replaced pulse encoder", "labels": ["T053"], "group": "J0152", "meta": {"machine": "press 2", "kind": "single", "variants": ["replaced", "pulse encoder"], "typo": true}}
+{"id": "J0152-3", "text": "press 2 - topped up grease running ok", "labels": ["T075"], "group": "J0152", "meta": {"machine": "press 2", "kind": "single", "variants": ["topped up", "grease"], "typo": false}}
+{"id": "J0152-4", "text": "went over wiring on press 2", "labels": ["T061"], "group": "J0152", "meta": {"machine": "press 2", "kind": "vague", "typo": false}}
+{"id": "J0152-5", "text": "lamp to be chngd next shift", "labels": [], "group": "J0152", "meta": {"machine": "press 2", "kind": "not_done", "typo": false}}
+{"id": "J0153-1", "text": "labeller: chngd solenoid as per PM", "labels": ["T037"], "group": "J0153", "meta": {"machine": "labeller", "kind": "single", "variants": ["chngd", "solenoid"], "typo": false}}
+{"id": "J0153-2", "text": "labeller - zeroed tc running ok", "labels": ["T056"], "group": "J0153", "meta": {"machine": "labeller", "kind": "single", "variants": ["zeroed", "tc"], "typo": false}}
+{"id": "J0154-1", "text": "line 2 - mended cable, found worn", "labels": ["T060"], "group": "J0154", "meta": {"machine": "line 2", "kind": "single", "variants": ["mended", "cable"], "typo": false}}
+{"id": "J0154-2", "text": "line 2: chkd gland + changed cog", "labels": ["T005", "T014"], "group": "J0154", "meta": {"machine": "line 2", "kind": "multi", "typo": false}}
+{"id": "J0155-1", "text": "line 2 - repl flange joint", "labels": ["T006"], "group": "J0155", "meta": {"machine": "line 2", "kind": "single", "variants": ["repl", "flange joint"], "typo": false}}
+{"id": "J0155-2", "text": "realigned it - ok now", "labels": ["T018"], "group": "J0155", "meta": {"machine": "line 2", "kind": "implicit", "variants": ["realigned", "it"], "typo": false}}
+{"id": "J0155-3", "text": "stripped and rebuilt pmp on line 2 running ok", "labels": ["T028"], "group": "J0155", "meta": {"machine": "line 2", "kind": "single", "variants": ["stripped and rebuilt", "pmp"], "typo": false}}
+{"id": "J0156-1", "text": "swapped the filters, tested ok", "labels": ["T041"], "group": "J0156", "meta": {"machine": "line 2", "kind": "single", "variants": ["swapped", "filters"], "typo": false}}
+{"id": "J0156-2", "text": "drive motor function tested, stripped and rebuilt", "labels": ["T021", "T023"], "group": "J0156", "meta": {"machine": "line 2", "kind": "multi", "typo": false}}
+{"id": "J0156-3", "text": "topped off brg grease", "labels": ["T075"], "group": "J0156", "meta": {"machine": "line 2", "kind": "single", "variants": ["topped off", "brg grease"], "typo": false}}
+{"id": "J0156-4", "text": "line 2: replaced prox - ok now", "labels": ["T049"], "group": "J0156", "meta": {"machine": "line 2", "kind": "single", "variants": ["replaced", "prox"], "typo": false}}
+{"id": "J0157-1", "text": "capper - had a look at redducer", "labels": ["T026"], "group": "J0157", "meta": {"machine": "capper", "kind": "single", "variants": ["had a look at", "reducer"], "typo": true}}
+{"id": "J0158-1", "text": "set up the nozzle", "labels": ["T045"], "group": "J0158", "meta": {"machine": "CV-12", "kind": "single", "variants": ["set up", "nozzle"], "typo": false}}
+{"id": "J0158-2", "text": "relay worn, monitor", "labels": [], "group": "J0158", "meta": {"machine": "CV-12", "kind": "observation", "typo": false}}
+{"id": "J0158-3", "text": "CV-12 - renewed coupling, testted ok", "labels": ["T017"], "group": "J0158", "meta": {"machine": "CV-12", "kind": "single", "variants": ["renewed", "coupling"], "typo": true}}
+{"id": "J0159-1", "text": "chiller: repl belts - ok now", "labels": ["T007"], "group": "J0159", "meta": {"machine": "chiller", "kind": "single", "variants": ["repl", "belts"], "typo": false}}
+{"id": "J0159-2", "text": "cnhgd filters - ok now", "labels": ["T041"], "group": "J0159", "meta": {"machine": "chiller", "kind": "single", "variants": ["chngd", "filters"], "typo": true}}
+{"id": "J0159-3", "text": "chngd hyd hose, tested ok", "labels": ["T039"], "group": "J0159", "meta": {"machine": "chiller", "kind": "single", "variants": ["chngd", "hyd hose"], "typo": false}}
+{"id": "J0159-4", "text": "chiller - ran up water pump, testde ok", "labels": ["T030"], "group": "J0159", "meta": {"machine": "chiller", "kind": "single", "variants": ["ran up", "water pump"], "typo": true}}
+{"id": "J0160-1", "text": "sorted guard on line 3", "labels": ["T069"], "group": "J0160", "meta": {"machine": "line 3", "kind": "vague", "typo": false}}
+{"id": "J0161-1", "text": "P-101: chngd gasket then P-101 - reconditioned box", "labels": ["T006", "T025"], "group": "J0161", "meta": {"machine": "P-101", "kind": "multi", "typo": false}}
+{"id": "J0161-2", "text": "put in new gasket", "labels": ["T006"], "group": "J0161", "meta": {"machine": "P-101", "kind": "single", "variants": ["put in new", "gasket"], "typo": false}}
+{"id": "J0162-1", "text": "control valve ran up", "labels": ["T036"], "group": "J0162", "meta": {"machine": "mixer M3", "kind": "single", "variants": ["ran up", "control valve"], "typo": false}}
+{"id": "J0162-2", "text": "calibrate cv tomorrow", "labels": [], "group": "J0162", "meta": {"machine": "mixer M3", "kind": "not_done", "typo": false}}
+{"id": "J0162-3", "text": "drive chain tweaked, tested ok", "labels": ["T012"], "group": "J0162", "meta": {"machine": "mixer M3", "kind": "single", "variants": ["tweaked", "drive chain"], "typo": false}}
+{"id": "J0162-4", "text": "mixer M3 - lined up belt, tested ok", "labels": ["T010"], "group": "J0162", "meta": {"machine": "mixer M3", "kind": "single", "variants": ["lined up", "belt"], "typo": false}}
+{"id": "J0162-5", "text": "mixer M3 vibration high", "labels": [], "group": "J0162", "meta": {"machine": "mixer M3", "kind": "observation", "typo": false}}
+{"id": "J0163-1", "text": "hose repl, found worn", "labels": ["T039"], "group": "J0163", "meta": {"machine": "AHU-4", "kind": "single", "variants": ["repl", "hose"], "typo": false}}
+{"id": "J0163-2", "text": "pump pached up, tested ok", "labels": ["T029"], "group": "J0163", "meta": {"machine": "AHU-4", "kind": "single", "variants": ["patched up", "pump"], "typo": true}}
+{"id": "J0163-3", "text": "cable c/o", "labels": ["T059"], "group": "J0163", "meta": {"machine": "AHU-4", "kind": "single", "variants": ["c/o", "cable"], "typo": false}}
+{"id": "J0163-4", "text": "inspectted the gearbox", "labels": ["T026"], "group": "J0163", "meta": {"machine": "AHU-4", "kind": "single", "variants": ["inspected", "gearbox"], "typo": true}}
+{"id": "J0163-5", "text": "played with vee belt on AHU-4", "labels": ["T008"], "group": "J0163", "meta": {"machine": "AHU-4", "kind": "vague", "typo": false}}
+{"id": "J0164-1", "text": "need to inspect bering on P-101", "labels": [], "group": "J0164", "meta": {"machine": "P-101", "kind": "not_done", "typo": true}}
+{"id": "J0164-2", "text": "cal'd prox switch then changed idler", "labels": ["T051", "T063"], "group": "J0164", "meta": {"machine": "P-101", "kind": "multi", "typo": false}}
+{"id": "J0164-3", "text": "v belts laser aligned as per PM", "labels": ["T010"], "group": "J0164", "meta": {"machine": "P-101", "kind": "single", "variants": ["laser aligned", "v belts"], "typo": false}}
+{"id": "J0165-1", "text": "palletiser: laser aliged vee belt", "labels": ["T010"], "group": "J0165", "meta": {"machine": "palletiser", "kind": "single", "variants": ["laser aligned", "vee belt"], "typo": true}}
+{"id": "J0165-2", "text": "palletiser - changed sprocket as per PM", "labels": ["T014"], "group": "J0165", "meta": {"machine": "palletiser", "kind": "single", "variants": ["changed", "sprocket"], "typo": false}}
+{"id": "J0165-3", "text": "sorted mesh guard on palletiser", "labels": ["T069"], "group": "J0165", "meta": {"machine": "palletiser", "kind": "vague", "typo": false}}
+{"id": "J0165-4", "text": "chngd pump seal on palletiser", "labels": ["T004"], "group": "J0165", "meta": {"machine": "palletiser", "kind": "single", "variants": ["chngd", "pump seal"], "typo": false}}
+{"id": "J0166-1", "text": "oiled roller, found worn", "labels": ["T064"], "group": "J0166", "meta": {"machine": "P-101", "kind": "single", "variants": ["oiled", "roller"], "typo": false}}
+{"id": "J0166-2", "text": "P-101: meded cylinder", "labels": ["T047"], "group": "J0166", "meta": {"machine": "P-101", "kind": "single", "variants": ["mended", "cylinder"], "typo": true}}
+{"id": "J0166-3", "text": "P-101 - linde up it", "labels": ["T018"], "group": "J0166", "meta": {"machine": "P-101", "kind": "implicit", "variants": ["lined up", "it"], "typo": true}}
+{"id": "J0167-1", "text": "washed the conveyor, found worn", "labels": ["T066"], "group": "J0167", "meta": {"machine": "chiller", "kind": "single", "variants": ["washed", "conveyor"], "typo": false}}
+{"id": "J0167-2", "text": "stocktake of stores", "labels": [], "group": "J0167", "meta": {"machine": "chiller", "kind": "out_of_catalogue", "typo": false}}
+{"id": "J0167-3", "text": "chiller: replaced prox + chiller - fittted new beacon", "labels": ["T049", "T062"], "group": "J0167", "meta": {"machine": "chiller", "kind": "multi", "typo": true}}
+{"id": "J0167-4", "text": "greased rollers and chiller - topped off grease", "labels": ["T064", "T075"], "group": "J0167", "meta": {"machine": "chiller", "kind": "multi", "typo": false}}
+{"id": "J0167-5", "text": "mended mesh guard", "labels": ["T069"], "group": "J0167", "meta": {"machine": "chiller", "kind": "single", "variants": ["mended", "mesh guard"], "typo": false}}
+{"id": "J0168-1", "text": "line 2 - repaired mesh guard running ok", "labels": ["T069"], "group": "J0168", "meta": {"machine": "line 2", "kind": "single", "variants": ["repaired", "mesh guard"], "typo": false}}
+{"id": "J0168-2", "text": "calibrate thermocouple tomorrow", "labels": [], "group": "J0168", "meta": {"machine": "line 2", "kind": "not_done", "typo": false}}
+{"id": "J0169-1", "text": "replaced bush on boiler feed", "labels": ["T071"], "group": "J0169", "meta": {"machine": "boiler feed", "kind": "single", "variants": ["replaced", "bush"], "typo": false}}
+{"id": "J0169-2", "text": "repair power lead tomorrow", "labels": [], "group": "J0169", "meta": {"machine": "boiler feed", "kind": "not_done", "typo": false}}
+{"id": "J0169-3", "text": "tweaked the conveyor", "labels": ["T067"], "group": "J0169", "meta": {"machine": "boiler feed", "kind": "single", "variants": ["tweaked", "conveyor"], "typo": false}}
+{"id": "J0169-4", "text": "boiler feed - fitteed new thermocouple (urgent)", "labels": ["T055"], "group": "J0169", "meta": {"machine": "boiler feed", "kind": "single", "variants": ["fitted new", "thermocouple"], "typo": true}}
+{"id": "J0169-5", "text": "coupler looked over + pulse encoder c/o", "labels": ["T019", "T053"], "group": "J0169", "meta": {"machine": "boiler feed", "kind": "multi", "typo": false}}
+{"id": "J0170-1", "text": "palletiser: renewed strainer", "labels": ["T041"], "group": "J0170", "meta": {"machine": "palletiser", "kind": "single", "variants": ["renewed", "strainer"], "typo": false}}
+{"id": "J0170-2", "text": "fitted new pully on palletiser (urgent)", "labels": ["T015"], "group": "J0170", "meta": {"machine": "palletiser", "kind": "single", "variants": ["fitted new", "pully"], "typo": false}}
+{"id": "J0170-3", "text": "palletiser - mended cable", "labels": ["T060"], "group": "J0170", "meta": {"machine": "palletiser", "kind": "single", "variants": ["mended", "cable"], "typo": false}}
+{"id": "J0170-4", "text": "guard fixed running ok", "labels": ["T069"], "group": "J0170", "meta": {"machine": "palletiser", "kind": "single", "variants": ["fixed", "guard"], "typo": false}}
+{"id": "J0170-5", "text": "c/o the enc, caalibrated", "labels": ["T053", "T054"], "group": "J0170", "meta": {"machine": "palletiser", "kind": "multi", "typo": true}}
+{"id": "J0171-1", "text": "solenoid renewed, found worn", "labels": ["T037"], "group": "J0171", "meta": {"machine": "palletiser", "kind": "single", "variants": ["renewed", "solenoid"], "typo": false}}
+{"id": "J0171-2", "text": "renweed the gskt", "labels": ["T006"], "group": "J0171", "meta": {"machine": "palletiser", "kind": "single", "variants": ["renewed", "gskt"], "typo": true}}
+{"id": "J0171-3", "text": "line up vee belt tomorrow", "labels": [], "group": "J0171", "meta": {"machine": "palletiser", "kind": "not_done", "typo": false}}
+{"id": "J0171-4", "text": "mended wiring as per PM", "labels": ["T060"], "group": "J0171", "meta": {"machine": "palletiser", "kind": "single", "variants": ["mended", "wiring"], "typo": false}}
+{"id": "J0172-1", "text": "fitted new sprocket running ok", "labels": ["T014"], "group": "J0172", "meta": {"machine": "mixer M3", "kind": "single", "variants": ["fitted new", "sprocket"], "typo": false}}
+{"id": "J0172-2", "text": "changed hose on mixer M3", "labels": ["T039"], "group": "J0172", "meta": {"machine": "mixer M3", "kind": "single", "variants": ["changed", "hose"], "typo": false}}
+{"id": "J0172-3", "text": "mixer M3: replaced prox switch", "labels": ["T049"], "group": "J0172", "meta": {"machine": "mixer M3", "kind": "single", "variants": ["replaced", "prox switch"], "typo": false}}
+{"id": "J0172-4", "text": "mixer M3 - topped off brg grease, tested ok", "labels": ["T075"], "group": "J0172", "meta": {"machine": "mixer M3", "kind": "single", "variants": ["topped off", "brg grease"], "typo": false}}
+{"id": "J0172-5", "text": "belt line leaking", "labels": [], "group": "J0172", "meta": {"machine": "mixer M3", "kind": "observation", "typo": false}}
+{"id": "J0173-1", "text": "cal'd pulse encoder running ok", "labels": ["T054"], "group": "J0173", "meta": {"machine": "mixer M3", "kind": "single", "variants": ["cal'd", "pulse encoder"], "typo": false}}
+{"id": "J0173-2", "text": "mixer M3: adjusted spray jet running ok", "labels": ["T045"], "group": "J0173", "meta": {"machine": "mixer M3", "kind": "single", "variants": ["adjusted", "spray jet"], "typo": false}}
+{"id": "J0174-1", "text": "lubricated bush + changed", "labels": ["T071", "T072"], "group": "J0174", "meta": {"machine": "boiler feed", "kind": "multi", "typo": false}}
+{"id": "J0174-2", "text": "boiler feed: lubricated ilder", "labels": ["T064"], "group": "J0174", "meta": {"machine": "boiler feed", "kind": "single", "variants": ["lubricated", "idler"], "typo": true}}
+{"id": "J0174-3", "text": "fitted new motor", "labels": ["T020"], "group": "J0174", "meta": {"machine": "boiler feed", "kind": "single", "variants": ["fitted new", "motor"], "typo": false}}
+{"id": "J0175-1", "text": "capper: lined up spider then strainer replaced", "labels": ["T018", "T041"], "group": "J0175", "meta": {"machine": "capper", "kind": "multi", "typo": false}}
+{"id": "J0175-2", "text": "swapped pump, tested ok", "labels": ["T027"], "group": "J0175", "meta": {"machine": "capper", "kind": "single", "variants": ["swapped", "pump"], "typo": false}}
+{"id": "J0175-3", "text": "capper: set up nozzle as per PM", "labels": ["T045"], "group": "J0175", "meta": {"machine": "capper", "kind": "single", "variants": ["set up", "nozzle"], "typo": false}}
+{"id": "J0176-1", "text": "labeller - tested prox as per PM", "labels": ["T052"], "group": "J0176", "meta": {"machine": "labeller", "kind": "single", "variants": ["tested", "prox"], "typo": false}}
+{"id": "J0176-2", "text": "topped off grease on labeller and labeller - repaired pmp", "labels": ["T029", "T075"], "group": "J0176", "meta": {"machine": "labeller", "kind": "multi", "typo": false}}
+{"id": "J0177-1", "text": "replaced the flange joint (urgent)", "labels": ["T006"], "group": "J0177", "meta": {"machine": "CV-12", "kind": "single", "variants": ["replaced", "flange joint"], "typo": false}}
+{"id": "J0177-2", "text": "palyed with chn on CV-12", "labels": ["T012"], "group": "J0177", "meta": {"machine": "CV-12", "kind": "vague", "typo": true}}
+{"id": "J0178-1", "text": "CV-7 - put in new clyinder running ok", "labels": ["T046"], "group": "J0178", "meta": {"machine": "CV-7", "kind": "single", "variants": ["put in new", "cylinder"], "typo": true}}
+{"id": "J0178-2", "text": "CV-7: replaced flnge joint as per PM", "labels": ["T006"], "group": "J0178", "meta": {"machine": "CV-7", "kind": "single", "variants": ["replaced", "flange joint"], "typo": true}}
+{"id": "J0178-3", "text": "CV-7 - calibrated prox switch running ok", "labels": ["T051"], "group": "J0178", "meta": {"machine": "CV-7", "kind": "single", "variants": ["calibrated", "prox switch"], "typo": false}}
+{"id": "J0179-1", "text": "labeller: degreased belt line - ok now", "labels": ["T066"], "group": "J0179", "meta": {"machine": "labeller", "kind": "single", "variants": ["degreased", "belt line"], "typo": false}}
+{"id": "J0179-2", "text": "change sensr tomorrow", "labels": [], "group": "J0179", "meta": {"machine": "labeller", "kind": "not_done", "typo": false}}
+{"id": "J0179-3", "text": "coupler had a look at", "labels": ["T019"], "group": "J0179", "meta": {"machine": "labeller", "kind": "single", "variants": ["had a look at", "coupler"], "typo": false}}
+{"id": "J0179-4", "text": "chain c/o", "labels": ["T011"], "group": "J0179", "meta": {"machine": "labeller", "kind": "single", "variants": ["c/o", "chain"], "typo": false}}
+{"id": "J0179-5", "text": "conv tweaked and labeller - inspected power lead", "labels": ["T061", "T067"], "group": "J0179", "meta": {"machine": "labeller", "kind": "multi", "typo": false}}
+{"id": "J0180-1", "text": "line 3 - adjusted v belts", "labels": ["T008"], "group": "J0180", "meta": {"machine": "line 3", "kind": "single", "variants": ["adjusted", "v belts"], "typo": false}}
+{"id": "J0180-2", "text": "line 3 - replaced gasket - ok now", "labels": ["T006"], "group": "J0180", "meta": {"machine": "line 3", "kind": "single", "variants": ["replaced", "gasket"], "typo": false}}
+{"id": "J0180-3", "text": "line 3: replaced cog + line 3 - put in new bushes", "labels": ["T014", "T071"], "group": "J0180", "meta": {"machine": "line 3", "kind": "multi", "typo": false}}
+{"id": "J0180-4", "text": "attended to belt line on line 3", "labels": ["T068"], "group": "J0180", "meta": {"machine": "line 3", "kind": "vague", "typo": false}}
+{"id": "J0181-1", "text": "attended to hose on mixer M3", "labels": ["T040"], "group": "J0181", "meta": {"machine": "mixer M3", "kind": "vague", "typo": false}}
+{"id": "J0181-2", "text": "sorted power lead on mixer M3", "labels": ["T060"], "group": "J0181", "meta": {"machine": "mixer M3", "kind": "vague", "typo": false}}
+{"id": "J0181-3", "text": "gearbox oil topped up - ok now", "labels": ["T074"], "group": "J0181", "meta": {"machine": "mixer M3", "kind": "single", "variants": ["topped up", "gearbox oil"], "typo": false}}
+{"id": "J0181-4", "text": "fiixed mesh guard then belt line set up", "labels": ["T067", "T069"], "group": "J0181", "meta": {"machine": "mixer M3", "kind": "multi", "typo": true}}
+{"id": "J0181-5", "text": "repl solenoid, tested ok", "labels": ["T037"], "group": "J0181", "meta": {"machine": "mixer M3", "kind": "single", "variants": ["repl", "solenoid"], "typo": false}}
+{"id": "J0182-1", "text": "zeroed pulse encoder on P-204, tested ok", "labels": ["T054"], "group": "J0182", "meta": {"machine": "P-204", "kind": "single", "variants": ["zeroed", "pulse encoder"], "typo": false}}
+{"id": "J0182-2", "text": "lubricated the bearing, found worn", "labels": ["T002"], "group": "J0182", "meta": {"machine": "P-204", "kind": "single", "variants": ["lubricated", "bearing"], "typo": false}}
+{"id": "J0183-1", "text": "P-204 - patched up mesh guard and P-204 - chkd v belts", "labels": ["T009", "T069"], "group": "J0183", "meta": {"machine": "P-204", "kind": "multi", "typo": false}}
+{"id": "J0183-2", "text": "light worn, monitor", "labels": [], "group": "J0183", "meta": {"machine": "P-204", "kind": "observation", "typo": false}}
+{"id": "J0183-3", "text": "re-tensioned prox switch on P-204 running ok", "labels": ["T050"], "group": "J0183", "meta": {"machine": "P-204", "kind": "single", "variants": ["re-tensioned", "prox switch"], "typo": false}}
+{"id": "J0183-4", "text": "cplg worn, monitor", "labels": [], "group": "J0183", "meta": {"machine": "P-204", "kind": "observation", "typo": false}}
+{"id": "J0183-5", "text": "topped off the brg grease", "labels": ["T075"], "group": "J0183", "meta": {"machine": "P-204", "kind": "single", "variants": ["topped off", "brg grease"], "typo": false}}
+{"id": "J0184-1", "text": "pully chngd and washed nozzles on fller", "labels": ["T015", "T044"], "group": "J0184", "meta": {"machine": "filler", "kind": "multi", "typo": true}}
+{"id": "J0184-2", "text": "filler - fitted new gearbox as per PM", "labels": ["T024"], "group": "J0184", "meta": {"machine": "filler", "kind": "single", "variants": ["fitted new", "gearbox"], "typo": false}}
+{"id": "J0184-3", "text": "filler - topped up brg greaase (urgent)", "labels": ["T075"], "group": "J0184", "meta": {"machine": "filler", "kind": "single", "variants": ["topped up", "brg grease"], "typo": true}}
+{"id": "J0185-1", "text": "boiler feed - inspected brg", "labels": ["T003"], "group": "J0185", "meta": {"machine": "boiler feed", "kind": "single", "variants": ["inspected", "brg"], "typo": false}}
+{"id": "J0185-2", "text": "stripped and rebuilt geaarbox then inspected", "labels": ["T025", "T026"], "group": "J0185", "meta": {"machine": "boiler feed", "kind": "multi", "typo": true}}
+{"id": "J0185-3", "text": "boiler feed - put in new sprocket wheel", "labels": ["T014"], "group": "J0185", "meta": {"machine": "boiler feed", "kind": "single", "variants": ["put in new", "sprocket wheel"], "typo": false}}
+{"id": "J0186-1", "text": "P-101 - test ran e motor, inspected the belts", "labels": ["T009", "T023"], "group": "J0186", "meta": {"machine": "P-101", "kind": "multi", "typo": false}}
+{"id": "J0186-2", "text": "swapped seal - ok now", "labels": ["T004"], "group": "J0186", "meta": {"machine": "P-101", "kind": "single", "variants": ["swapped", "seal"], "typo": false}}
+{"id": "J0186-3", "text": "adjusted pneumatic ram on P-101 (urgent)", "labels": ["T048"], "group": "J0186", "meta": {"machine": "P-101", "kind": "single", "variants": ["adjusted", "pneumatic ram"], "typo": false}}
+{"id": "J0186-4", "text": "greased the roller then P-101 - test ran solenoid", "labels": ["T038", "T064"], "group": "J0186", "meta": {"machine": "P-101", "kind": "multi", "typo": false}}
+{"id": "J0186-5", "text": "bearing making noise", "labels": [], "group": "J0186", "meta": {"machine": "P-101", "kind": "observation", "typo": false}}
+{"id": "J0187-1", "text": "stripped and rebuilt pump on palletiser", "labels": ["T028"], "group": "J0187", "meta": {"machine": "palletiser", "kind": "single", "variants": ["stripped and rebuilt", "pump"], "typo": false}}
+{"id": "J0187-2", "text": "added the grease as per PM", "labels": ["T075"], "group": "J0187", "meta": {"machine": "palletiser", "kind": "single", "variants": ["added", "grease"], "typo": false}}
+{"id": "J0187-3", "text": "did paperwork", "labels": [], "group": "J0187", "meta": {"machine": "palletiser", "kind": "out_of_catalogue", "typo": false}}
+{"id": "J0187-4", "text": "put in new spray jet on palletiser running ok", "labels": ["T043"], "group": "J0187", "meta": {"machine": "palletiser", "kind": "single", "variants": ["put in new", "spray jet"], "typo": false}}
+{"id": "J0188-1", "text": "cleaned up workshop", "labels": [], "group": "J0188", "meta": {"machine": "palletiser", "kind": "out_of_catalogue", "typo": false}}
+{"id": "J0188-2", "text": "renewed cog on pallteiser running ok", "labels": ["T014"], "group": "J0188", "meta": {"machine": "palletiser", "kind": "single", "variants": ["renewed", "cog"], "typo": true}}
+{"id": "J0189-1", "text": "starter running hot", "labels": [], "group": "J0189", "meta": {"machine": "press 2", "kind": "observation", "typo": false}}
+{"id": "J0189-2", "text": "gear oil filled, tetsed ok", "labels": ["T074"], "group": "J0189", "meta": {"machine": "press 2", "kind": "single", "variants": ["filled", "gear oil"], "typo": true}}
+{"id": "J0189-3", "text": "flange jiont making noise", "labels": [], "group": "J0189", "meta": {"machine": "press 2", "kind": "observation", "typo": true}}
+{"id": "J0189-4", "text": "replaced tc, tested ok", "labels": ["T055"], "group": "J0189", "meta": {"machine": "press 2", "kind": "single", "variants": ["replaced", "tc"], "typo": false}}
+{"id": "J0190-1", "text": "line 3: renewed drive belt", "labels": ["T007"], "group": "J0190", "meta": {"machine": "line 3", "kind": "single", "variants": ["renewed", "drive belt"], "typo": false}}
+{"id": "J0190-2", "text": "line 3: inspected cplg then nozzles degreased", "labels": ["T019", "T044"], "group": "J0190", "meta": {"machine": "line 3", "kind": "multi", "typo": false}}
+{"id": "J0190-3", "text": "function tested coil running ok", "labels": ["T038"], "group": "J0190", "meta": {"machine": "line 3", "kind": "single", "variants": ["function tested", "coil"], "typo": false}}
+{"id": "J0191-1", "text": "capper tripped again", "labels": [], "group": "J0191", "meta": {"machine": "capper", "kind": "observation", "typo": false}}
+{"id": "J0191-2", "text": "added brg grease on capper, tested ok", "labels": ["T075"], "group": "J0191", "meta": {"machine": "capper", "kind": "single", "variants": ["added", "brg grease"], "typo": false}}
+{"id": "J0192-1", "text": "chkd the mtr then drive chain swapped", "labels": ["T011", "T022"], "group": "J0192", "meta": {"machine": "P-204", "kind": "multi", "typo": false}}
+{"id": "J0192-2", "text": "repl gasket on P-204 - ok now", "labels": ["T006"], "group": "J0192", "meta": {"machine": "P-204", "kind": "single", "variants": ["repl", "gasket"], "typo": false}}
+{"id": "J0192-3", "text": "swapped tc - ok now", "labels": ["T055"], "group": "J0192", "meta": {"machine": "P-204", "kind": "single", "variants": ["swapped", "tc"], "typo": false}}
+{"id": "J0192-4", "text": "repl light on P-204 as per PM", "labels": ["T062"], "group": "J0192", "meta": {"machine": "P-204", "kind": "single", "variants": ["repl", "light"], "typo": false}}
+{"id": "J0192-5", "text": "dealt with hydraulic line on P-204", "labels": ["T040"], "group": "J0192", "meta": {"machine": "P-204", "kind": "vague", "typo": false}}
+{"id": "J0193-1", "text": "CV-12: topped up grease - ok now", "labels": ["T075"], "group": "J0193", "meta": {"machine": "CV-12", "kind": "single", "variants": ["topped up", "grease"], "typo": false}}
+{"id": "J0193-2", "text": "sprocekt wheel leaking", "labels": [], "group": "J0193", "meta": {"machine": "CV-12", "kind": "observation", "typo": true}}
+{"id": "J0194-1", "text": "torqued the cover (urgent)", "labels": ["T070"], "group": "J0194", "meta": {"machine": "line 2", "kind": "single", "variants": ["torqued", "cover"], "typo": false}}
+{"id": "J0194-2", "text": "patched up hose (urgent)", "labels": ["T040"], "group": "J0194", "meta": {"machine": "line 2", "kind": "single", "variants": ["patched up", "hose"], "typo": false}}
+{"id": "J0195-1", "text": "mended the cover, tested ok", "labels": ["T069"], "group": "J0195", "meta": {"machine": "line 3", "kind": "single", "variants": ["mended", "cover"], "typo": false}}
+{"id": "J0195-2", "text": "line 3 - renewed idler, oiiled", "labels": ["T063", "T064"], "group": "J0195", "meta": {"machine": "line 3", "kind": "multi", "typo": true}}
+{"id": "J0196-1", "text": "press 2 - adjusted chain, tested ok", "labels": ["T012"], "group": "J0196", "meta": {"machine": "press 2", "kind": "single", "variants": ["adjusted", "chain"], "typo": true}}
+{"id": "J0196-2", "text": "lubed the bearing, found worn", "labels": ["T002"], "group": "J0196", "meta": {"machine": "press 2", "kind": "single", "variants": ["lubed", "bearing"], "typo": false}}
+{"id": "J0197-1", "text": "spanned cv on line 3 as per PM", "labels": ["T035"], "group": "J0197", "meta": {"machine": "line 3", "kind": "single", "variants": ["spanned", "cv"], "typo": false}}
+{"id": "J0197-2", "text": "repl tc on line 3", "labels": ["T055"], "group": "J0197", "meta": {"machine": "line 3", "kind": "single", "variants": ["repl", "tc"], "typo": false}}
+{"id": "J0197-3", "text": "looked over the drive motor", "labels": ["T022"], "group": "J0197", "meta": {"machine": "line 3", "kind": "single", "variants": ["looked over", "drive motor"], "typo": false}}
+{"id": "J0197-4", "text": "line 3 - replaced prox switch - ok now", "labels": ["T049"], "group": "J0197", "meta": {"machine": "line 3", "kind": "single", "variants": ["replaced", "prox switch"], "typo": false}}
+{"id": "J0197-5", "text": "line 3 - checked coupling as per PM", "labels": ["T019"], "group": "J0197", "meta": {"machine": "line 3", "kind": "single", "variants": ["checked", "coupling"], "typo": false}}
+{"id": "J0198-1", "text": "painted handrails near capper", "labels": [], "group": "J0198", "meta": {"machine": "capper", "kind": "out_of_catalogue", "typo": false}}
+{"id": "J0198-2", "text": "capper - changed it running ok", "labels": ["T031"], "group": "J0198", "meta": {"machine": "capper", "kind": "implicit", "variants": ["changed", "it"], "typo": false}}
+{"id": "J0198-3", "text": "capper: cal'd prox (urgent)", "labels": ["T051"], "group": "J0198", "meta": {"machine": "capper", "kind": "single", "variants": ["cal'd", "prox"], "typo": false}}
+{"id": "J0199-1", "text": "re-tensioned nozzle, tested ok", "labels": ["T045"], "group": "J0199", "meta": {"machine": "press 2", "kind": "single", "variants": ["re-tensioned", "nozzle"], "typo": false}}
+{"id": "J0199-2", "text": "played with conv on press 2", "labels": ["T067"], "group": "J0199", "meta": {"machine": "press 2", "kind": "vague", "typo": false}}
+{"id": "J0199-3", "text": "mtr ran up as per PM", "labels": ["T023"], "group": "J0199", "meta": {"machine": "press 2", "kind": "single", "variants": ["ran up", "mtr"], "typo": false}}
+{"id": "J0199-4", "text": "senssr tested + swapped", "labels": ["T049", "T052"], "group": "J0199", "meta": {"machine": "press 2", "kind": "multi", "typo": true}}
+{"id": "J0200-1", "text": "fltr cleaned out + line 3 - luubed chn", "labels": ["T013", "T042"], "group": "J0200", "meta": {"machine": "line 3", "kind": "multi", "typo": true}}
+{"id": "J0200-2", "text": "replaced the hyd hose (urgent)", "labels": ["T039"], "group": "J0200", "meta": {"machine": "line 3", "kind": "single", "variants": ["replaced", "hyd hose"], "typo": false}}
+{"id": "J0200-3", "text": "e motor test ran - ok now", "labels": ["T023"], "group": "J0200", "meta": {"machine": "line 3", "kind": "single", "variants": ["test ran", "e motor"], "typo": false}}
+{"id": "J0200-4", "text": "tested sol coil running ok", "labels": ["T038"], "group": "J0200", "meta": {"machine": "line 3", "kind": "single", "variants": ["tested", "sol coil"], "typo": false}}
+{"id": "J0200-5", "text": "renewed prox siwtch (urgent)", "labels": ["T049"], "group": "J0200", "meta": {"machine": "line 3", "kind": "single", "variants": ["renewed", "prox switch"], "typo": true}}
+{"id": "J0201-1", "text": "labeller: mended cover as per PM", "labels": ["T069"], "group": "J0201", "meta": {"machine": "labeller", "kind": "single", "variants": ["mended", "cover"], "typo": false}}
+{"id": "J0201-2", "text": "waited for permit on labeller", "labels": [], "group": "J0201", "meta": {"machine": "labeller", "kind": "out_of_catalogue", "typo": false}}
+{"id": "J0202-1", "text": "boiler feed - degreased impelller + replaced", "labels": ["T031", "T032"], "group": "J0202", "meta": {"machine": "boiler feed", "kind": "multi", "typo": false}}
+{"id": "J0202-2", "text": "boiler feed - re-tensioned belt line as per PM", "labels": ["T067"], "group": "J0202", "meta": {"machine": "boiler feed", "kind": "single", "variants": ["re-tensioned", "belt line"], "typo": false}}
+{"id": "J0202-3", "text": "mended wiring on boiler feed", "labels": ["T060"], "group": "J0202", "meta": {"machine": "boiler feed", "kind": "single", "variants": ["mended", "wiring"], "typo": false}}
+{"id": "J0202-4", "text": "boiler feed: had a look at cable", "labels": ["T061"], "group": "J0202", "meta": {"machine": "boiler feed", "kind": "single", "variants": ["had a look at", "cable"], "typo": false}}
+{"id": "J0202-5", "text": "boiler feed: oiled brg, fuond worn", "labels": ["T002"], "group": "J0202", "meta": {"machine": "boiler feed", "kind": "single", "variants": ["oiled", "brg"], "typo": true}}
+{"id": "J0203-1", "text": "adjusted chn on press 2 as per PM", "labels": ["T012"], "group": "J0203", "meta": {"machine": "press 2", "kind": "single", "variants": ["adjusted", "chn"], "typo": false}}
+{"id": "J0203-2", "text": "repl tc on press 2 running ok", "labels": ["T055"], "group": "J0203", "meta": {"machine": "press 2", "kind": "single", "variants": ["repl", "tc"], "typo": false}}
+{"id": "J0204-1", "text": "replaced sprocket on press 2", "labels": ["T014"], "group": "J0204", "meta": {"machine": "press 2", "kind": "single", "variants": ["replaced", "sprocket"], "typo": false}}
+{"id": "J0204-2", "text": "sprocket wheel changd - ok now", "labels": ["T014"], "group": "J0204", "meta": {"machine": "press 2", "kind": "single", "variants": ["changed", "sprocket wheel"], "typo": true}}
+{"id": "J0204-3", "text": "painted handrails near press 2", "labels": [], "group": "J0204", "meta": {"machine": "press 2", "kind": "out_of_catalogue", "typo": false}}
+{"id": "J0205-1", "text": "CV-12 - lubricated drive chain", "labels": ["T013"], "group": "J0205", "meta": {"machine": "CV-12", "kind": "single", "variants": ["lubricated", "drive chain"], "typo": false}}
+{"id": "J0205-2", "text": "adj belt line on CV-12, found worn", "labels": ["T067"], "group": "J0205", "meta": {"machine": "CV-12", "kind": "single", "variants": ["adj", "belt line"], "typo": false}}
+{"id": "J0205-3", "text": "repl idler on CV-12, CV-12 - chngd air ram", "labels": ["T046", "T063"], "group": "J0205", "meta": {"machine": "CV-12", "kind": "multi", "typo": false}}
+{"id": "J0205-4", "text": "CV-12 - repl iler then lubricated", "labels": ["T063", "T064"], "group": "J0205", "meta": {"machine": "CV-12", "kind": "multi", "typo": true}}
+{"id": "J0205-5", "text": "changed the flange joint as per PM", "labels": ["T006"], "group": "J0205", "meta": {"machine": "CV-12", "kind": "single", "variants": ["changed", "flange joint"], "typo": false}}
+{"id": "J0206-1", "text": "changed the encoder, tested ok", "labels": ["T053"], "group": "J0206", "meta": {"machine": "capper", "kind": "single", "variants": ["changed", "encoder"], "typo": false}}
+{"id": "J0206-2", "text": "fitted new cyl on capper, tested ok", "labels": ["T046"], "group": "J0206", "meta": {"machine": "capper", "kind": "single", "variants": ["fitted new", "cyl"], "typo": false}}
+{"id": "J0207-1", "text": "fitted new sensor, found worn", "labels": ["T049"], "group": "J0207", "meta": {"machine": "mixer M3", "kind": "single", "variants": ["fitted new", "sensor"], "typo": false}}
+{"id": "J0207-2", "text": "realigned the cplg running ok", "labels": ["T018"], "group": "J0207", "meta": {"machine": "mixer M3", "kind": "single", "variants": ["realigned", "cplg"], "typo": false}}
+{"id": "J0207-3", "text": "replaced the thermocouple (urgent)", "labels": ["T055"], "group": "J0207", "meta": {"machine": "mixer M3", "kind": "single", "variants": ["replaced", "thermocouple"], "typo": false}}
+{"id": "J0207-4", "text": "went over bearings on mixer M3", "labels": ["T003"], "group": "J0207", "meta": {"machine": "mixer M3", "kind": "vague", "typo": false}}
+{"id": "J0207-5", "text": "belts needs line uping", "labels": [], "group": "J0207", "meta": {"machine": "mixer M3", "kind": "not_done", "typo": false}}
+{"id": "J0208-1", "text": "press 2 - adjusted it - ok now", "labels": ["T048"], "group": "J0208", "meta": {"machine": "press 2", "kind": "implicit", "variants": ["adjusted", "it"], "typo": false}}
+{"id": "J0208-2", "text": "pump seal needs checking", "labels": [], "group": "J0208", "meta": {"machine": "press 2", "kind": "not_done", "typo": false}}
+{"id": "J0209-1", "text": "labeller - greased chn as per PM", "labels": ["T013"], "group": "J0209", "meta": {"machine": "labeller", "kind": "single", "variants": ["greased", "chn"], "typo": false}}
+{"id": "J0209-2", "text": "renewed flange joint then fixed cyl on labeller", "labels": ["T006", "T047"], "group": "J0209", "meta": {"machine": "labeller", "kind": "multi", "typo": false}}
+{"id": "J0209-3", "text": "labeller vibration high", "labels": [], "group": "J0209", "meta": {"machine": "labeller", "kind": "observation", "typo": false}}
+{"id": "J0210-1", "text": "motor inspected", "labels": ["T022"], "group": "J0210", "meta": {"machine": "CV-12", "kind": "single", "variants": ["inspected", "motor"], "typo": false}}
+{"id": "J0210-2", "text": "patched up mesh guard on CV-12, tested ok", "labels": ["T069"], "group": "J0210", "meta": {"machine": "CV-12", "kind": "single", "variants": ["patched up", "mesh guard"], "typo": false}}
+{"id": "J0211-1", "text": "c/o power lead on labeller, tested ok", "labels": ["T059"], "group": "J0211", "meta": {"machine": "labeller", "kind": "single", "variants": ["c/o", "power lead"], "typo": false}}
+{"id": "J0211-2", "text": "labeller: swapped encoder, zeroed", "labels": ["T053", "T054"], "group": "J0211", "meta": {"machine": "labeller", "kind": "multi", "typo": false}}
+{"id": "J0212-1", "text": "set up the nozzel", "labels": ["T045"], "group": "J0212", "meta": {"machine": "mixer M3", "kind": "single", "variants": ["set up", "nozzle"], "typo": true}}
+{"id": "J0212-2", "text": "belt line washed, teested ok", "labels": ["T066"], "group": "J0212", "meta": {"machine": "mixer M3", "kind": "single", "variants": ["washed", "belt line"], "typo": true}}
+{"id": "J0213-1", "text": "chain replaced, palletiser - washed conveyor", "labels": ["T011", "T066"], "group": "J0213", "meta": {"machine": "palletiser", "kind": "multi", "typo": false}}
+{"id": "J0213-2", "text": "encoder leaking", "labels": [], "group": "J0213", "meta": {"machine": "palletiser", "kind": "observation", "typo": false}}
+{"id": "J0214-1", "text": "topped up brg grease as per PM", "labels": ["T075"], "group": "J0214", "meta": {"machine": "CV-12", "kind": "single", "variants": ["topped up", "brg grease"], "typo": false}}
+{"id": "J0214-2", "text": "cleaneed impelller on CV-12 (urgent)", "labels": ["T032"], "group": "J0214", "meta": {"machine": "CV-12", "kind": "single", "variants": ["cleaned", "impelller"], "typo": true}}
+{"id": "J0214-3", "text": "changed the motor (urgent)", "labels": ["T020"], "group": "J0214", "meta": {"machine": "CV-12", "kind": "single", "variants": ["changed", "motor"], "typo": false}}
+{"id": "J0214-4", "text": "impeller blew out, fitted new", "labels": ["T031", "T032"], "group": "J0214", "meta": {"machine": "CV-12", "kind": "multi", "typo": false}}
+{"id": "J0214-5", "text": "dealt with control valve on CV-12", "labels": ["T034"], "group": "J0214", "meta": {"machine": "CV-12", "kind": "vague", "typo": false}}
+{"id": "J0215-1", "text": "fitted new wiring running ok", "labels": ["T059"], "group": "J0215", "meta": {"machine": "press 2", "kind": "single", "variants": ["fitted new", "wiring"], "typo": false}}
+{"id": "J0216-1", "text": "fitted new flange joint on line 3 running ok", "labels": ["T006"], "group": "J0216", "meta": {"machine": "line 3", "kind": "single", "variants": ["fitted new", "flange joint"], "typo": false}}
+{"id": "J0216-2", "text": "line 3: renewed hyd hose, tested ok", "labels": ["T039"], "group": "J0216", "meta": {"machine": "line 3", "kind": "single", "variants": ["renewed", "hyd hose"], "typo": false}}
+{"id": "J0217-1", "text": "fixed up hyd hose", "labels": ["T040"], "group": "J0217", "meta": {"machine": "AHU-4", "kind": "single", "variants": ["fixed up", "hyd hose"], "typo": false}}
+{"id": "J0217-2", "text": "AHU-4 - ran up motor, founnd worn", "labels": ["T023"], "group": "J0217", "meta": {"machine": "AHU-4", "kind": "single", "variants": ["ran up", "motor"], "typo": true}}
+{"id": "J0218-1", "text": "c/o thermocouple", "labels": ["T055"], "group": "J0218", "meta": {"machine": "chiller", "kind": "single", "variants": ["c/o", "thermocouple"], "typo": false}}
+{"id": "J0218-2", "text": "chiller: patched up belt line", "labels": ["T068"], "group": "J0218", "meta": {"machine": "chiller", "kind": "single", "variants": ["patched up", "belt line"], "typo": false}}
+{"id": "J0219-1", "text": "boiler feed - put in new it, tested ok", "labels": ["T041"], "group": "J0219", "meta": {"machine": "boiler feed", "kind": "implicit", "variants": ["put in new", "it"], "typo": false}}
+{"id": "J0219-2", "text": "boiler feed - fitted new flange joint running ok", "labels": ["T006"], "group": "J0219", "meta": {"machine": "boiler feed", "kind": "single", "variants": ["fitted new", "flange joint"], "typo": false}}
+{"id": "J0220-1", "text": "put in new cplg on P-204, found worn", "labels": ["T017"], "group": "J0220", "meta": {"machine": "P-204", "kind": "single", "variants": ["put in new", "cplg"], "typo": false}}
+{"id": "J0220-2", "text": "swappde pulley", "labels": ["T015"], "group": "J0220", "meta": {"machine": "P-204", "kind": "single", "variants": ["swapped", "pulley"], "typo": true}}
+{"id": "J0220-3", "text": "changed the solenoid - ok now", "labels": ["T037"], "group": "J0220", "meta": {"machine": "P-204", "kind": "single", "variants": ["changed", "solenoid"], "typo": false}}
+{"id": "J0220-4", "text": "renewed cv on P-204 (urgent)", "labels": ["T033"], "group": "J0220", "meta": {"machine": "P-204", "kind": "single", "variants": ["renewed", "cv"], "typo": false}}
+{"id": "J0220-5", "text": "P-204 - replaced encoder, tested ok", "labels": ["T053"], "group": "J0220", "meta": {"machine": "P-204", "kind": "single", "variants": ["replaced", "encoder"], "typo": false}}
+{"id": "J0221-1", "text": "line 2 - overhauled pump - ok now", "labels": ["T028"], "group": "J0221", "meta": {"machine": "line 2", "kind": "single", "variants": ["overhauled", "pump"], "typo": false}}
+{"id": "J0222-1", "text": "tweaked the chain as per PM", "labels": ["T012"], "group": "J0222", "meta": {"machine": "chiller", "kind": "single", "variants": ["tweaked", "chain"], "typo": false}}
+{"id": "J0222-2", "text": "chiller - repaired cover - ok now", "labels": ["T069"], "group": "J0222", "meta": {"machine": "chiller", "kind": "single", "variants": ["repaired", "cover"], "typo": false}}
+{"id": "J0223-1", "text": "valve to be calibrated next shift", "labels": [], "group": "J0223", "meta": {"machine": "palletiser", "kind": "not_done", "typo": false}}
+{"id": "J0223-2", "text": "swapped the pump impeller then cleaned out", "labels": ["T031", "T032"], "group": "J0223", "meta": {"machine": "palletiser", "kind": "multi", "typo": false}}
+{"id": "J0223-3", "text": "palletiser - fixed wiring, found worn", "labels": ["T060"], "group": "J0223", "meta": {"machine": "palletiser", "kind": "single", "variants": ["fixed", "wiring"], "typo": false}}
+{"id": "J0224-1", "text": "capper: c/o motor", "labels": ["T020"], "group": "J0224", "meta": {"machine": "capper", "kind": "single", "variants": ["c/o", "motor"], "typo": false}}
+{"id": "J0224-2", "text": "ran up starter, tested ok", "labels": ["T058"], "group": "J0224", "meta": {"machine": "capper", "kind": "single", "variants": ["ran up", "starter"], "typo": false}}
+{"id": "J0224-3", "text": "c/o pump on capper + oiled the drive chain", "labels": ["T013", "T027"], "group": "J0224", "meta": {"machine": "capper", "kind": "multi", "typo": false}}
+{"id": "J0225-1", "text": "P-204: lined up pully, found worn", "labels": ["T016"], "group": "J0225", "meta": {"machine": "P-204", "kind": "single", "variants": ["lined up", "pully"], "typo": false}}
+{"id": "J0225-2", "text": "renewed the sprocket running ok", "labels": ["T014"], "group": "J0225", "meta": {"machine": "P-204", "kind": "single", "variants": ["renewed", "sprocket"], "typo": false}}
+{"id": "J0226-1", "text": "put in new bushing", "labels": ["T071"], "group": "J0226", "meta": {"machine": "filler", "kind": "single", "variants": ["put in new", "bushing"], "typo": false}}
+{"id": "J0226-2", "text": "cleaed out the pump impeller", "labels": ["T032"], "group": "J0226", "meta": {"machine": "filler", "kind": "single", "variants": ["cleaned out", "pump impeller"], "typo": true}}
+{"id": "J0226-3", "text": "cable chkd + tested the solenoid", "labels": ["T038", "T061"], "group": "J0226", "meta": {"machine": "filler", "kind": "multi", "typo": false}}
+{"id": "J0227-1", "text": "zeroed temp probe on labeller running ok", "labels": ["T056"], "group": "J0227", "meta": {"machine": "labeller", "kind": "single", "variants": ["zeroed", "temp probe"], "typo": false}}
+{"id": "J0228-1", "text": "line 3: topped up grease", "labels": ["T075"], "group": "J0228", "meta": {"machine": "line 3", "kind": "single", "variants": ["topped up", "grease"], "typo": false}}
+{"id": "J0229-1", "text": "test ran mtr on capper", "labels": ["T023"], "group": "J0229", "meta": {"machine": "capper", "kind": "single", "variants": ["test ran", "mtr"], "typo": false}}
+{"id": "J0229-2", "text": "capper - filled gear oil", "labels": ["T074"], "group": "J0229", "meta": {"machine": "capper", "kind": "single", "variants": ["filled", "gear oil"], "typo": false}}
+{"id": "J0229-3", "text": "test ran prox swithc running ok", "labels": ["T052"], "group": "J0229", "meta": {"machine": "capper", "kind": "single", "variants": ["test ran", "prox switch"], "typo": true}}
+{"id": "J0230-1", "text": "line 2 - degreased spray jet + renewed", "labels": ["T043", "T044"], "group": "J0230", "meta": {"machine": "line 2", "kind": "multi", "typo": false}}
+{"id": "J0230-2", "text": "bearings chkd", "labels": ["T003"], "group": "J0230", "meta": {"machine": "line 2", "kind": "single", "variants": ["chkd", "bearings"], "typo": false}}
+{"id": "J0231-1", "text": "ordered spares for labeller", "labels": [], "group": "J0231", "meta": {"machine": "labeller", "kind": "out_of_catalogue", "typo": false}}
+{"id": "J0231-2", "text": "greased rollers", "labels": ["T064"], "group": "J0231", "meta": {"machine": "labeller", "kind": "single", "variants": ["greased", "rollers"], "typo": false}}
+{"id": "J0232-1", "text": "painted handrails near CV-7", "labels": [], "group": "J0232", "meta": {"machine": "CV-7", "kind": "out_of_catalogue", "typo": false}}
+{"id": "J0232-2", "text": "enc zeroed as per PM", "labels": ["T054"], "group": "J0232", "meta": {"machine": "CV-7", "kind": "single", "variants": ["zeroed", "enc"], "typo": false}}
+{"id": "J0233-1", "text": "lubed it on labeller runinng ok", "labels": ["T072"], "group": "J0233", "meta": {"machine": "labeller", "kind": "implicit", "variants": ["lubed", "it"], "typo": true}}
+{"id": "J0233-2", "text": "adjusted cylinder on labeller", "labels": ["T048"], "group": "J0233", "meta": {"machine": "labeller", "kind": "single", "variants": ["adjusted", "cylinder"], "typo": false}}
+{"id": "J0234-1", "text": "put in new relay on chiller, tested ok", "labels": ["T057"], "group": "J0234", "meta": {"machine": "chiller", "kind": "single", "variants": ["put in new", "relay"], "typo": false}}
+{"id": "J0234-2", "text": "fltr cleaned, found worn", "labels": ["T042"], "group": "J0234", "meta": {"machine": "chiller", "kind": "single", "variants": ["cleaned", "fltr"], "typo": false}}
+{"id": "J0234-3", "text": "chiller - added gear oil as per PM", "labels": ["T074"], "group": "J0234", "meta": {"machine": "chiller", "kind": "single", "variants": ["added", "gear oil"], "typo": false}}
+{"id": "J0234-4", "text": "chiller: chngd sprocket wheel, spider lined up", "labels": ["T014", "T018"], "group": "J0234", "meta": {"machine": "chiller", "kind": "multi", "typo": false}}
+{"id": "J0235-1", "text": "greased chn and adjusted vee belt", "labels": ["T008", "T013"], "group": "J0235", "meta": {"machine": "chiller", "kind": "multi", "typo": false}}
+{"id": "J0235-2", "text": "chiller: calibrated pulse encoder running ok", "labels": ["T054"], "group": "J0235", "meta": {"machine": "chiller", "kind": "single", "variants": ["calibrated", "pulse encoder"], "typo": false}}
+{"id": "J0235-3", "text": "attended to cv on chiller", "labels": ["T034"], "group": "J0235", "meta": {"machine": "chiller", "kind": "vague", "typo": false}}
+{"id": "J0236-1", "text": "collected parts from supplier", "labels": [], "group": "J0236", "meta": {"machine": "line 2", "kind": "out_of_catalogue", "typo": false}}
+{"id": "J0236-2", "text": "line 2 - fitted new fltr as per PM", "labels": ["T041"], "group": "J0236", "meta": {"machine": "line 2", "kind": "single", "variants": ["fitted new", "fltr"], "typo": false}}
+{"id": "J0236-3", "text": "replaced pneumatic ram then repaired", "labels": ["T046", "T047"], "group": "J0236", "meta": {"machine": "line 2", "kind": "multi", "typo": false}}
+{"id": "J0236-4", "text": "c/o pmp on line 2, tested ok", "labels": ["T027"], "group": "J0236", "meta": {"machine": "line 2", "kind": "single", "variants": ["c/o", "pmp"], "typo": false}}
+{"id": "J0236-5", "text": "renewed gasket, found worn", "labels": ["T006"], "group": "J0236", "meta": {"machine": "line 2", "kind": "single", "variants": ["renewed", "gasket"], "typo": false}}
+{"id": "J0237-1", "text": "realigned it (urgent)", "labels": ["T018"], "group": "J0237", "meta": {"machine": "filler", "kind": "implicit", "variants": ["realigned", "it"], "typo": false}}
+{"id": "J0237-2", "text": "went over brg on filler", "labels": ["T003"], "group": "J0237", "meta": {"machine": "filler", "kind": "vague", "typo": false}}
+{"id": "J0237-3", "text": "mended mesh guard on filler (urgent)", "labels": ["T069"], "group": "J0237", "meta": {"machine": "filler", "kind": "single", "variants": ["mended", "mesh guard"], "typo": false}}
+{"id": "J0237-4", "text": "gear oil swapped - ok now", "labels": ["T073"], "group": "J0237", "meta": {"machine": "filler", "kind": "single", "variants": ["swapped", "gear oil"], "typo": false}}
+{"id": "J0237-5", "text": "swapped the drive chain, found worn", "labels": ["T011"], "group": "J0237", "meta": {"machine": "filler", "kind": "single", "variants": ["swapped", "drive chain"], "typo": false}}
+{"id": "J0238-1", "text": "mended hydraulic line, changed the gland", "labels": ["T004", "T040"], "group": "J0238", "meta": {"machine": "AHU-4", "kind": "multi", "typo": false}}
+{"id": "J0238-2", "text": "AHU-4 - chngd gasket, tested ok", "labels": ["T006"], "group": "J0238", "meta": {"machine": "AHU-4", "kind": "single", "variants": ["chngd", "gasket"], "typo": false}}
+{"id": "J0238-3", "text": "ordered spares for AHU-4", "labels": [], "group": "J0238", "meta": {"machine": "AHU-4", "kind": "out_of_catalogue", "typo": false}}
+{"id": "J0238-4", "text": "attended safety meeting", "labels": [], "group": "J0238", "meta": {"machine": "AHU-4", "kind": "out_of_catalogue", "typo": false}}
+{"id": "J0239-1", "text": "filler: replaced thermocouple", "labels": ["T055"], "group": "J0239", "meta": {"machine": "filler", "kind": "single", "variants": ["replaced", "thermocouple"], "typo": false}}
+{"id": "J0239-2", "text": "housekeeping in plant room", "labels": [], "group": "J0239", "meta": {"machine": "filler", "kind": "out_of_catalogue", "typo": false}}
+{"id": "J0239-3", "text": "filler - lubricated drive chain, roller renewed", "labels": ["T013", "T063"], "group": "J0239", "meta": {"machine": "filler", "kind": "multi", "typo": false}}
+{"id": "J0239-4", "text": "swapped the relay running ok", "labels": ["T057"], "group": "J0239", "meta": {"machine": "filler", "kind": "single", "variants": ["swapped", "relay"], "typo": false}}
+{"id": "J0239-5", "text": "fixed up hyd hose on filler", "labels": ["T040"], "group": "J0239", "meta": {"machine": "filler", "kind": "single", "variants": ["fixed up", "hyd hose"], "typo": false}}
+{"id": "J0240-1", "text": "fix mesh guard tomorrow", "labels": [], "group": "J0240", "meta": {"machine": "CV-7", "kind": "not_done", "typo": false}}
+{"id": "J0240-2", "text": "CV-7 - fitted new flange joint and CV-7 - lubricated chain", "labels": ["T006", "T013"], "group": "J0240", "meta": {"machine": "CV-7", "kind": "multi", "typo": false}}
+{"id": "J0241-1", "text": "chngd the pump, strainer repl", "labels": ["T027", "T041"], "group": "J0241", "meta": {"machine": "press 2", "kind": "multi", "typo": false}}
+{"id": "J0241-2", "text": "drive motor leaking", "labels": [], "group": "J0241", "meta": {"machine": "press 2", "kind": "observation", "typo": false}}
+{"id": "J0242-1", "text": "CV-7: had a look at gland - ok now", "labels": ["T005"], "group": "J0242", "meta": {"machine": "CV-7", "kind": "single", "variants": ["had a look at", "gland"], "typo": false}}
+{"id": "J0242-2", "text": "went over motor on CV-7", "labels": ["T022"], "group": "J0242", "meta": {"machine": "CV-7", "kind": "vague", "typo": false}}
+{"id": "J0242-3", "text": "function tested solenoid (urgent)", "labels": ["T038"], "group": "J0242", "meta": {"machine": "CV-7", "kind": "single", "variants": ["function tested", "solenoid"], "typo": false}}
+{"id": "J0243-1", "text": "air ram repaired", "labels": ["T047"], "group": "J0243", "meta": {"machine": "P-101", "kind": "single", "variants": ["repaired", "air ram"], "typo": false}}
+{"id": "J0243-2", "text": "cleaned out impeller on P-101 and fitted new cog", "labels": ["T014", "T032"], "group": "J0243", "meta": {"machine": "P-101", "kind": "multi", "typo": false}}
+{"id": "J0244-1", "text": "added grease on labeller (urgent)", "labels": ["T075"], "group": "J0244", "meta": {"machine": "labeller", "kind": "single", "variants": ["added", "grease"], "typo": false}}
+{"id": "J0244-2", "text": "labeller: cal'd sensr", "labels": ["T051"], "group": "J0244", "meta": {"machine": "labeller", "kind": "single", "variants": ["cal'd", "sensr"], "typo": false}}
+{"id": "J0245-1", "text": "sorted cover on line 2", "labels": ["T069"], "group": "J0245", "meta": {"machine": "line 2", "kind": "vague", "typo": false}}
+{"id": "J0245-2", "text": "oiled bush on line 2 running ok", "labels": ["T072"], "group": "J0245", "meta": {"machine": "line 2", "kind": "single", "variants": ["oiled", "bush"], "typo": false}}
+{"id": "J0245-3", "text": "line 2: replaced oil, found worn", "labels": ["T073"], "group": "J0245", "meta": {"machine": "line 2", "kind": "single", "variants": ["replaced", "oil"], "typo": false}}
+{"id": "J0246-1", "text": "adjusted belts on CV-12, found worn", "labels": ["T008"], "group": "J0246", "meta": {"machine": "CV-12", "kind": "single", "variants": ["adjusted", "belts"], "typo": false}}
+{"id": "J0246-2", "text": "chngd the light - ok now", "labels": ["T062"], "group": "J0246", "meta": {"machine": "CV-12", "kind": "single", "variants": ["chngd", "light"], "typo": false}}
+{"id": "J0246-3", "text": "grease filled, inspected the power lead", "labels": ["T061", "T075"], "group": "J0246", "meta": {"machine": "CV-12", "kind": "multi", "typo": false}}
+{"id": "J0247-1", "text": "sawpped cplg running ok", "labels": ["T017"], "group": "J0247", "meta": {"machine": "chiller", "kind": "single", "variants": ["swapped", "cplg"], "typo": true}}
+{"id": "J0247-2", "text": "chilller - had a look at box", "labels": ["T026"], "group": "J0247", "meta": {"machine": "chiller", "kind": "single", "variants": ["had a look at", "box"], "typo": true}}
+{"id": "J0247-3", "text": "fixed up cv on chiller as per PM", "labels": ["T034"], "group": "J0247", "meta": {"machine": "chiller", "kind": "single", "variants": ["fixed up", "cv"], "typo": false}}
+{"id": "J0247-4", "text": "chngd the sprocket wheel", "labels": ["T014"], "group": "J0247", "meta": {"machine": "chiller", "kind": "single", "variants": ["chngd", "sprocket wheel"], "typo": false}}
+{"id": "J0248-1", "text": "power lead nosy on P-101", "labels": [], "group": "J0248", "meta": {"machine": "P-101", "kind": "observation", "typo": true}}
+{"id": "J0248-2", "text": "replaced the nozzle", "labels": ["T043"], "group": "J0248", "meta": {"machine": "P-101", "kind": "single", "variants": ["replaced", "nozzle"], "typo": false}}
+{"id": "J0248-3", "text": "greased it, found worn", "labels": ["T064"], "group": "J0248", "meta": {"machine": "P-101", "kind": "implicit", "variants": ["greased", "it"], "typo": false}}
+{"id": "J0249-1", "text": "reducer chkd as per PM", "labels": ["T026"], "group": "J0249", "meta": {"machine": "P-204", "kind": "single", "variants": ["chkd", "reducer"], "typo": false}}
+{"id": "J0250-1", "text": "swapped pump impeller on P-101", "labels": ["T031"], "group": "J0250", "meta": {"machine": "P-101", "kind": "single", "variants": ["swapped", "pump impeller"], "typo": false}}
+{"id": "J0250-2", "text": "stocktake of stoes", "labels": [], "group": "J0250", "meta": {"machine": "P-101", "kind": "out_of_catalogue", "typo": true}}
+{"id": "J0250-3", "text": "P-101 - function tested e motor, tested ok", "labels": ["T023"], "group": "J0250", "meta": {"machine": "P-101", "kind": "single", "variants": ["function tested", "e motor"], "typo": false}}
+{"id": "J0250-4", "text": "attended safety meeting", "labels": [], "group": "J0250", "meta": {"machine": "P-101", "kind": "out_of_catalogue", "typo": false}}
+{"id": "J0251-1", "text": "c/o pully on P-101", "labels": ["T015"], "group": "J0251", "meta": {"machine": "P-101", "kind": "single", "variants": ["c/o", "pully"], "typo": false}}
+{"id": "J0251-2", "text": "hose swapped, tetsed ok", "labels": ["T039"], "group": "J0251", "meta": {"machine": "P-101", "kind": "single", "variants": ["swapped", "hose"], "typo": true}}
+{"id": "J0252-1", "text": "gearbox strippped and rebuilt, found worn", "labels": ["T025"], "group": "J0252", "meta": {"machine": "labeller", "kind": "single", "variants": ["stripped and rebuilt", "gearbox"], "typo": true}}
+{"id": "J0253-1", "text": "chn needs tensioning", "labels": [], "group": "J0253", "meta": {"machine": "line 3", "kind": "not_done", "typo": false}}
+{"id": "J0253-2", "text": "line 3 - reconditioned box, tested ok", "labels": ["T025"], "group": "J0253", "meta": {"machine": "line 3", "kind": "single", "variants": ["reconditioned", "box"], "typo": false}}
+{"id": "J0254-1", "text": "chngd bush on line 2 + set up spray jet", "labels": ["T045", "T071"], "group": "J0254", "meta": {"machine": "line 2", "kind": "multi", "typo": false}}
+{"id": "J0255-1", "text": "played with sensor on P-101", "labels": ["T050"], "group": "J0255", "meta": {"machine": "P-101", "kind": "vague", "typo": false}}
+{"id": "J0256-1", "text": "re-torqued the cover", "labels": ["T070"], "group": "J0256", "meta": {"machine": "palletiser", "kind": "single", "variants": ["re-torqued", "cover"], "typo": false}}
+{"id": "J0256-2", "text": "palletiser: tested coil", "labels": ["T038"], "group": "J0256", "meta": {"machine": "palletiser", "kind": "single", "variants": ["tested", "coil"], "typo": false}}
+{"id": "J0257-1", "text": "sensor ran up running ok", "labels": ["T052"], "group": "J0257", "meta": {"machine": "CV-7", "kind": "single", "variants": ["ran up", "sensor"], "typo": false}}
+{"id": "J0257-2", "text": "changed chn, set up", "labels": ["T011", "T012"], "group": "J0257", "meta": {"machine": "CV-7", "kind": "multi", "typo": false}}
+{"id": "J0257-3", "text": "CV-7: swapped cable", "labels": ["T059"], "group": "J0257", "meta": {"machine": "CV-7", "kind": "single", "variants": ["swapped", "cable"], "typo": false}}
+{"id": "J0257-4", "text": "CV-7 - addded brg grease (urgent)", "labels": ["T075"], "group": "J0257", "meta": {"machine": "CV-7", "kind": "single", "variants": ["added", "brg grease"], "typo": true}}
+{"id": "J0257-5", "text": "CV-7: renewed coil, found worn", "labels": ["T037"], "group": "J0257", "meta": {"machine": "CV-7", "kind": "single", "variants": ["renewed", "coil"], "typo": false}}
+{"id": "J0258-1", "text": "put in new it (urgent)", "labels": ["T031"], "group": "J0258", "meta": {"machine": "CV-12", "kind": "implicit", "variants": ["put in new", "it"], "typo": false}}
+{"id": "J0258-2", "text": "fixed up the hyd hose - ok now", "labels": ["T040"], "group": "J0258", "meta": {"machine": "CV-12", "kind": "single", "variants": ["fixed up", "hyd hose"], "typo": false}}
+{"id": "J0258-3", "text": "chngd sprocket on CV-12 (urgent)", "labels": ["T014"], "group": "J0258", "meta": {"machine": "CV-12", "kind": "single", "variants": ["chngd", "sprocket"], "typo": false}}
+{"id": "J0258-4", "text": "painted handrils near CV-12", "labels": [], "group": "J0258", "meta": {"machine": "CV-12", "kind": "out_of_catalogue", "typo": true}}
+{"id": "J0258-5", "text": "fitted new light on CV-12 (urgent)", "labels": ["T062"], "group": "J0258", "meta": {"machine": "CV-12", "kind": "single", "variants": ["fitted new", "light"], "typo": false}}
+{"id": "J0259-1", "text": "degreased pump impeller on P-101", "labels": ["T032"], "group": "J0259", "meta": {"machine": "P-101", "kind": "single", "variants": ["degreased", "pump impeller"], "typo": false}}
+{"id": "J0259-2", "text": "P-101: replaced e motor then P-101 - replaced enc", "labels": ["T020", "T053"], "group": "J0259", "meta": {"machine": "P-101", "kind": "multi", "typo": false}}
+{"id": "J0260-1", "text": "put in new gbox", "labels": ["T024"], "group": "J0260", "meta": {"machine": "palletiser", "kind": "single", "variants": ["put in new", "gbox"], "typo": false}}
+{"id": "J0260-2", "text": "cleaned up workshop", "labels": [], "group": "J0260", "meta": {"machine": "palletiser", "kind": "out_of_catalogue", "typo": false}}
+{"id": "J0260-3", "text": "trained new apprentice", "labels": [], "group": "J0260", "meta": {"machine": "palletiser", "kind": "out_of_catalogue", "typo": false}}
+{"id": "J0261-1", "text": "chngd hyd hose on capper then capper: tested starter", "labels": ["T039", "T058"], "group": "J0261", "meta": {"machine": "capper", "kind": "multi", "typo": false}}
+{"id": "J0261-2", "text": "travel to site", "labels": [], "group": "J0261", "meta": {"machine": "capper", "kind": "out_of_catalogue", "typo": false}}
+{"id": "J0261-3", "text": "drive motor checked and realigned pulley on capper", "labels": ["T016", "T022"], "group": "J0261", "meta": {"machine": "capper", "kind": "multi", "typo": false}}
+{"id": "J0262-1", "text": "line 3 - fitted new sprocket wheel and laser aligned pulley on line 3", "labels": ["T014", "T016"], "group": "J0262", "meta": {"machine": "line 3", "kind": "multi", "typo": false}}
+{"id": "J0262-2", "text": "inspected the gbox (urgent)", "labels": ["T026"], "group": "J0262", "meta": {"machine": "line 3", "kind": "single", "variants": ["inspected", "gbox"], "typo": false}}
+{"id": "J0263-1", "text": "palletiser - repl bushing, replaced seal on palletiser", "labels": ["T004", "T071"], "group": "J0263", "meta": {"machine": "palletiser", "kind": "multi", "typo": false}}
+{"id": "J0264-1", "text": "c/o the flange joint, found worn", "labels": ["T006"], "group": "J0264", "meta": {"machine": "press 2", "kind": "single", "variants": ["c/o", "flange joint"], "typo": false}}
+{"id": "J0265-1", "text": "greased the bushing", "labels": ["T072"], "group": "J0265", "meta": {"machine": "P-204", "kind": "single", "variants": ["greased", "bushing"], "typo": false}}
+{"id": "J0265-2", "text": "aligned sheave on P-204", "labels": ["T016"], "group": "J0265", "meta": {"machine": "P-204", "kind": "single", "variants": ["aligned", "sheave"], "typo": false}}
+{"id": "J0265-3", "text": "filled the gearbox oil", "labels": ["T074"], "group": "J0265", "meta": {"machine": "P-204", "kind": "single", "variants": ["filled", "gearbox oil"], "typo": false}}
+{"id": "J0265-4", "text": "drive chain adjusted as per PM", "labels": ["T012"], "group": "J0265", "meta": {"machine": "P-204", "kind": "single", "variants": ["adjusted", "drive chain"], "typo": false}}
+{"id": "J0265-5", "text": "renweed the hyd hose", "labels": ["T039"], "group": "J0265", "meta": {"machine": "P-204", "kind": "single", "variants": ["renewed", "hyd hose"], "typo": true}}
+{"id": "J0266-1", "text": "CV-12: test ran staarter - ok now", "labels": ["T058"], "group": "J0266", "meta": {"machine": "CV-12", "kind": "single", "variants": ["test ran", "starter"], "typo": true}}
+{"id": "J0266-2", "text": "patched up cover (urgent)", "labels": ["T069"], "group": "J0266", "meta": {"machine": "CV-12", "kind": "single", "variants": ["patched up", "cover"], "typo": false}}
+{"id": "J0267-1", "text": "solenoid worn, monitor", "labels": [], "group": "J0267", "meta": {"machine": "CV-7", "kind": "observation", "typo": false}}
+{"id": "J0267-2", "text": "cleaned strainer", "labels": ["T042"], "group": "J0267", "meta": {"machine": "CV-7", "kind": "single", "variants": ["cleaned", "strainer"], "typo": false}}
+{"id": "J0267-3", "text": "CV-7 - replaced enc (urgent)", "labels": ["T053"], "group": "J0267", "meta": {"machine": "CV-7", "kind": "single", "variants": ["replaced", "enc"], "typo": false}}
+{"id": "J0267-4", "text": "CV-7: renewed flange joint + renewed water pump on CV-7", "labels": ["T006", "T027"], "group": "J0267", "meta": {"machine": "CV-7", "kind": "multi", "typo": false}}
+{"id": "J0267-5", "text": "re-calibrated encodder and fltr repl", "labels": ["T041", "T054"], "group": "J0267", "meta": {"machine": "CV-7", "kind": "multi", "typo": true}}
+{"id": "J0268-1", "text": "filled brg grease", "labels": ["T075"], "group": "J0268", "meta": {"machine": "mixer M3", "kind": "single", "variants": ["filled", "brg grease"], "typo": false}}
+{"id": "J0268-2", "text": "mixer M3: had a look at cplg, fond worn", "labels": ["T019"], "group": "J0268", "meta": {"machine": "mixer M3", "kind": "single", "variants": ["had a look at", "cplg"], "typo": true}}
+{"id": "J0268-3", "text": "mixer M3: patched up wiring running ok", "labels": ["T060"], "group": "J0268", "meta": {"machine": "mixer M3", "kind": "single", "variants": ["patched up", "wiring"], "typo": false}}
+{"id": "J0268-4", "text": "hyd hose leaking", "labels": [], "group": "J0268", "meta": {"machine": "mixer M3", "kind": "observation", "typo": false}}
+{"id": "J0268-5", "text": "mixer M3: tested sol coil", "labels": ["T038"], "group": "J0268", "meta": {"machine": "mixer M3", "kind": "single", "variants": ["tested", "sol coil"], "typo": false}}
+{"id": "J0269-1", "text": "played with belt on press 2", "labels": ["T008"], "group": "J0269", "meta": {"machine": "press 2", "kind": "vague", "typo": false}}
+{"id": "J0269-2", "text": "press 2 - put in new contactor + chkd the conv", "labels": ["T057", "T065"], "group": "J0269", "meta": {"machine": "press 2", "kind": "multi", "typo": false}}
+{"id": "J0270-1", "text": "CV-12: repaired pmp - ok now", "labels": ["T029"], "group": "J0270", "meta": {"machine": "CV-12", "kind": "single", "variants": ["repaired", "pmp"], "typo": false}}
+{"id": "J0270-2", "text": "CV-12: set up chn - ok now", "labels": ["T012"], "group": "J0270", "meta": {"machine": "CV-12", "kind": "single", "variants": ["set up", "chn"], "typo": false}}
+{"id": "J0271-1", "text": "changed the cable", "labels": ["T059"], "group": "J0271", "meta": {"machine": "filler", "kind": "single", "variants": ["changed", "cable"], "typo": false}}
+{"id": "J0271-2", "text": "pump seal swapped, found worn", "labels": ["T004"], "group": "J0271", "meta": {"machine": "filler", "kind": "single", "variants": ["swapped", "pump seal"], "typo": false}}
+{"id": "J0272-1", "text": "line 3: pathced up hose then replaced", "labels": ["T039", "T040"], "group": "J0272", "meta": {"machine": "line 3", "kind": "multi", "typo": true}}
+{"id": "J0272-2", "text": "line 3 - had a look at it - ok now", "labels": ["T009"], "group": "J0272", "meta": {"machine": "line 3", "kind": "implicit", "variants": ["had a look at", "it"], "typo": false}}
+{"id": "J0273-1", "text": "did paperwork", "labels": [], "group": "J0273", "meta": {"machine": "filler", "kind": "out_of_catalogue", "typo": false}}
+{"id": "J0273-2", "text": "test ran the soolenoid - ok now", "labels": ["T038"], "group": "J0273", "meta": {"machine": "filler", "kind": "single", "variants": ["test ran", "solenoid"], "typo": true}}
+{"id": "J0274-1", "text": "v belts requires check - parts on order", "labels": [], "group": "J0274", "meta": {"machine": "chiller", "kind": "not_done", "typo": false}}
+{"id": "J0274-2", "text": "tc requires swap - parts on order", "labels": [], "group": "J0274", "meta": {"machine": "chiller", "kind": "not_done", "typo": false}}
+{"id": "J0274-3", "text": "sprocket wheel repl, cleaned out impeller on chiller", "labels": ["T014", "T032"], "group": "J0274", "meta": {"machine": "chiller", "kind": "multi", "typo": false}}
+{"id": "J0275-1", "text": "press 2: renewed filter", "labels": ["T041"], "group": "J0275", "meta": {"machine": "press 2", "kind": "single", "variants": ["renewed", "filter"], "typo": false}}
+{"id": "J0275-2", "text": "press 2 - chngd reducer - ok now", "labels": ["T024"], "group": "J0275", "meta": {"machine": "press 2", "kind": "single", "variants": ["chngd", "reducer"], "typo": false}}
+{"id": "J0275-3", "text": "press 2 - realigned v belts and swapped", "labels": ["T007", "T010"], "group": "J0275", "meta": {"machine": "press 2", "kind": "multi", "typo": false}}
+{"id": "J0276-1", "text": "cyl tweaked + fixed up", "labels": ["T047", "T048"], "group": "J0276", "meta": {"machine": "filler", "kind": "multi", "typo": false}}
+{"id": "J0276-2", "text": "c/o the mtr", "labels": ["T020"], "group": "J0276", "meta": {"machine": "filler", "kind": "single", "variants": ["c/o", "mtr"], "typo": false}}
+{"id": "J0276-3", "text": "topped off the brg grease, found worn", "labels": ["T075"], "group": "J0276", "meta": {"machine": "filler", "kind": "single", "variants": ["topped off", "brg grease"], "typo": false}}
+{"id": "J0276-4", "text": "filler - function tested prox switch then set up", "labels": ["T050", "T052"], "group": "J0276", "meta": {"machine": "filler", "kind": "multi", "typo": false}}
+{"id": "J0276-5", "text": "test ran contactor (urgent)", "labels": ["T058"], "group": "J0276", "meta": {"machine": "filler", "kind": "single", "variants": ["test ran", "contactor"], "typo": false}}
+{"id": "J0277-1", "text": "line 2 - replaced contactor, tsted ok", "labels": ["T057"], "group": "J0277", "meta": {"machine": "line 2", "kind": "single", "variants": ["replaced", "contactor"], "typo": true}}
+{"id": "J0277-2", "text": "line 2 vibration high", "labels": [], "group": "J0277", "meta": {"machine": "line 2", "kind": "observation", "typo": false}}
+{"id": "J0277-3", "text": "mech seal had a look at then reconditoined gbox", "labels": ["T005", "T025"], "group": "J0277", "meta": {"machine": "line 2", "kind": "multi", "typo": true}}
+{"id": "J0277-4", "text": "line 2 - mended cover, tested ok", "labels": ["T069"], "group": "J0277", "meta": {"machine": "line 2", "kind": "single", "variants": ["mended", "cover"], "typo": false}}
+{"id": "J0278-1", "text": "torqued covver - ok now", "labels": ["T070"], "group": "J0278", "meta": {"machine": "labeller", "kind": "single", "variants": ["torqued", "cover"], "typo": true}}
+{"id": "J0278-2", "text": "c/o the drive end bearing as per PM", "labels": ["T001"], "group": "J0278", "meta": {"machine": "labeller", "kind": "single", "variants": ["c/o", "drive end bearing"], "typo": false}}
+{"id": "J0279-1", "text": "chn c/o, tested ok", "labels": ["T011"], "group": "J0279", "meta": {"machine": "boiler feed", "kind": "single", "variants": ["c/o", "chn"], "typo": false}}
+{"id": "J0279-2", "text": "boiler feed - checekd spider + renewed", "labels": ["T017", "T019"], "group": "J0279", "meta": {"machine": "boiler feed", "kind": "multi", "typo": true}}
+{"id": "J0279-3", "text": "replaced vlv", "labels": ["T033"], "group": "J0279", "meta": {"machine": "boiler feed", "kind": "single", "variants": ["replaced", "vlv"], "typo": false}}
+{"id": "J0279-4", "text": "spray jet swapped, found worn", "labels": ["T043"], "group": "J0279", "meta": {"machine": "boiler feed", "kind": "single", "variants": ["swapped", "spray jet"], "typo": false}}
+{"id": "J0279-5", "text": "boiler feed: lnied up cplg, looked over", "labels": ["T018", "T019"], "group": "J0279", "meta": {"machine": "boiler feed", "kind": "multi", "typo": true}}
+{"id": "J0280-1", "text": "re-calibrated the temp probe + swapped", "labels": ["T055", "T056"], "group": "J0280", "meta": {"machine": "P-101", "kind": "multi", "typo": false}}
+{"id": "J0280-2", "text": "pump fixed running ok", "labels": ["T029"], "group": "J0280", "meta": {"machine": "P-101", "kind": "single", "variants": ["fixed", "pump"], "typo": false}}
+{"id": "J0280-3", "text": "zeroed it", "labels": ["T056"], "group": "J0280", "meta": {"machine": "P-101", "kind": "implicit", "variants": ["zeroed", "it"], "typo": false}}
+{"id": "J0280-4", "text": "P-101: inspected power lead - ok now", "labels": ["T061"], "group": "J0280", "meta": {"machine": "P-101", "kind": "single", "variants": ["inspected", "power lead"], "typo": false}}
+{"id": "J0281-1", "text": "AHU-4 - repl bushes (urgent)", "labels": ["T071"], "group": "J0281", "meta": {"machine": "AHU-4", "kind": "single", "variants": ["repl", "bushes"], "typo": false}}
+{"id": "J0281-2", "text": "washed belt line running ok", "labels": ["T066"], "group": "J0281", "meta": {"machine": "AHU-4", "kind": "single", "variants": ["washed", "belt line"], "typo": false}}
+{"id": "J0281-3", "text": "AHU-4: swapped hydraulic line, patched up", "labels": ["T039", "T040"], "group": "J0281", "meta": {"machine": "AHU-4", "kind": "multi", "typo": false}}
+{"id": "J0282-1", "text": "c/o cog (urgent)", "labels": ["T014"], "group": "J0282", "meta": {"machine": "line 3", "kind": "single", "variants": ["c/o", "cog"], "typo": false}}
+{"id": "J0282-2", "text": "globe repl running ok", "labels": ["T062"], "group": "J0282", "meta": {"machine": "line 3", "kind": "single", "variants": ["repl", "globe"], "typo": false}}
+{"id": "J0283-1", "text": "labeller - clened out conv", "labels": ["T066"], "group": "J0283", "meta": {"machine": "labeller", "kind": "single", "variants": ["cleaned out", "conv"], "typo": true}}
+{"id": "J0283-2", "text": "gearbox making noise", "labels": [], "group": "J0283", "meta": {"machine": "labeller", "kind": "observation", "typo": false}}
+{"id": "J0284-1", "text": "aligned the coupling, tested ok", "labels": ["T018"], "group": "J0284", "meta": {"machine": "CV-12", "kind": "single", "variants": ["aligned", "coupling"], "typo": false}}
+{"id": "J0284-2", "text": "ran up coil - ok now", "labels": ["T038"], "group": "J0284", "meta": {"machine": "CV-12", "kind": "single", "variants": ["ran up", "coil"], "typo": false}}
+{"id": "J0284-3", "text": "CV-12: added brg grease - ok now", "labels": ["T075"], "group": "J0284", "meta": {"machine": "CV-12", "kind": "single", "variants": ["added", "brg grease"], "typo": false}}
+{"id": "J0285-1", "text": "CV-7: chngd sheave - ok now", "labels": ["T015"], "group": "J0285", "meta": {"machine": "CV-7", "kind": "single", "variants": ["chngd", "sheave"], "typo": false}}
+{"id": "J0285-2", "text": "pulley laser aligned", "labels": ["T016"], "group": "J0285", "meta": {"machine": "CV-7", "kind": "single", "variants": ["laser aligned", "pulley"], "typo": false}}
+{"id": "J0285-3", "text": "CV-7: reconditioned drive motor, tested ok", "labels": ["T021"], "group": "J0285", "meta": {"machine": "CV-7", "kind": "single", "variants": ["reconditioned", "drive motor"], "typo": false}}
+{"id": "J0285-4", "text": "pully to be swapped next shift", "labels": [], "group": "J0285", "meta": {"machine": "CV-7", "kind": "not_done", "typo": false}}
+{"id": "J0285-5", "text": "CV-7: replaced hyd hose (urgent)", "labels": ["T039"], "group": "J0285", "meta": {"machine": "CV-7", "kind": "single", "variants": ["replaced", "hyd hose"], "typo": false}}
+{"id": "J0286-1", "text": "inspected pump seal on mixer M3, tested ok", "labels": ["T005"], "group": "J0286", "meta": {"machine": "mixer M3", "kind": "single", "variants": ["inspected", "pump seal"], "typo": false}}
+{"id": "J0286-2", "text": "changed roller on mixer M3", "labels": ["T063"], "group": "J0286", "meta": {"machine": "mixer M3", "kind": "single", "variants": ["changed", "roller"], "typo": false}}
+{"id": "J0286-3", "text": "mixer M3 - inspected brng as per PM", "labels": ["T003"], "group": "J0286", "meta": {"machine": "mixer M3", "kind": "single", "variants": ["inspected", "brng"], "typo": false}}
+{"id": "J0287-1", "text": "dealt with guard on AHU-4", "labels": ["T069"], "group": "J0287", "meta": {"machine": "AHU-4", "kind": "vague", "typo": false}}
+{"id": "J0287-2", "text": "AHU-4: lubriated bush, c/o", "labels": ["T071", "T072"], "group": "J0287", "meta": {"machine": "AHU-4", "kind": "multi", "typo": true}}
+{"id": "J0287-3", "text": "cleaned out the strainer", "labels": ["T042"], "group": "J0287", "meta": {"machine": "AHU-4", "kind": "single", "variants": ["cleaned out", "strainer"], "typo": false}}
+{"id": "J0287-4", "text": "mesh guard tightened runing ok", "labels": ["T070"], "group": "J0287", "meta": {"machine": "AHU-4", "kind": "single", "variants": ["tightened", "mesh guard"], "typo": true}}
+{"id": "J0287-5", "text": "v belst aligned (urgent)", "labels": ["T010"], "group": "J0287", "meta": {"machine": "AHU-4", "kind": "single", "variants": ["aligned", "v belts"], "typo": true}}
+{"id": "J0288-1", "text": "line 2 - mended it", "labels": ["T040"], "group": "J0288", "meta": {"machine": "line 2", "kind": "implicit", "variants": ["mended", "it"], "typo": false}}
+{"id": "J0288-2", "text": "line 2 - changed drive belt", "labels": ["T007"], "group": "J0288", "meta": {"machine": "line 2", "kind": "single", "variants": ["changed", "drive belt"], "typo": false}}
+{"id": "J0288-3", "text": "toolbox talk", "labels": [], "group": "J0288", "meta": {"machine": "line 2", "kind": "out_of_catalogue", "typo": false}}
+{"id": "J0288-4", "text": "line 2 - chkd belt then re-tensioned", "labels": ["T008", "T009"], "group": "J0288", "meta": {"machine": "line 2", "kind": "multi", "typo": false}}
+{"id": "J0288-5", "text": "sapped prox on line 2, tested ok", "labels": ["T049"], "group": "J0288", "meta": {"machine": "line 2", "kind": "single", "variants": ["swapped", "prox"], "typo": true}}
+{"id": "J0289-1", "text": "labeller - laser aligned sheave - ok now", "labels": ["T016"], "group": "J0289", "meta": {"machine": "labeller", "kind": "single", "variants": ["laser aligned", "sheave"], "typo": false}}
+{"id": "J0290-1", "text": "topped off gearbox oil", "labels": ["T074"], "group": "J0290", "meta": {"machine": "press 2", "kind": "single", "variants": ["topped off", "gearbox oil"], "typo": false}}
+{"id": "J0291-1", "text": "added grease + palletiser: re-tensioned sensr", "labels": ["T050", "T075"], "group": "J0291", "meta": {"machine": "palletiser", "kind": "multi", "typo": false}}
+{"id": "J0291-2", "text": "laser aligend coupling running ok", "labels": ["T018"], "group": "J0291", "meta": {"machine": "palletiser", "kind": "single", "variants": ["laser aligned", "coupling"], "typo": true}}
+{"id": "J0291-3", "text": "pmp leaking", "labels": [], "group": "J0291", "meta": {"machine": "palletiser", "kind": "observation", "typo": false}}
+{"id": "J0292-1", "text": "lubricated the bearing as per PM", "labels": ["T002"], "group": "J0292", "meta": {"machine": "boiler feed", "kind": "single", "variants": ["lubricated", "bearing"], "typo": false}}
+{"id": "J0292-2", "text": "filters blew out", "labels": ["T042"], "group": "J0292", "meta": {"machine": "boiler feed", "kind": "single", "variants": ["blew out", "filters"], "typo": false}}
+{"id": "J0292-3", "text": "boiler feed: repl pulse encoder (urgent)", "labels": ["T053"], "group": "J0292", "meta": {"machine": "boiler feed", "kind": "single", "variants": ["repl", "pulse encoder"], "typo": false}}
+{"id": "J0292-4", "text": "sheave replcaed - ok now", "labels": ["T015"], "group": "J0292", "meta": {"machine": "boiler feed", "kind": "single", "variants": ["replaced", "sheave"], "typo": true}}
+{"id": "J0293-1", "text": "chngd it on boiler feed running ok", "labels": ["T014"], "group": "J0293", "meta": {"machine": "boiler feed", "kind": "implicit", "variants": ["chngd", "it"], "typo": false}}
+{"id": "J0293-2", "text": "repl box on boiler feed", "labels": ["T024"], "group": "J0293", "meta": {"machine": "boiler feed", "kind": "single", "variants": ["repl", "box"], "typo": false}}
+{"id": "J0293-3", "text": "boiler feed - inspected pump seal runniing ok", "labels": ["T005"], "group": "J0293", "meta": {"machine": "boiler feed", "kind": "single", "variants": ["inspected", "pump seal"], "typo": true}}
+{"id": "J0294-1", "text": "repl globe on P-204 then P-204 - fixed up guard", "labels": ["T062", "T069"], "group": "J0294", "meta": {"machine": "P-204", "kind": "multi", "typo": false}}
+{"id": "J0294-2", "text": "P-204: function tested starter running ok", "labels": ["T058"], "group": "J0294", "meta": {"machine": "P-204", "kind": "single", "variants": ["function tested", "starter"], "typo": false}}
+{"id": "J0294-3", "text": "nozzle c/o, found worn", "labels": ["T043"], "group": "J0294", "meta": {"machine": "P-204", "kind": "single", "variants": ["c/o", "nozzle"], "typo": false}}
+{"id": "J0294-4", "text": "fitted new cog (urgent)", "labels": ["T014"], "group": "J0294", "meta": {"machine": "P-204", "kind": "single", "variants": ["fitted new", "cog"], "typo": false}}
+{"id": "J0294-5", "text": "washed pump impelller", "labels": ["T032"], "group": "J0294", "meta": {"machine": "P-204", "kind": "single", "variants": ["washed", "pump impeller"], "typo": true}}
+{"id": "J0295-1", "text": "rebuilt motor (urgent)", "labels": ["T021"], "group": "J0295", "meta": {"machine": "line 2", "kind": "single", "variants": ["rebuilt", "motor"], "typo": false}}
+{"id": "J0295-2", "text": "strainer cleaned, c/o", "labels": ["T041", "T042"], "group": "J0295", "meta": {"machine": "line 2", "kind": "multi", "typo": false}}
+{"id": "J0296-1", "text": "AHU-4 - looked over bearings", "labels": ["T003"], "group": "J0296", "meta": {"machine": "AHU-4", "kind": "single", "variants": ["looked over", "bearings"], "typo": false}}
+{"id": "J0296-2", "text": "swapped the hyd hose", "labels": ["T039"], "group": "J0296", "meta": {"machine": "AHU-4", "kind": "single", "variants": ["swapped", "hyd hose"], "typo": false}}
+{"id": "J0296-3", "text": "torqued guard, tested ok", "labels": ["T070"], "group": "J0296", "meta": {"machine": "AHU-4", "kind": "single", "variants": ["torqued", "guard"], "typo": false}}
+{"id": "J0297-1", "text": "re-calibrated thermocouple + repl", "labels": ["T055", "T056"], "group": "J0297", "meta": {"machine": "mixer M3", "kind": "multi", "typo": false}}
+{"id": "J0297-2", "text": "swapped encoder on mixer M3", "labels": ["T053"], "group": "J0297", "meta": {"machine": "mixer M3", "kind": "single", "variants": ["swapped", "encoder"], "typo": false}}
+{"id": "J0297-3", "text": "c/o relay on mixer M3 running ok", "labels": ["T057"], "group": "J0297", "meta": {"machine": "mixer M3", "kind": "single", "variants": ["c/o", "relay"], "typo": false}}
+{"id": "J0298-1", "text": "P-204: tightened guard", "labels": ["T070"], "group": "J0298", "meta": {"machine": "P-204", "kind": "single", "variants": ["tightened", "guard"], "typo": false}}
+{"id": "J0298-2", "text": "P-204: checked reducer", "labels": ["T026"], "group": "J0298", "meta": {"machine": "P-204", "kind": "single", "variants": ["checked", "reducer"], "typo": false}}
+{"id": "J0299-1", "text": "hyd hose leaking", "labels": [], "group": "J0299", "meta": {"machine": "P-101", "kind": "observation", "typo": false}}
+{"id": "J0299-2", "text": "lubricated chn on P-101 and spanned vaalve", "labels": ["T013", "T035"], "group": "J0299", "meta": {"machine": "P-101", "kind": "multi", "typo": true}}
+{"id": "J0299-3", "text": "P-101 - washed impelller", "labels": ["T032"], "group": "J0299", "meta": {"machine": "P-101", "kind": "single", "variants": ["washed", "impelller"], "typo": false}}
+{"id": "J0299-4", "text": "P-101 - replaced rollers + P-101 - function tested pump", "labels": ["T030", "T063"], "group": "J0299", "meta": {"machine": "P-101", "kind": "multi", "typo": false}}
+{"id": "J0299-5", "text": "fixed up cover (urgent)", "labels": ["T069"], "group": "J0299", "meta": {"machine": "P-101", "kind": "single", "variants": ["fixed up", "cover"], "typo": false}}
+{"id": "J0300-1", "text": "boiler feed - chngd seal - ok now", "labels": ["T004"], "group": "J0300", "meta": {"machine": "boiler feed", "kind": "single", "variants": ["chngd", "seal"], "typo": false}}
+{"id": "J0300-2", "text": "boiler feed: changed air ram", "labels": ["T046"], "group": "J0300", "meta": {"machine": "boiler feed", "kind": "single", "variants": ["changed", "air ram"], "typo": false}}
+{"id": "J0301-1", "text": "c/o the cog", "labels": ["T014"], "group": "J0301", "meta": {"machine": "line 3", "kind": "single", "variants": ["c/o", "cog"], "typo": false}}
+{"id": "J0301-2", "text": "line 3: replaced beacon (urgent)", "labels": ["T062"], "group": "J0301", "meta": {"machine": "line 3", "kind": "single", "variants": ["replaced", "beacon"], "typo": false}}
+{"id": "J0301-3", "text": "sheave laser aligned (urgent)", "labels": ["T016"], "group": "J0301", "meta": {"machine": "line 3", "kind": "single", "variants": ["laser aligned", "sheave"], "typo": false}}
+{"id": "J0302-1", "text": "did paperwrok", "labels": [], "group": "J0302", "meta": {"machine": "labeller", "kind": "out_of_catalogue", "typo": true}}
+{"id": "J0302-2", "text": "housekeeping in plant room", "labels": [], "group": "J0302", "meta": {"machine": "labeller", "kind": "out_of_catalogue", "typo": false}}
+{"id": "J0303-1", "text": "line 3 - put in new power lead then inspected", "labels": ["T059", "T061"], "group": "J0303", "meta": {"machine": "line 3", "kind": "multi", "typo": false}}
+{"id": "J0304-1", "text": "lamp replaced, found worn", "labels": ["T062"], "group": "J0304", "meta": {"machine": "palletiser", "kind": "single", "variants": ["replaced", "lamp"], "typo": false}}
+{"id": "J0304-2", "text": "inspected coupling, found worn", "labels": ["T019"], "group": "J0304", "meta": {"machine": "palletiser", "kind": "single", "variants": ["inspected", "coupling"], "typo": false}}
+{"id": "J0304-3", "text": "gland requirres swap - parts on order", "labels": [], "group": "J0304", "meta": {"machine": "palletiser", "kind": "not_done", "typo": true}}
+{"id": "J0305-1", "text": "test ran sol coil as per PM", "labels": ["T038"], "group": "J0305", "meta": {"machine": "CV-12", "kind": "single", "variants": ["test ran", "sol coil"], "typo": false}}
+{"id": "J0306-1", "text": "P-204 - filled brg grease, encoder c/o", "labels": ["T053", "T075"], "group": "J0306", "meta": {"machine": "P-204", "kind": "multi", "typo": false}}
+{"id": "J0306-2", "text": "P-204 - put in new bushes (urgent)", "labels": ["T071"], "group": "J0306", "meta": {"machine": "P-204", "kind": "single", "variants": ["put in new", "bushes"], "typo": false}}
+{"id": "J0306-3", "text": "P-204 tripped again", "labels": [], "group": "J0306", "meta": {"machine": "P-204", "kind": "observation", "typo": false}}
+{"id": "J0306-4", "text": "replaced bearing - ok now", "labels": ["T001"], "group": "J0306", "meta": {"machine": "P-204", "kind": "single", "variants": ["replaced", "bearing"], "typo": false}}
+{"id": "J0307-1", "text": "wasshed conv", "labels": ["T066"], "group": "J0307", "meta": {"machine": "P-204", "kind": "single", "variants": ["washed", "conv"], "typo": true}}
+{"id": "J0307-2", "text": "spider to be chkd next shift", "labels": [], "group": "J0307", "meta": {"machine": "P-204", "kind": "not_done", "typo": false}}
+{"id": "J0308-1", "text": "solenoid to be put in new next shift", "labels": [], "group": "J0308", "meta": {"machine": "filler", "kind": "not_done", "typo": false}}
+{"id": "J0308-2", "text": "reconditioned drive motor - ok now", "labels": ["T021"], "group": "J0308", "meta": {"machine": "filler", "kind": "single", "variants": ["reconditioned", "drive motor"], "typo": false}}
+{"id": "J0308-3", "text": "function tested valve on filler, tested ok", "labels": ["T036"], "group": "J0308", "meta": {"machine": "filler", "kind": "single", "variants": ["function tested", "valve"], "typo": false}}
+{"id": "J0308-4", "text": "replaced sheave on filler, tested ok", "labels": ["T015"], "group": "J0308", "meta": {"machine": "filler", "kind": "single", "variants": ["replaced", "sheave"], "typo": false}}
+{"id": "J0309-1", "text": "ordered spares for P-204", "labels": [], "group": "J0309", "meta": {"machine": "P-204", "kind": "out_of_catalogue", "typo": false}}
+{"id": "J0309-2", "text": "P-204: chngd light running ok", "labels": ["T062"], "group": "J0309", "meta": {"machine": "P-204", "kind": "single", "variants": ["chngd", "light"], "typo": false}}
+{"id": "J0309-3", "text": "put in new vlv on P-204", "labels": ["T033"], "group": "J0309", "meta": {"machine": "P-204", "kind": "single", "variants": ["put in new", "vlv"], "typo": false}}
+{"id": "J0309-4", "text": "added grease", "labels": ["T075"], "group": "J0309", "meta": {"machine": "P-204", "kind": "single", "variants": ["added", "grease"], "typo": false}}
+{"id": "J0310-1", "text": "AHU-4 - put in new gland", "labels": ["T004"], "group": "J0310", "meta": {"machine": "AHU-4", "kind": "single", "variants": ["put in new", "gland"], "typo": false}}
+{"id": "J0310-2", "text": "sheave laser aligned running ok", "labels": ["T016"], "group": "J0310", "meta": {"machine": "AHU-4", "kind": "single", "variants": ["laser aligned", "sheave"], "typo": false}}
+{"id": "J0311-1", "text": "mixer M3 - replaced temp probe, tested ok", "labels": ["T055"], "group": "J0311", "meta": {"machine": "mixer M3", "kind": "single", "variants": ["replaced", "temp probe"], "typo": false}}
+{"id": "J0312-1", "text": "lined up spider then drive cahin lubed", "labels": ["T013", "T018"], "group": "J0312", "meta": {"machine": "labeller", "kind": "multi", "typo": true}}
+{"id": "J0312-2", "text": "aligned belt + chngd", "labels": ["T007", "T010"], "group": "J0312", "meta": {"machine": "labeller", "kind": "multi", "typo": false}}
+{"id": "J0312-3", "text": "light repl + fixed up valve on labeller", "labels": ["T034", "T062"], "group": "J0312", "meta": {"machine": "labeller", "kind": "multi", "typo": false}}
+{"id": "J0312-4", "text": "tained new apprentice", "labels": [], "group": "J0312", "meta": {"machine": "labeller", "kind": "out_of_catalogue", "typo": true}}
+{"id": "J0313-1", "text": "swapped the chn", "labels": ["T011"], "group": "J0313", "meta": {"machine": "filler", "kind": "single", "variants": ["swapped", "chn"], "typo": false}}
+{"id": "J0313-2", "text": "fitted new gearbox oil, tested ok", "labels": ["T073"], "group": "J0313", "meta": {"machine": "filler", "kind": "single", "variants": ["fitted new", "gearbox oil"], "typo": false}}
+{"id": "J0313-3", "text": "patched up the wiring - ok now", "labels": ["T060"], "group": "J0313", "meta": {"machine": "filler", "kind": "single", "variants": ["patched up", "wiring"], "typo": false}}
+{"id": "J0313-4", "text": "fitted new bushing - ok now", "labels": ["T071"], "group": "J0313", "meta": {"machine": "filler", "kind": "single", "variants": ["fitted new", "bushing"], "typo": false}}
+{"id": "J0314-1", "text": "calibrated cv on line 3 (urgent)", "labels": ["T035"], "group": "J0314", "meta": {"machine": "line 3", "kind": "single", "variants": ["calibrated", "cv"], "typo": false}}
+{"id": "J0314-2", "text": "oil renewed", "labels": ["T073"], "group": "J0314", "meta": {"machine": "line 3", "kind": "single", "variants": ["renewed", "oil"], "typo": false}}
+{"id": "J0314-3", "text": "chn to be c/o next shift", "labels": [], "group": "J0314", "meta": {"machine": "line 3", "kind": "not_done", "typo": false}}
+{"id": "J0314-4", "text": "inspected reducer on line 3 - ok now", "labels": ["T026"], "group": "J0314", "meta": {"machine": "line 3", "kind": "single", "variants": ["inspected", "reducer"], "typo": false}}
+{"id": "J0315-1", "text": "globe chngd, encoder zeroed", "labels": ["T054", "T062"], "group": "J0315", "meta": {"machine": "filler", "kind": "multi", "typo": false}}
+{"id": "J0315-2", "text": "replaced the box, tested ok", "labels": ["T024"], "group": "J0315", "meta": {"machine": "filler", "kind": "single", "variants": ["replaced", "box"], "typo": false}}
+{"id": "J0315-3", "text": "c/o gearbox oil", "labels": ["T073"], "group": "J0315", "meta": {"machine": "filler", "kind": "single", "variants": ["c/o", "gearbox oil"], "typo": false}}
+{"id": "J0316-1", "text": "brng inspected", "labels": ["T003"], "group": "J0316", "meta": {"machine": "CV-7", "kind": "single", "variants": ["inspected", "brng"], "typo": false}}
+{"id": "J0316-2", "text": "oiled the bshing (urgent)", "labels": ["T072"], "group": "J0316", "meta": {"machine": "CV-7", "kind": "single", "variants": ["oiled", "bushing"], "typo": true}}
+{"id": "J0317-1", "text": "encoder chnged (urgent)", "labels": ["T053"], "group": "J0317", "meta": {"machine": "filler", "kind": "single", "variants": ["changed", "encoder"], "typo": true}}
+{"id": "J0317-2", "text": "swapped the oil, tested ok", "labels": ["T073"], "group": "J0317", "meta": {"machine": "filler", "kind": "single", "variants": ["swapped", "oil"], "typo": false}}
+{"id": "J0318-1", "text": "tweaked belt - ok now", "labels": ["T008"], "group": "J0318", "meta": {"machine": "P-101", "kind": "single", "variants": ["tweaked", "belt"], "typo": false}}
+{"id": "J0318-2", "text": "P-101 - fitted new sol coil - ok now", "labels": ["T037"], "group": "J0318", "meta": {"machine": "P-101", "kind": "single", "variants": ["fitted new", "sol coil"], "typo": false}}
+{"id": "J0318-3", "text": "washed belt line, P-101 - had a look at seal", "labels": ["T005", "T066"], "group": "J0318", "meta": {"machine": "P-101", "kind": "multi", "typo": false}}
+{"id": "J0318-4", "text": "chngd beacon", "labels": ["T062"], "group": "J0318", "meta": {"machine": "P-101", "kind": "single", "variants": ["chngd", "beacon"], "typo": false}}
+{"id": "J0318-5", "text": "laser aligned it, found worn", "labels": ["T016"], "group": "J0318", "meta": {"machine": "P-101", "kind": "implicit", "variants": ["laser aligned", "it"], "typo": false}}
+{"id": "J0319-1", "text": "c/o power lead on P-101, found worn", "labels": ["T059"], "group": "J0319", "meta": {"machine": "P-101", "kind": "single", "variants": ["c/o", "power lead"], "typo": false}}
+{"id": "J0319-2", "text": "chngd globe on P-101 then lined up pulley", "labels": ["T016", "T062"], "group": "J0319", "meta": {"machine": "P-101", "kind": "multi", "typo": false}}
+{"id": "J0319-3", "text": "P-101: swapped e motor as per PM", "labels": ["T020"], "group": "J0319", "meta": {"machine": "P-101", "kind": "single", "variants": ["swapped", "e motor"], "typo": false}}
+{"id": "J0319-4", "text": "put in new seal, ran up mtr", "labels": ["T004", "T023"], "group": "J0319", "meta": {"machine": "P-101", "kind": "multi", "typo": false}}

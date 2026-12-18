@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="250" viewBox="0 0 1000 250" role="img" aria-label="Maintenance task retrieval: short technician descriptions matched to a controlled catalogue">
+<title>Maintenance task retrieval: short technician descriptions matched to a controlled catalogue</title>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#12293A"/><stop offset="1" stop-color="#1C3542"/></linearGradient>
+<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1" fill="#FFFFFF" fill-opacity="0.045"/></pattern>
+<marker id="a-79AFC4" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#79AFC4"/></marker><marker id="a-E2B076" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#E2B076"/></marker><marker id="a-87A2AF" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#87A2AF"/></marker><marker id="a-D98A74" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#D98A74"/></marker><marker id="a-8DBE9B" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#8DBE9B"/></marker>
+</defs>
+<rect width="1000" height="250" rx="18" fill="url(#bg)"/>
+<rect width="1000" height="250" rx="18" fill="url(#dots)"/>
+<rect x="32" y="30" width="22" height="3" rx="1.5" fill="#E2B076"/>
+<text x="64.0" y="36.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#E2B076" text-anchor="start" letter-spacing="1.6">EXPLORATORY STUDY</text>
+<text x="32.0" y="66.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#FFFFFF" text-anchor="start">Hybrid retrieval for maintenance task identification</text>
+<text x="32.0" y="96.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#D5E1E7" text-anchor="start">From short, informal technical descriptions to a short list of catalogue</text>
+<text x="32.0" y="117.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#D5E1E7" text-anchor="start">entries, a clarification question, or no suggestion. A person always decides.</text>
+<rect x="32.0" y="150.0" width="300.0" height="70.0" rx="14" fill="#FFFFFF" fill-opacity="0.025" stroke="#2B4A59" stroke-width="1.2"/>
+<text x="48.0" y="176.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#87A2AF" text-anchor="start" letter-spacing="1.3">TECHNICIAN WRITES</text>
+<text x="48.0" y="202.0" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="15" font-weight="400" fill="#FFFFFF" text-anchor="start">c/o brg on P-101 + greased</text>
+<line x1="340.0" y1="185.0" x2="395.0" y2="185.0" stroke="#E2B076" stroke-width="1.6" marker-end="url(#a-E2B076)"/>
+<rect x="400.0" y="140.0" width="250.0" height="90.0" rx="14" fill="#FFFFFF" fill-opacity="0.025" stroke="#2B4A59" stroke-width="1.2"/>
+<rect x="414.0" y="150.0" width="222.0" height="21.0" rx="10.5" fill="#E2B076" fill-opacity="0.14" stroke="#E2B076" stroke-width="1.1"/>
+<text x="525.0" y="164.6" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#E2B076" text-anchor="middle">vocabulary</text>
+<rect x="414.0" y="176.0" width="222.0" height="21.0" rx="10.5" fill="#8DBE9B" fill-opacity="0.14" stroke="#8DBE9B" stroke-width="1.1"/>
+<text x="525.0" y="190.6" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#8DBE9B" text-anchor="middle">activity-object frames</text>
+<rect x="414.0" y="202.0" width="222.0" height="21.0" rx="10.5" fill="#79AFC4" fill-opacity="0.14" stroke="#79AFC4" stroke-width="1.1"/>
+<text x="525.0" y="216.6" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#79AFC4" text-anchor="middle">BM25 · char n-grams</text>
+<line x1="658.0" y1="185.0" x2="713.0" y2="185.0" stroke="#E2B076" stroke-width="1.6" marker-end="url(#a-E2B076)"/>
+<rect x="718.0" y="140.0" width="250.0" height="90.0" rx="14" fill="#FFFFFF" fill-opacity="0.025" stroke="#2B4A59" stroke-width="1.2"/>
+<text x="734.0" y="164.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#FFFFFF" text-anchor="start">1  Rolling bearing replacement</text>
+<text x="734.0" y="186.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#FFFFFF" text-anchor="start">2  Lubrication of rolling bearing</text>
+<text x="734.0" y="212.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#9BB0BB" text-anchor="start" font-style="italic">no entry is preselected</text>
+</svg>

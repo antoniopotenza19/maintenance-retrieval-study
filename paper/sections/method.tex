@@ -1,0 +1,173 @@
+\section{Method}
+\label{sec:method}
+
+The system has three layers, kept apart so that each can be evaluated on its own (Figure~\ref{fig:pipeline}). A \emph{retriever} produces a ranked list of candidates from one or more channels. A \emph{policy} decides what to show. An optional \emph{reranker} may permute the proposals.
+
+\begin{figure}[htb]
+\centering
+\begin{tikzpicture}[
+    stg/.style={box, text width=3.05cm, minimum height=3.5cm, anchor=north, align=left},
+    hd/.style={font=\small\bfseries, text=cAmber}]
+  \node[stg] (norm) at (0,0) {{\color{cAmber}\textbf{1 Normalise}}\\[3pt] lower case, accents, separators; stop words (negations kept); vocabulary maps variants to canonical terms};
+  \node[stg] (ret) at (4.0,0) {{\color{cAmber}\textbf{2 Retrieve}}\\[3pt] BM25, TF-IDF or char 3--5-grams over titles, aliases, memory; structured matcher on frames};
+  \node[stg] (fuse) at (8.0,0) {{\color{cAmber}\textbf{3 Fuse}}\\[3pt] Reciprocal Rank Fusion, $k=60$; ranks only, no score calibration};
+  \node[stg] (dec) at (12.0,0) {{\color{cAmber}\textbf{4 Decide}}\\[3pt] truncate to at most 3; abstain; or ask one question; nothing preselected};
+  \foreach \a/\b in {norm/ret, ret/fuse, fuse/dec}
+    \draw[arrow] ($(\a.north east)+(0,-1.7)$) -- ($(\b.north west)+(0,-1.7)$);
+  \node[box, fill=white, text width=5.6cm, align=center, anchor=north] (rr) at (8.0,-3.9) {{\color{cAmber}\textbf{optional rerank}}: permute the proposals, never add or drop one};
+  \draw[arrow, dashed] (dec.south) |- (rr.east);
+\end{tikzpicture}
+\caption{Pipeline. Every configuration in the study is one combination of these blocks: which channels, which knowledge sources, which policy.}
+\label{fig:pipeline}
+\end{figure}
+
+\subsection{Normalisation and technical vocabulary}
+
+Text is lower-cased, accents are removed, and every non-alphanumeric character becomes a space. English stop words are removed, except negations and modal words (\emph{not}, \emph{no}, \emph{will}), which decide whether work was done.
+
+The technical vocabulary lists canonical terms with a category and their variants. It holds 67 canonical terms, 27 actions and 40 objects, with 337 variants, for example
+\begin{center}
+\small
+\begin{tabular}{@{}lll@{}}
+\toprule
+Canonical & Category & Some variants \\
+\midrule
+replace & action & replaced, repl, rplcd, c/o, changed out, swap, r\&r, renewed \\
+adjust & action & adj, retensioned, re-tension, tensioned \\
+inspect & action & insp, chkd, checked, looked at, visual \\
+bearing & object & bearings, brg, brgs, bearng, bering \\
+gearbox & object & gear box, gbox, g/box, reducer, gear reducer \\
+\bottomrule
+\end{tabular}
+\end{center}
+and two marker lists: \emph{not done} (\emph{to be}, \emph{pending}, \emph{next shift}, \emph{could not}, \dots) and \emph{partial} (\emph{started}, \emph{in progress}, \dots). Canonicalisation replaces the longest matching variant at each position. Adding a variant that already maps to a different term is an error, so the vocabulary has no silent conflicts.
+
+The vocabulary was written for this study from general maintenance knowledge and frozen before the synthetic generator was written. Its SHA-256 digest is recorded in every run manifest.
+
+\subsection{Lexical channels}
+
+Each catalogue entry is represented by its title, by its aliases when the profile includes them, and by the historical descriptions labelled with it when the profile includes memory. By default these texts form one document per entry. All channels break ties by catalogue order, so every ranking is deterministic.
+
+\paragraph{BM25.} With term frequency $f_{t,d}$, document length $|d|$, average length $\overline{|d|}$, collection size $N$ and document frequency $n_t$,
+\[
+  \mathrm{BM25}(q,d) = \sum_{t \in q} \ln\!\Big(1 + \frac{N - n_t + 0.5}{n_t + 0.5}\Big)\,
+  \frac{f_{t,d}\,(k_1+1)}{f_{t,d} + k_1\big(1 - b + b\,|d|/\overline{|d|}\big)},
+\]
+with $k_1 = 1.2$ and $b = 0.75$, each distinct query term counted once~\citep{robertson2009bm25}.
+
+\paragraph{TF-IDF.} Cosine similarity between vectors weighted by $(1 + \ln f_{t,d})\,(1 + \ln\frac{N+1}{n_t+1})$~\citep{salton1988}.
+
+\paragraph{Character $n$-grams.} The same TF-IDF cosine over character 3--5-grams of each token, padded with a boundary marker, so that a misspelling such as \emph{bearnig} still shares most of its grams with \emph{bearing}~\citep{mcnamee2004ngram}.
+
+TF-IDF and $n$-gram scores lie in $[0,1]$. BM25 scores do not, and are never used as a confidence.
+
+\subsection{Activity--object frames and structured matching}
+
+\paragraph{Clauses and frames.} The normalised text is split into clauses at punctuation (\texttt{, ; . + \&}), at a spaced hyphen and at the connectives \emph{and, then, plus, also, after, before, followed}. Each clause, after canonicalisation, becomes a frame $f = (A_f, O_f, \mathit{nd}_f)$: its actions, its objects and a \emph{not done} flag set by a marker. Two inheritance rules recover elliptic text. A clause with objects but no action inherits the actions of the previous clause (\emph{replaced belt and pulley}). A clause with an action but no object inherits the objects of the previous clause (\emph{replaced bearing and greased}). The \emph{not done} flag travels with an inherited action.
+
+\paragraph{Matching.} An entry $c$ with action $a_c$, object $o_c$ and family $\phi_c$ is scored against each frame and keeps its best score:
+\[
+  s(c, f) =
+  \begin{cases}
+    1.0  & a_c \in A_f \text{ and } o_c \in O_f \quad\text{(action+object)}\\
+    0.6  & a_c \in A_f \text{ and } \phi_c \in \Phi(O_f) \quad\text{(action+family)}\\
+    0.4  & o_c \in O_f,\ A_f = \varnothing \quad\text{(object only)}\\
+    0.35 & a_c \in A_f,\ c \text{ generic} \quad\text{(action only)}\\
+    0 & \text{otherwise.}
+  \end{cases}
+\]
+Here $\Phi(O_f)$ is the set of families of the objects in the frame, read from the catalogue: in the synthetic catalogue \emph{bearing}, \emph{coupling} and \emph{bushing} belong to the family \emph{rotating}, so \emph{replaced coupling} gives 0.6 to a bearing replacement. The label of the matching case is kept with the candidate and used by the policy. Attribute values may list alternatives (\emph{lubricate|grease}); families come from the catalogue and are never inferred. The matcher never invents an action or an object that the text does not contain, and every score can be traced to the attributes that produced it.
+
+\subsection{Historical memory}
+
+With memory, each labelled request of the training folds is added as an extra text of each of its expected entries. Memory is the only component fitted on data, and it is rebuilt for every fold. On CLINC150 the training split is the memory.
+
+\subsection{Fusion and confidence}
+
+The rankings of the active channels, truncated at depth 10, are combined by Reciprocal Rank Fusion~\citep{cormack2009rrf}:
+\[
+  \mathrm{RRF}(c) = \sum_{\text{channels } h} \frac{1}{60 + \mathrm{rank}_h(c)}.
+\]
+Ties keep the order of first appearance. The \emph{confidence} of a candidate is the highest bounded score it received: TF-IDF cosine, $n$-gram cosine or structured score. It drives abstention and clarification. It is not a calibrated probability.
+
+\subsection{Decision policy}
+
+The policy has four parameters: the maximum list length $K=3$, a truncation ratio $r$, a minimum confidence $\tau$, and whether questions are allowed. It applies, in order:
+
+\begin{enumerate}
+  \item \textbf{Truncation.} Keep the candidates whose fused score is at least $r$ times the best one, at most $K$. With $r = 0$ the list is always full~\citep{lien2019truncation}.
+  \item \textbf{Abstention.} If $\tau > 0$ and the confidence of the first candidate is below $\tau$, show nothing~\citep{chow1970}.
+  \item \textbf{Clarification}, when allowed (Figure~\ref{fig:decision}).
+  \begin{itemize}
+    \item \textsf{state}: every frame that has an action is marked \emph{not done}. The kept candidates become the options of the question \emph{was it carried out?}; nothing is proposed as performed work.
+    \item \textsf{action} or \textsf{object}: no candidate matches completely, at least two match incompletely, the first candidate's match is incomplete, and its confidence is below 0.5. The incomplete candidates become the options of the question \emph{which action?} (or \emph{which object?}).
+  \end{itemize}
+\end{enumerate}
+
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}[
+    q/.style={box, text width=6.2cm, minimum height=0.9cm},
+    a/.style={box, text width=4.2cm, minimum height=0.9cm, fill=white},
+    lab/.style={font=\scriptsize, text=cGrey}]
+  \node[q] (q1) {Every action in the text declared \emph{not done}?};
+  \node[q, below=0.6cm of q1] (q2) {No complete match, $\ge 2$ partial matches, first one partial, confidence $< 0.5$?};
+  \node[q, below=0.6cm of q2] (q3) {Confidence of the first candidate below $\tau$?};
+  \node[q, below=0.6cm of q3, draw=cGreen, text=cGreen] (ok) {Show up to three proposals, none preselected};
+  \node[a, right=1.4cm of q1, draw=cAmber, text=cAmber] (a1) {Ask: \emph{was it carried out?}};
+  \node[a, right=1.4cm of q2, draw=cAmber, text=cAmber] (a2) {Ask: \emph{which action?}};
+  \node[a, right=1.4cm of q3, draw=cRed, text=cRed] (a3) {No suggestion};
+  \foreach \i in {1,2,3} {\draw[arrow] (q\i) -- node[lab, above] {yes} (a\i);}
+  \draw[arrow] (q1) -- node[lab, right] {no} (q2);
+  \draw[arrow] (q2) -- node[lab, right] {no} (q3);
+  \draw[arrow] (q3) -- node[lab, right] {no} (ok);
+\end{tikzpicture}
+\caption{Decision policy, applied after truncation. Questions are only asked when the policy allows them; abstention only when $\tau > 0$.}
+\label{fig:decision}
+\end{figure}
+
+The 0.5 limit was set once on the development collection, after a first version asked a question for 18\% of the requests, and then frozen.
+
+\subsection{Reference system}
+\label{sec:reference}
+
+The reference $\sys{R}$ reproduces the \emph{structure} of a rule-based assistant built in the industrial project that motivated this study, not its rules, vocabulary or thresholds. Its base is the structured matcher with clarification (\sys{K-clar}). When the base list is empty, a question is open, or a single proposal has confidence below 0.5, it may add \emph{one} lexical alternative: an entry that is in the top two of \emph{both} BM25 and character $n$-grams (with titles, aliases and memory). The double agreement limits spurious additions.
+
+Two variants differ only when a question is open. \sys{R-wait} leaves the decision untouched: it waits for the answer. \sys{R} may add the agreed alternative next to the question, but only from the question's options. Since answers are never simulated, \sys{R-wait} measures retrieval without guessing the technician's reply.
+
+\subsection{Rerankers}
+
+A reranker receives a decision and may only permute its proposals. It does nothing when a question is open or when fewer than two entries are proposed. Its benefit is therefore bounded by the number of lists that contain an expected entry below the first position (Section~\ref{sec:rq4}).
+
+\begin{itemize}
+  \item \textbf{Frame overlap} orders proposals by the share of the words of an entry's attributes (action, object, family) that occur in the analysed request.
+  \item \textbf{Nearest form} orders proposals by the best character $n$-gram cosine between the request and any single text of the entry: its title, one alias, or one remembered description.
+\end{itemize}
+
+Both keep the original order on ties. A generic hook lets any scoring function, for example a cross-encoder~\citep{nogueira2019rerank}, act as a reranker under the same constraints.
+
+\subsection{Configurations}
+
+Table~\ref{tab:configs} lists the configurations. Knowledge profiles are cumulative: \textsf{T} titles only; \textsf{V} adds the vocabulary; \textsf{S} adds curated aliases; \textsf{H} adds historical memory. On CLINC150, which has neither vocabulary nor aliases, only \textsf{T} and \textsf{H} apply.
+
+\begin{table}[t]
+\centering
+\small
+\caption{Frozen configurations. All use $K=3$ and $r=0$; none uses $\tau$. Abstention thresholds are studied separately (Section~\ref{sec:rq5}). VS (VSH): the reference uses VS, and VSH for its lexical alternative.}
+\label{tab:configs}
+\begin{tabularx}{\linewidth}{@{}lXlc@{}}
+\toprule
+Name & Channels & Profile & Questions \\
+\midrule
+\sys{bm25-*}, \sys{tfidf-*}, \sys{ngram-*} & one lexical channel & T, V, VS, VSH; H & no \\
+\sys{L-VSH}, \sys{L-H} & BM25 + $n$-grams (RRF) & VSH; H & no \\
+\sys{K-V} & structured & V & no \\
+\sys{KL-VSH} & structured + BM25 + $n$-grams (RRF) & VSH & no \\
+\sys{KL-VSH-clar} & as \sys{KL-VSH} & VSH & yes \\
+\sys{K-clar} & structured & VS & yes \\
+\sys{R}, \sys{R-wait} & \sys{K-clar} + one agreed lexical alternative & VS (VSH) & yes \\
+\sys{R-wait+frame} & \sys{R-wait}, then frame-overlap reranker & VS (VSH) & yes \\
+\sys{R-wait+nearest} & \sys{R-wait}, then nearest-form reranker & VS (VSH) & yes \\
+\bottomrule
+\end{tabularx}
+\end{table}

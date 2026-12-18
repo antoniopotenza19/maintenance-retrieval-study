@@ -1,0 +1,94 @@
+% Hybrid retrieval for maintenance task identification: an exploratory study
+% Compile with:  tectonic -X compile main.tex --outdir build
+\documentclass[11pt,a4paper]{article}
+
+% ---------------------------------------------------------------- packages
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[a4paper,margin=2.5cm]{geometry}
+\usepackage{microtype}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{tabularx}
+\usepackage{float}
+\usepackage{graphicx}
+\usepackage[table]{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,calc,fit,shapes.misc}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18, table/col sep=comma}
+\usepgfplotslibrary{groupplots}
+\usepackage{pgfplotstable}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage{enumitem}
+\usepackage[font=small,labelfont=bf,justification=raggedright,singlelinecheck=false]{caption}
+\usepackage{parskip}
+\setlength{\parskip}{0.5em}
+\usepackage{xurl}
+\usepackage[hidelinks]{hyperref}
+
+\setlist{itemsep=0.2em,topsep=0.3em}
+
+% ---------------------------------------------------------------- colours
+\definecolor{cBlue}{HTML}{2F6F8A}
+\definecolor{cAmber}{HTML}{B7791F}
+\definecolor{cGreen}{HTML}{3F7F55}
+\definecolor{cRed}{HTML}{B0503A}
+\definecolor{cGrey}{HTML}{6B7F89}
+\definecolor{cLight}{HTML}{EEF3F5}
+
+% ---------------------------------------------------------------- macros
+\newcommand{\sys}[1]{\texttt{#1}}
+\newcommand{\pp}{\,pp}
+\newcommand{\RQ}[1]{\textbf{RQ#1}}
+\input{tables/overlap.tex}
+
+\tikzset{
+  box/.style={draw=cGrey, rounded corners=2pt, fill=cLight, align=left, inner sep=5pt, font=\small},
+  stage/.style={box, minimum height=1.6cm, text width=3.0cm},
+  arrow/.style={-{Stealth[length=2.2mm]}, draw=cGrey, thick},
+  tag/.style={font=\scriptsize\bfseries, text=cAmber},
+}
+
+\hypersetup{
+  pdftitle={Hybrid retrieval for maintenance task identification: an exploratory study},
+  pdfauthor={Antonio Potenza},
+  pdfsubject={Technical report},
+  pdfkeywords={information retrieval, maintenance work orders, technical language processing},
+  pdfcreator={LaTeX},
+}
+
+\title{\textbf{Hybrid retrieval for maintenance task identification}\\[0.3em]
+\large An exploratory study of lexical, structured and fused retrieval with abstention and clarification}
+\author{Antonio Potenza}
+\date{Technical report, version 1.0.0 --- December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+\noindent
+Maintenance technicians describe their work in short, informal text, while maintenance systems record it as entries of a controlled task catalogue. We study how to suggest catalogue entries for such descriptions under three constraints that come from practice: the first suggestion matters most, nothing may be preselected, and the system must be able to stay silent or ask one question. We compare lexical retrieval (BM25, TF-IDF and character $n$-grams), a structured activity--object matcher driven by a small technical vocabulary, Reciprocal Rank Fusion of these channels, two rerankers that may only permute a short list, and several decision policies. The study runs on a synthetic maintenance collection written for this purpose, on an activity identification task derived from the public MaintIE corpus, and on the CLINC150 intent benchmark. All configurations were frozen on a development collection before any test run, and differences are assessed with a paired cluster bootstrap. A technical vocabulary is the largest single gain: 32--36 percentage points on the first suggestion for the word-based channels, 14--23 for character $n$-grams. Structured matching alone is precise but often silent; fused with the lexical channels it gives the best first suggestion on both maintenance collections. Historical descriptions raise recall at three but can lower the first position. Permutation-only rerankers have almost no room to act. Clarification questions cost first-position accuracy that only answered questions could recover, and this study does not measure answers. The work is exploratory: no field validation was carried out, and no industrial data are used. Code, data generator and results are public.
+\end{abstract}
+
+\tableofcontents
+\newpage
+
+\input{sections/introduction}
+\input{sections/related}
+\input{sections/task}
+\input{sections/method}
+\input{sections/data}
+\input{sections/protocol}
+\input{sections/results}
+\input{sections/discussion}
+\input{sections/conclusion}
+
+\bibliographystyle{plainnat}
+\bibliography{references}
+
+\appendix
+\input{sections/appendix}
+
+\end{document}

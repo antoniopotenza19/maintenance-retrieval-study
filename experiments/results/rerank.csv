@@ -1,0 +1,10 @@
+dataset,system,in_scope,movable,changed_first,first,ceiling
+synthetic-dev,R-wait,849,345,0,540,592
+synthetic-dev,R-wait+frame,849,345,28,537,592
+synthetic-dev,R-wait+nearest,849,345,62,542,592
+synthetic-test,R-wait,789,325,0,501,558
+synthetic-test,R-wait+frame,789,325,40,488,558
+synthetic-test,R-wait+nearest,789,325,56,509,558
+maintie,R-wait,687,366,0,542,552
+maintie,R-wait+frame,687,366,0,542,552
+maintie,R-wait+nearest,687,366,5,544,552

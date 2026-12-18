@@ -1,0 +1,18 @@
+{
+ "library_version": "1.0.0",
+ "python": "3.9.6",
+ "seeds": {
+  "synthetic-dev": 2026,
+  "synthetic-test": 7
+ },
+ "folds": 5,
+ "fold_seed": 0,
+ "bootstrap": 2000,
+ "inputs_sha256": {
+  "lexicon": "b72d3fba4ceb14bab9d5d06edf71041f52503a98525157a75b3154c44bcd4bb4",
+  "maintie_gold": "ef811cf4ffd0c90e6a13b1369e24e9d1d08f9a294d873ab4fb1a580096d7d6e0",
+  "maintie_scheme": "5fe24b49a2dc14309db17f9314883f5481c76ebed8785b9bd5fe15e93d97cf73",
+  "clinc150": "36923c3705a59e08fe9c3883d8bc2dd966ef93e22cb78ac41171782a698d56e0"
+ },
+ "code_sha256": "483bcfb63ef23075687214b1f08db827c5f78557076cbae766861ab024b7e3c1"
+}

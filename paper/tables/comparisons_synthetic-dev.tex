@@ -1,0 +1,40 @@
+\begin{tabular}{@{}lllrrr@{}}
+\toprule
+RQ & Reference $\rightarrow$ challenger & Metric & $\Delta$ (pp) & 95\% interval & gained / lost \\
+\midrule
+RQ1 & \texttt{bm25-T} $\rightarrow$ \texttt{bm25-V} & first & +32.7 & [+29.3, +36.5] & 311 / 33 \\
+RQ1 & \texttt{bm25-T} $\rightarrow$ \texttt{bm25-V} & hit@3 & +31.1 & [+27.7, +34.6] & 279 / 15 \\
+RQ1 & \texttt{bm25-V} $\rightarrow$ \texttt{bm25-VS} & first & +3.9 & [+1.8, +5.9] & 54 / 21 \\
+RQ1 & \texttt{bm25-V} $\rightarrow$ \texttt{bm25-VS} & hit@3 & +2.5 & [+0.6, +4.4] & 43 / 22 \\
+RQ1 & \texttt{bm25-VS} $\rightarrow$ \texttt{bm25-VSH} & first & +9.2 & [+5.6, +13.0] & 178 / 100 \\
+RQ1 & \texttt{bm25-VS} $\rightarrow$ \texttt{bm25-VSH} & hit@3 & +10.7 & [+7.9, +13.5] & 127 / 36 \\
+RQ1 & \texttt{tfidf-T} $\rightarrow$ \texttt{tfidf-V} & first & +32.7 & [+29.3, +36.4] & 308 / 30 \\
+RQ1 & \texttt{tfidf-T} $\rightarrow$ \texttt{tfidf-V} & hit@3 & +31.2 & [+27.8, +34.4] & 278 / 13 \\
+RQ1 & \texttt{tfidf-V} $\rightarrow$ \texttt{tfidf-VS} & first & +3.1 & [+1.2, +4.9] & 41 / 15 \\
+RQ1 & \texttt{tfidf-V} $\rightarrow$ \texttt{tfidf-VS} & hit@3 & +1.4 & [-0.1, +3.1] & 31 / 19 \\
+RQ1 & \texttt{tfidf-VS} $\rightarrow$ \texttt{tfidf-VSH} & first & +14.8 & [+11.7, +18.2] & 179 / 53 \\
+RQ1 & \texttt{tfidf-VS} $\rightarrow$ \texttt{tfidf-VSH} & hit@3 & +13.7 & [+10.7, +16.5] & 136 / 20 \\
+RQ1 & \texttt{ngram-T} $\rightarrow$ \texttt{ngram-V} & first & +15.8 & [+12.2, +19.3] & 196 / 62 \\
+RQ1 & \texttt{ngram-T} $\rightarrow$ \texttt{ngram-V} & hit@3 & +15.9 & [+13.0, +18.6] & 160 / 25 \\
+RQ1 & \texttt{ngram-V} $\rightarrow$ \texttt{ngram-VS} & first & +6.4 & [+4.2, +8.5] & 71 / 17 \\
+RQ1 & \texttt{ngram-V} $\rightarrow$ \texttt{ngram-VS} & hit@3 & +1.6 & [-0.1, +3.3] & 34 / 20 \\
+RQ1 & \texttt{ngram-VS} $\rightarrow$ \texttt{ngram-VSH} & first & +9.5 & [+6.4, +12.9] & 141 / 60 \\
+RQ1 & \texttt{ngram-VS} $\rightarrow$ \texttt{ngram-VSH} & hit@3 & +8.1 & [+5.9, +10.3] & 86 / 17 \\
+RQ2 & \texttt{bm25-V} $\rightarrow$ \texttt{K-V} & first & -13.1 & [-15.7, -10.4] & 18 / 129 \\
+RQ2 & \texttt{bm25-V} $\rightarrow$ \texttt{K-V} & hit@3 & -21.6 & [-24.5, -18.8] & 6 / 189 \\
+RQ2 & \texttt{L-VSH} $\rightarrow$ \texttt{KL-VSH} & first & +4.6 & [+2.7, +6.6] & 60 / 21 \\
+RQ2 & \texttt{L-VSH} $\rightarrow$ \texttt{KL-VSH} & hit@3 & +0.4 & [-0.4, +1.1] & 6 / 3 \\
+RQ4 & \texttt{R-wait} $\rightarrow$ \texttt{R-wait+frame} & first & -0.4 & [-1.6, +0.8] & 12 / 15 \\
+RQ4 & \texttt{R-wait} $\rightarrow$ \texttt{R-wait+frame} & hit@3 & +0.0 & [+0.0, +0.0] & 0 / 0 \\
+RQ4 & \texttt{R-wait} $\rightarrow$ \texttt{R-wait+nearest} & first & +0.2 & [-1.1, +1.5] & 17 / 15 \\
+RQ4 & \texttt{R-wait} $\rightarrow$ \texttt{R-wait+nearest} & hit@3 & +0.0 & [+0.0, +0.0] & 0 / 0 \\
+RQ6 & \texttt{KL-VSH} $\rightarrow$ \texttt{KL-VSH-clar} & first & -5.8 & [-7.4, -4.2] & 0 / 49 \\
+RQ6 & \texttt{KL-VSH} $\rightarrow$ \texttt{KL-VSH-clar} & hit@3 & -8.0 & [-9.8, -6.2] & 0 / 68 \\
+RQ6 & \texttt{R-wait} $\rightarrow$ \texttt{R} & first & +8.2 & [+6.4, +10.1] & 70 / 0 \\
+RQ6 & \texttt{R-wait} $\rightarrow$ \texttt{R} & hit@3 & +8.2 & [+6.4, +10.1] & 70 / 0 \\
+REF & \texttt{R-wait} $\rightarrow$ \texttt{L-VSH} & first & +12.5 & [+9.6, +15.5] & 155 / 49 \\
+REF & \texttt{R-wait} $\rightarrow$ \texttt{L-VSH} & hit@3 & +23.1 & [+20.1, +26.0] & 200 / 4 \\
+REF & \texttt{R-wait} $\rightarrow$ \texttt{KL-VSH} & first & +17.1 & [+14.5, +19.7] & 154 / 9 \\
+REF & \texttt{R-wait} $\rightarrow$ \texttt{KL-VSH} & hit@3 & +23.4 & [+20.5, +26.2] & 200 / 1 \\
+\bottomrule
+\end{tabular}

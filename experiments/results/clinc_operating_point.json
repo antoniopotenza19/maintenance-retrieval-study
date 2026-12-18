@@ -1,0 +1,20 @@
+{
+ "ngram-H": {
+  "threshold_from_val": 0.11,
+  "val_score": 0.7967741935483871,
+  "test_in_scope_accuracy": 0.8044444444444444,
+  "test_in_scope": 4500,
+  "test_oos_recall": 0.459,
+  "test_out_of_scope": 1000,
+  "test_in_scope_accuracy_without_abstention": 0.8106666666666666
+ },
+ "tfidf-H": {
+  "threshold_from_val": 0.1,
+  "val_score": 0.8203225806451613,
+  "test_in_scope_accuracy": 0.8351111111111111,
+  "test_in_scope": 4500,
+  "test_oos_recall": 0.534,
+  "test_out_of_scope": 1000,
+  "test_in_scope_accuracy_without_abstention": 0.8402222222222222
+ }
+}

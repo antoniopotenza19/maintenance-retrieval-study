@@ -1,0 +1,255 @@
+\section{Results}
+\label{sec:results}
+
+All numbers in this section come from the single frozen run. Rates are percentages of in-scope requests unless stated otherwise; differences are in percentage points (pp) with 95\% paired cluster-bootstrap intervals in brackets. Tables~\ref{tab:summary-synth} and~\ref{tab:summary-maintie} give the full results on the two maintenance collections; Appendix~\ref{app:tables} gives CLINC150, the development collection and every pre-specified comparison.
+
+\begin{table}[p]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\caption{Synthetic test collection: 789 in-scope and 99 out-of-scope lines. \emph{first}, hit@3 and compl.@3 in \%; \emph{empty}: in-scope lines without proposals; \emph{no-answer empty}: out-of-scope lines without proposals.}
+\label{tab:summary-synth}
+\input{tables/summary_synthetic-test.tex}
+\end{table}
+
+\begin{table}[p]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\caption{MaintIE activity task: 687 texts with at least one annotated activity, 389 without. Columns as in Table~\ref{tab:summary-synth}.}
+\label{tab:summary-maintie}
+\input{tables/summary_maintie.tex}
+\end{table}
+
+% ------------------------------------------------------------------ RQ1
+\subsection{RQ1: what each knowledge source adds}
+\label{sec:rq1}
+
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}
+\begin{groupplot}[
+ group style={group size=2 by 1, horizontal sep=1.2cm},
+ width=0.47\linewidth, height=5.6cm,
+ ybar, /pgf/bar width=7pt, ymin=0, ymax=1.02,
+ xtick=data, xticklabels from table={data/ablation_synthetic-test.csv}{profile},
+ ytick={0,0.2,0.4,0.6,0.8,1}, yticklabels={0,20,40,60,80,100},
+ ylabel={\% of in-scope requests}, ylabel style={font=\small},
+ tick label style={font=\small}, title style={font=\small\bfseries},
+ ymajorgrids, grid style={draw=black!10},
+ enlarge x limits=0.18, axis line style={draw=black!40},
+ legend style={font=\small, draw=none, legend columns=2, at={(-0.08,-0.2)}, anchor=north, /tikz/every even column/.append style={column sep=0.6cm}},
+ error bars/error bar style={draw=black!60},
+ ]
+ \nextgroupplot[title={Synthetic test collection}]
+ \addplot[fill=cBlue!70, draw=cBlue, error bars/.cd, y dir=both, y explicit]
+ table[x=x, y=bm25_first, y error plus=bm25_first_p, y error minus=bm25_first_m, col sep=comma]{data/ablation_synthetic-test.csv};
+ \addplot[fill=cAmber!60, draw=cAmber, error bars/.cd, y dir=both, y explicit]
+ table[x=x, y=bm25_hit3, y error plus=bm25_hit3_p, y error minus=bm25_hit3_m, col sep=comma]{data/ablation_synthetic-test.csv};
+ \nextgroupplot[title={MaintIE activity task}, ylabel={}]
+ \addplot[fill=cBlue!70, draw=cBlue, error bars/.cd, y dir=both, y explicit]
+ table[x=x, y=bm25_first, y error plus=bm25_first_p, y error minus=bm25_first_m, col sep=comma]{data/ablation_maintie.csv};
+ \addplot[fill=cAmber!60, draw=cAmber, error bars/.cd, y dir=both, y explicit]
+ table[x=x, y=bm25_hit3, y error plus=bm25_hit3_p, y error minus=bm25_hit3_m, col sep=comma]{data/ablation_maintie.csv};
+ \legend{first suggestion correct, expected entry in top 3}
+\end{groupplot}
+\end{tikzpicture}
+\caption{Knowledge ablation for BM25: titles only (T), plus vocabulary (V), plus aliases (S), plus historical memory (H). Whiskers are Wilson 95\% intervals. TF-IDF behaves almost identically; character $n$-grams follow the same pattern from a higher starting point (Tables~\ref{tab:summary-synth} and~\ref{tab:summary-maintie}).}
+\label{fig:ablation}
+\end{figure}
+
+\paragraph{Vocabulary.} Mapping variants to canonical terms is the largest single gain for every channel and collection (Figure~\ref{fig:ablation}). For BM25 the first suggestion improves by 31.7\pp{} [28.1, 35.6] on the synthetic test collection and by 35.8\pp{} [32.1, 39.5] on MaintIE; TF-IDF gains the same amounts. Character $n$-grams start higher, because they already tolerate abbreviations and typos, and gain less: 13.8\pp{} [10.4, 17.4] and 23.4\pp{} [20.1, 26.9]. Without the vocabulary, BM25 leaves 353 of 789 synthetic lines and 410 of 687 MaintIE texts with no proposal at all: their words simply do not occur in any title.
+
+\paragraph{Aliases.} Curated aliases add a smaller but consistent gain on the first suggestion: 2.3 to 6.1\pp{} on the synthetic collection and 6.3 to 7.6\pp{} on MaintIE, all intervals above zero. On the synthetic collection their effect on hit@3 is within noise (1.3 to 1.8\pp, intervals including zero); on MaintIE it is 4.7 to 8.4\pp. MaintIE aliases are the example terms of its annotation guide, which are close to how annotators read the texts.
+
+\paragraph{Historical memory.} Adding labelled descriptions from other groups behaves differently on the two collections. On the synthetic collection it improves everything: +12.7\pp{} [8.7, 16.6] on the first suggestion for BM25, +16.5\pp{} for TF-IDF, +10.0\pp{} for $n$-grams, with similar gains on hit@3. On MaintIE it raises hit@3 by 7.0 to 9.0\pp{} but \emph{lowers} the first suggestion by 11.8\pp{} [$-$15.6, $-$8.0] for BM25 and by 17.6 to 18.0\pp{} for TF-IDF and $n$-grams. Remembered texts bring the right class into the list, but a frequent class with many remembered texts (\emph{Replace} has 347 labels) attracts the first position through shared incidental words. Memory also fills every list: with it, BM25 leaves 2 of 389 MaintIE texts without an activity unanswered, against 311 without it.
+
+On CLINC150, where memory is the only knowledge source, it raises first-suggestion accuracy from 45.6\% to 84.6\% for BM25 (+39.0\pp) and from 50.1\% to 81.1\% for $n$-grams.
+
+\paragraph{Answer to RQ1.} A domain vocabulary is the most valuable knowledge source and should come first. Aliases are a cheap, reliable addition. Historical memory helps recall but can hurt the first position when the label distribution is skewed, and it removes the system's ability to stay silent; it should be weighed, not simply added.
+
+% ------------------------------------------------------------------ RQ2
+\subsection{RQ2: structured activity--object matching}
+\label{sec:rq2}
+
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}
+\begin{groupplot}[
+ group style={group size=2 by 1, horizontal sep=0.5cm, yticklabels at=edge left},
+ width=0.47\linewidth, height=6.2cm,
+ xbar, /pgf/bar width=5pt, xmin=0, xmax=1.0,
+ ytick={0,1,2,3,4,5},
+ yticklabels={\sys{R},\sys{R-wait},\sys{KL-VSH-clar},\sys{KL-VSH},\sys{K-V},\sys{L-VSH}},
+ xtick={0,0.2,0.4,0.6,0.8,1}, xticklabels={0,20,40,60,80,100},
+ tick label style={font=\small}, title style={font=\small\bfseries},
+ xmajorgrids, grid style={draw=black!10}, axis line style={draw=black!40},
+ enlarge y limits=0.15,
+ legend style={font=\small, draw=none, legend columns=2, at={(0,-0.18)}, anchor=north},
+ error bars/error bar style={draw=black!60},
+ ]
+ \nextgroupplot[title={Synthetic test collection}]
+ \addplot[fill=cAmber!60, draw=cAmber, error bars/.cd, x dir=both, x explicit]
+ table[y=y, x=hit3, x error plus=hit3_p, x error minus=hit3_m, col sep=comma]{data/configs_synthetic-test.csv};
+ \addplot[fill=cBlue!70, draw=cBlue, error bars/.cd, x dir=both, x explicit]
+ table[y=y, x=first, x error plus=first_p, x error minus=first_m, col sep=comma]{data/configs_synthetic-test.csv};
+ \nextgroupplot[title={MaintIE activity task}]
+ \addplot[fill=cAmber!60, draw=cAmber, error bars/.cd, x dir=both, x explicit]
+ table[y=y, x=hit3, x error plus=hit3_p, x error minus=hit3_m, col sep=comma]{data/configs_maintie.csv};
+ \addplot[fill=cBlue!70, draw=cBlue, error bars/.cd, x dir=both, x explicit]
+ table[y=y, x=first, x error plus=first_p, x error minus=first_m, col sep=comma]{data/configs_maintie.csv};
+ \legend{expected entry in top 3, first suggestion correct}
+\end{groupplot}
+\end{tikzpicture}
+\caption{Main configurations, in \% of in-scope requests, with Wilson 95\% intervals. \sys{K-V} is the structured matcher alone; \sys{L-VSH} fuses BM25 and $n$-grams; \sys{KL-VSH} fuses all three; \sys{R} and \sys{R-wait} are the reference (Section~\ref{sec:reference}).}
+\label{fig:configs}
+\end{figure}
+
+\paragraph{Alone, structure is precise but silent.} The structured matcher on its own (\sys{K-V}) proposes something only when the text contains a known action or object. On the synthetic collection it leaves 262 of 789 in-scope lines empty and is 12.0\pp{} [$-$14.8, $-$9.4] below BM25 with the same vocabulary on the first suggestion. On MaintIE, where the task \emph{is} identifying the action, it is 5.8\pp{} [4.1, 7.8] \emph{above} BM25, still leaving 93 texts empty. In exchange it stays silent on most requests with no answer: 64 of 99 synthetic lines and 357 of 389 MaintIE texts.
+
+\paragraph{Fused, structure gives the best first suggestion.} Adding the structured channel to the lexical fusion (\sys{L-VSH} $\to$ \sys{KL-VSH}) improves the first suggestion by 3.0\pp{} [0.6, 5.4] on the synthetic collection and by 15.9\pp{} [12.9, 19.1] on MaintIE, with hit@3 essentially unchanged (Figure~\ref{fig:configs}). On MaintIE the structured channel corrects exactly the failure that memory introduced in RQ1: it puts the class whose action is named in the text in first position. \sys{KL-VSH} is the most accurate configuration on the first suggestion on both maintenance collections: 79.0\% [76.0, 81.7] and 88.6\% [86.1, 90.8].
+
+On CLINC150, where there is no structure to exploit, fusing BM25 with $n$-grams (\sys{L-H}) is indistinguishable from BM25 alone: +0.4\pp{} [$-$0.2, 0.9].
+
+\paragraph{Answer to RQ2.} A small structured component adds value when the catalogue is organised by action and object, and only when it is fused with lexical channels that cover what the vocabulary misses. Alone it is a useful precision layer, not a retriever.
+
+% ------------------------------------------------------------------ RQ3
+\subsection{RQ3: dense and cross-encoder models}
+\label{sec:rq3}
+
+The public experiments include no neural model. The code offers a hook through which any scoring function, such as a cross-encoder, can rerank proposals under the same permutation-only constraint as the rerankers of RQ4. The analysis of RQ4 gives the upper bound any such reranker could reach on our collections. RQ3 itself is left to future work.
+
+% ------------------------------------------------------------------ RQ4
+\subsection{RQ4: permutation-only reranking}
+\label{sec:rq4}
+
+\begin{table}[t]
+\centering
+\small
+\caption{Rerank headroom for the reference \sys{R-wait}. \emph{Movable}: in-scope requests with at least two proposals and no open question. \emph{Ceiling}: requests with an expected entry anywhere in the list, the best \emph{first} any permutation can reach.}
+\label{tab:rerank}
+\input{tables/rerank.tex}
+\end{table}
+
+A reranker that may only permute a list can only fix requests whose list contains an expected entry below the first position. Table~\ref{tab:rerank} shows how few these are. For \sys{R-wait} on the synthetic test collection, 325 lists are movable, but only 57 contain an expected entry that is not already first. On MaintIE only 10 do.
+
+Within that room, the frame-overlap reranker changed the first proposal of 40 synthetic lines and made the result worse: $-$1.6\pp{} [$-$3.2, $-$0.1], with 12 requests gained and 25 lost. Its signal, attribute words found in the text, is largely one the fused ranking already uses. The nearest-form reranker gained 1.0\pp{} [$-$0.4, 2.4] on the synthetic collection (19 gained, 11 lost) and 2 texts on MaintIE (none lost). Neither changes hit@3, by construction.
+
+\paragraph{Answer to RQ4.} With a retriever that already puts the right entry first in most cases where it finds it, a permutation-only reranker has very little to gain and can lose more than it gains. Effort is better spent on what is missing from the list than on its order.
+
+% ------------------------------------------------------------------ RQ5
+\subsection{RQ5: list length and abstention}
+\label{sec:rq5}
+
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}
+\begin{groupplot}[
+ group style={group size=3 by 1, horizontal sep=0.9cm, yticklabels at=edge left},
+ width=0.355\linewidth, height=5.4cm,
+ xmin=0.9, xmax=3.1, ymin=0.6, ymax=1.0,
+ ytick={0.6,0.7,0.8,0.9,1.0}, yticklabels={60,70,80,90,100},
+ xlabel={mean list length}, ylabel={hit (\%)},
+ tick label style={font=\small}, label style={font=\small}, title style={font=\small\bfseries},
+ grid=major, grid style={draw=black!10}, axis line style={draw=black!40},
+ every axis plot/.append style={thick, mark size=1.3pt},
+ legend style={font=\scriptsize, draw=none, fill=white, fill opacity=0.8, text opacity=1, at={(0.97,0.03)}, anchor=south east},
+ ]
+ \nextgroupplot[title={Synthetic test}]
+ \addplot[cAmber, mark=*] table[x=mean_length, y=hit, col sep=comma]{data/coverage_length_synthetic-test_KL-VSH.csv};
+ \addplot[cBlue, mark=square*] table[x=mean_length, y=hit, col sep=comma]{data/coverage_length_synthetic-test_L-VSH.csv};
+ \addplot[cGrey, mark=triangle*] table[x=mean_length, y=hit, col sep=comma]{data/coverage_length_synthetic-test_bm25-VSH.csv};
+ \legend{\sys{KL-VSH}, \sys{L-VSH}, \sys{bm25-VSH}}
+ \nextgroupplot[title={MaintIE}, ylabel={}]
+ \addplot[cAmber, mark=*] table[x=mean_length, y=hit, col sep=comma]{data/coverage_length_maintie_KL-VSH.csv};
+ \addplot[cBlue, mark=square*] table[x=mean_length, y=hit, col sep=comma]{data/coverage_length_maintie_L-VSH.csv};
+ \addplot[cGrey, mark=triangle*] table[x=mean_length, y=hit, col sep=comma]{data/coverage_length_maintie_bm25-VSH.csv};
+ \nextgroupplot[title={CLINC150}, ylabel={}]
+ \addplot[cBlue, mark=square*] table[x=mean_length, y=hit, col sep=comma]{data/coverage_length_clinc150_L-H.csv};
+ \addplot[cGrey, mark=triangle*] table[x=mean_length, y=hit, col sep=comma]{data/coverage_length_clinc150_bm25-H.csv};
+ \addplot[cGreen, mark=diamond*] table[x=mean_length, y=hit, col sep=comma]{data/coverage_length_clinc150_ngram-H.csv};
+ \legend{\sys{L-H}, \sys{bm25-H}, \sys{ngram-H}}
+\end{groupplot}
+\end{tikzpicture}
+\caption{Share of in-scope requests whose list contains an expected entry, against the mean number of suggestions shown, when lists are cut where the fused score falls below a ratio of the best one. Each point is one ratio in $\{0, 0.05, \dots, 1\}$.}
+\label{fig:coverage}
+\end{figure}
+
+\paragraph{Shorter lists.} Figure~\ref{fig:coverage} shows how much coverage is lost when lists are cut by score ratio. For \sys{KL-VSH} on MaintIE, keeping only the candidates tied with the best fused score gives a mean length of 1.08 and still contains an expected entry for 89.4\% of the texts, against 96.5\% with three suggestions; a ratio of 0.7 gives 93.7\% with 1.85 suggestions. On the synthetic collection the same configuration reaches 81.1\% at length 1.05 and 91.8\% at 2.42. Most of the coverage is reached well before three suggestions, so the list length is a design choice that can be made per collection on development data.
+
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}
+\begin{groupplot}[
+ group style={group size=3 by 1, horizontal sep=0.9cm, yticklabels at=edge left},
+ width=0.355\linewidth, height=5.2cm,
+ xmin=0, xmax=1.02, ymin=0, ymax=0.62,
+ xtick={0,0.5,1}, xticklabels={0,50,100},
+ ytick={0,0.2,0.4,0.6}, yticklabels={0,20,40,60},
+ xlabel={coverage (\%)}, ylabel={selective risk (\%)},
+ tick label style={font=\small}, label style={font=\small}, title style={font=\small\bfseries},
+ grid=major, grid style={draw=black!10}, axis line style={draw=black!40},
+ every axis plot/.append style={thick, no markers},
+ legend style={font=\scriptsize, draw=none, fill=white, fill opacity=0.8, text opacity=1, at={(0.03,0.97)}, anchor=north west},
+ ]
+ \nextgroupplot[title={Synthetic test}]
+ \addplot[cAmber] table[x=coverage, y=risk, col sep=comma]{data/risk_coverage_synthetic-test_KL-VSH.csv};
+ \addplot[cGreen] table[x=coverage, y=risk, col sep=comma]{data/risk_coverage_synthetic-test_ngram-VSH.csv};
+ \legend{\sys{KL-VSH}, \sys{ngram-VSH}}
+ \nextgroupplot[title={MaintIE}, ylabel={}]
+ \addplot[cAmber] table[x=coverage, y=risk, col sep=comma]{data/risk_coverage_maintie_KL-VSH.csv};
+ \addplot[cGreen] table[x=coverage, y=risk, col sep=comma]{data/risk_coverage_maintie_ngram-VSH.csv};
+ \nextgroupplot[title={CLINC150}, ylabel={}]
+ \addplot[cBlue] table[x=coverage, y=risk, col sep=comma]{data/risk_coverage_clinc150_tfidf-H.csv};
+ \addplot[cGreen] table[x=coverage, y=risk, col sep=comma]{data/risk_coverage_clinc150_ngram-H.csv};
+ \legend{\sys{tfidf-H}, \sys{ngram-H}}
+\end{groupplot}
+\end{tikzpicture}
+\caption{Risk--coverage curves when a system answers only above a confidence threshold. Coverage: share of all requests that receive a suggestion. Risk: share of those whose first suggestion is wrong, any suggestion on an out-of-scope request counting as wrong.}
+\label{fig:risk}
+\end{figure}
+
+\paragraph{Abstention.} Figure~\ref{fig:risk} shows that the bounded confidence orders requests usefully: risk falls as coverage is reduced, on all three collections. On the synthetic collection, answering only when \sys{KL-VSH} has confidence of at least 0.2 keeps 92.8\% coverage, lowers risk from 29.8\% to 25.4\%, and leaves 42\% of the out-of-scope lines unanswered. On MaintIE the same threshold keeps 66.6\% coverage, lowers risk from 43.4\% to 19.0\%, and leaves 75\% of the texts without an activity unanswered. Confidence on MaintIE is compressed below 0.4, because its catalogue entries have no object and the structured channel never scores above 0.35 there; a threshold chosen on one collection does not transfer to another.
+
+\begin{table}[t]
+\centering
+\small
+\caption{CLINC150 operating point: threshold chosen once on the validation split and applied once to the test split (4\,500 in-scope and 1\,000 out-of-scope queries). Accuracy is first-suggestion accuracy on in-scope queries, in \%.}
+\label{tab:clinc}
+\input{tables/clinc_operating_point.tex}
+\end{table}
+
+On CLINC150 (Table~\ref{tab:clinc}), a threshold chosen on the validation split and applied once to the test split costs less than one point of in-scope accuracy and leaves 46--53\% of out-of-scope queries unanswered. An untrained lexical retriever is not a competitive intent classifier, nor is it meant to be one here; the point is that the same abstention mechanism carries over to a standard dataset without tuning on its test split.
+
+\paragraph{Answer to RQ5.} One or two suggestions capture most of the coverage of three. A bounded confidence supports useful abstention, but its scale depends on the catalogue and the channel mix, so thresholds must be set per collection on held-out data.
+
+% ------------------------------------------------------------------ RQ6
+\subsection{RQ6: clarification questions}
+\label{sec:rq6}
+
+Allowing the fused system to ask (\sys{KL-VSH} $\to$ \sys{KL-VSH-clar}) turns 108 synthetic lines and 68 MaintIE texts into questions. Because an unanswered question has no first suggestion, the first-suggestion rate falls by 4.6\pp{} [$-$6.1, $-$3.1] and 8.9\pp{} [$-$11.1, $-$6.7], and hit@3 by 7.6 and 9.6\pp. No request is gained: a question never makes a proposal more correct by itself. The \emph{reachable} rate is unchanged (733 of 789 and 663 of 687), because the options of each question contain the entries that would otherwise have been proposed. In other words, the question moves the decision to the technician without losing the answer.
+
+The same trade-off appears in the reference. \sys{R}, which may add an agreed lexical alternative next to an open question, is 8.2\pp{} above \sys{R-wait}, which waits for the answer, on both collections (65 and 56 requests gained, none lost). Waiting is the cautious choice when the answer is unknown; anticipating it is better when the technician's reply would confirm the alternative.
+
+Questions are also the mechanism by which the reference handles work that is not done. Of the 26 synthetic lines that announce future work, \sys{R-wait} leaves 77\% without proposals (Table~\ref{tab:breakdown}); the fused systems propose an entry for all of them, which would record work that was never performed.
+
+\paragraph{Answer to RQ6.} Questions cost first-position accuracy in direct proportion to how often they are asked. What they buy depends on whether technicians answer, how quickly and how well, none of which this study measured. The design implication is to ask rarely, and only where silence or a wrong proposal is clearly worse.
+
+% ------------------------------------------------------------------ reference
+\subsection{The reference and the fused systems}
+\label{sec:ref}
+
+\begin{table}[t]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\caption{Synthetic test collection by kind of line. Upper part: in-scope lines, \emph{first} and hit@3 in \%. Lower part: out-of-scope lines, share left without proposals in \%.}
+\label{tab:breakdown}
+\input{tables/breakdown.tex}
+\end{table}
+
+The reference \sys{R-wait} and the fused \sys{KL-VSH} embody two different policies. \sys{KL-VSH} always shows three suggestions; it is 15.5\pp{} [12.7, 18.1] better on the first suggestion on the synthetic collection and 9.8\pp{} [7.6, 12.0] better on MaintIE, and it never stays silent. \sys{R-wait} shows 1.3 to 1.4 suggestions on average, asks 153 synthetic and 75 MaintIE questions, and stays silent on most lines that should get no answer.
+
+Table~\ref{tab:breakdown} shows where the difference comes from. The reference is weak where the vocabulary is: lines with a typo (41.8\% first against 61.2\% for \sys{KL-VSH} and 73.1\% for $n$-grams) and vague verbs (8.2\% against 65.3\%), on which it asks a question it cannot resolve. The gap is smallest on lines with two tasks (80.5\% against 89.1\%), and all systems struggle with implicit objects (\emph{replaced it}), where the text alone does not say what was replaced. On out-of-catalogue lines, observations and work not done, the fused systems always propose something; the reference leaves 62--81\% of them empty.
+
+Neither policy dominates. Which one is right depends on the cost of a wrong suggestion relative to a missing one, and on how technicians react to questions, both of which belong to the design of the interface, not to the retriever.

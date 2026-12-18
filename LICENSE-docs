@@ -1,0 +1,16 @@
+The technical report (paper/), the documentation (docs/, README.md,
+REPRODUCIBILITY.md) and the figures (docs/images/, paper/figures/) of this
+repository are licensed under the Creative Commons Attribution 4.0
+International License (CC BY 4.0).
+
+Copyright (c) 2026 Antonio Potenza
+
+You are free to share and adapt this material for any purpose, including
+commercially, provided that you give appropriate credit, provide a link to the
+license, and indicate if changes were made.
+
+Full legal code: https://creativecommons.org/licenses/by/4.0/legalcode
+
+The source code is licensed separately under the MIT License (see LICENSE).
+Third-party datasets used by the experiments are not redistributed here and
+remain under their own licences (see docs/data_statement.md).

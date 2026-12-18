@@ -1,0 +1,17 @@
+\section{Conclusion and future work}
+\label{sec:conclusion}
+
+We studied how to suggest catalogue entries for short maintenance descriptions when the first suggestion matters most, nothing may be preselected, and silence or a question are legitimate answers. On a synthetic maintenance collection and on an activity task derived from MaintIE, with every configuration frozen before testing:
+
+\begin{itemize}
+  \item a technical vocabulary was the largest single gain, and aliases a reliable smaller one;
+  \item historical descriptions raised recall but could lower the first position and removed the ability to stay silent;
+  \item a structured activity--object matcher was precise but often silent alone, and gave the best first suggestion when fused with lexical channels by rank;
+  \item permutation-only reranking had almost no room to act;
+  \item one or two suggestions captured most of the coverage of three, and a bounded confidence supported useful abstention, with thresholds that do not transfer between collections;
+  \item clarification questions cost first-position accuracy in proportion to how often they were asked, while their benefit depends on answers that were not measured.
+\end{itemize}
+
+\paragraph{Future work.} The open questions are about people more than about retrieval. A field validation should (i) collect new descriptions after the system is frozen, so that no design choice has seen them; (ii) have a subset annotated independently by two people, to measure how far the expected entries are themselves agreed; and (iii) run a usability study with technicians that records how often suggestions are accepted, corrected or ignored, how often questions are answered and how long reporting takes. On the method side, the obvious next steps are to treat memory per text rather than per entry, to choose list length and abstention per collection on held-out data, and to test whether a neural encoder helps as one more fused channel rather than as a replacement.
+
+\paragraph{Availability.} The code, the synthetic generator, the vocabulary, the result tables and the source of this report are available at \url{https://github.com/antoniopotenza19/maintenance-retrieval-study} under the MIT licence (code) and CC BY 4.0 (text and figures). Every table and figure can be regenerated with the commands in the repository's reproducibility guide.
