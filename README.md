@@ -275,6 +275,6 @@ The technical report in [`paper/`](paper/) describes the method, the protocol an
 
 ## License and credits
 
-Code is released under the [MIT License](LICENSE). The report, the documentation and the figures are released under [CC BY 4.0](LICENSE-docs).
+Code is released under the [MIT License](LICENSE). The report, the documentation and the figures are released under [CC BY 4.0](LICENSE-docs). The figures embed a subset of the [Archivo](https://github.com/Omnibus-Type/Archivo) typeface ([SIL Open Font License](scripts/archivo-OFL.txt)).
 
 The public datasets keep their own licences and are not redistributed: MaintIE (MIT) by Bikaun, French, Stewart, Liu and Hodkiewicz; CLINC150 (CC BY 3.0) by Larson et al. To cite this work, see [`CITATION.cff`](CITATION.cff).
